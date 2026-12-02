@@ -3,7 +3,7 @@ import { Plus, Send, Play, Square, Users, Pencil, History, Building2, WandSparkl
 import { Item, User, api, date, download, params, post, put } from './api';
 import { Badge, Field, FormModal, LoadState, Modal, PageTitle, Pagination, SearchBox, useLoad } from './components';
 import { DifficultyBadge } from './Difficulty';
-import { CampaignResults } from './ExerciseResults';
+import { CampaignResults, assessmentLabel } from './ExerciseResults';
 import { CampaignTable } from './CampaignTable';
 import { useT, type TKey } from './i18n';
 export { CampaignForm } from './CampaignForm';
@@ -43,7 +43,7 @@ export function Participants({user,departments,notify,onDepartments}:Common&{onD
 
 function ParticipantHistory({person,onClose}: {person:Item;onClose:()=>void}) {
   const t=useT();const{data,error,loading}=useLoad<Item[]>(`/participants/${person.id}/history`);
-  return <Modal title={t('participants.history_title',{name:person.name})} wide onClose={onClose}><LoadState loading={loading} error={error} empty={data?.length===0}/>{data&&<div className="table-scroll"><table><thead><tr><th>{t('common.campaign')}</th><th>{t('participants.h.result')}</th><th>{t('status.sent')}</th><th>{t('participants.h.clicked')}</th><th>{t('participants.h.submitted')}</th><th>{t('participants.h.reported')}</th></tr></thead><tbody>{data.map((r,i)=><tr key={i}><td>{r.campaign}</td><td>{r.assessment}</td><td>{date(r.sent_at)}</td><td>{date(r.clicked_at)}</td><td>{date(r.submitted_at)}</td><td>{date(r.reported_at)}</td></tr>)}</tbody></table></div>}</Modal>;
+  return <Modal title={t('participants.history_title',{name:person.name})} wide onClose={onClose}><LoadState loading={loading} error={error} empty={data?.length===0}/>{data&&<div className="table-scroll"><table><thead><tr><th>{t('common.campaign')}</th><th>{t('participants.h.result')}</th><th>{t('status.sent')}</th><th>{t('participants.h.clicked')}</th><th>{t('participants.h.submitted')}</th><th>{t('participants.h.reported')}</th></tr></thead><tbody>{data.map((r,i)=><tr key={i}><td>{r.campaign}</td><td>{assessmentLabel(r.assessment)}</td><td>{date(r.sent_at)}</td><td>{date(r.clicked_at)}</td><td>{date(r.submitted_at)}</td><td>{date(r.reported_at)}</td></tr>)}</tbody></table></div>}</Modal>;
 }
 
 export { Templates } from './TemplateManager';

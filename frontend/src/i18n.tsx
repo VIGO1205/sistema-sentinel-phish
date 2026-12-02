@@ -37,6 +37,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   useLayoutEffect(() => {
     currentLang = lang;
     document.documentElement.lang = lang;
+    document.title = translate('app.doc_title');
   }, [lang]);
 
   const setLang = useCallback((next: Lang) => {
