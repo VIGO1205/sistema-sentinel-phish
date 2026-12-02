@@ -6,6 +6,7 @@ import { Activity, ArrowDownRight, ArrowRight, CalendarDays, ChevronDown, Downlo
 import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis, BarChart, Bar, Cell } from 'recharts';
 import { Item, User, download, params, date } from './api';
 import { Badge, LoadState, PageTitle, TextLink, useLoad } from './components';
+import { dateLocale } from './api-locale';
 
 export function Dashboard({user,departments,onNavigate,onNew,notify}: {user:User;departments:Item[];onNavigate:(p:string)=>void;onNew:()=>void;notify:(s:string)=>void}) {
   const [department,setDepartment]=useState('');const [start,setStart]=useState('');const [end,setEnd]=useState('');const [campaign,setCampaign]=useState('');const[filters,setFilters]=useState(false);
