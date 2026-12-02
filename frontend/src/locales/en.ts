@@ -1,0 +1,35 @@
+import type { es } from './es';
+
+export const en: Record<keyof typeof es, string> = {
+  'lang.toggle': 'Change language',
+  'error.generic': 'The operation could not be completed ({status}).',
+  'error.file': 'The file could not be generated.',
+  'common.export_csv': 'Export CSV',
+  'common.no_context': 'No additional context',
+  'common.not_applicable': 'Not applicable',
+
+  'audit.title': 'Audit log',
+  'audit.description': 'Review logins, operations and recorded interactions.',
+  'audit.downloaded': 'Audit log downloaded.',
+  'audit.readonly': 'Read-only record. Sessions expire after 30 minutes of inactivity.',
+  'audit.search': 'Search actor, action or module…',
+  'audit.events': '{n} events',
+  'audit.col.action': 'Action / module',
+  'audit.col.actor': 'Actor',
+  'audit.col.outcome': 'Outcome',
+  'audit.col.date': 'Date and time',
+  'audit.col.detail': 'Details',
+  'audit.view_detail': 'View event details',
+  'audit.detail_title': 'Event details',
+  'audit.f.action': 'Action',
+  'audit.f.actor': 'Actor',
+  'audit.f.role': 'Role',
+  'audit.f.date': 'Date',
+  'audit.f.ip': 'IP',
+  'audit.f.session': 'Session',
+  'audit.f.context': 'Context',
+  'audit.automation': 'Automation',
+
+  'theme.to_light': 'Switch to light mode',
+  'theme.to_dark': 'Switch to dark mode',
+};
