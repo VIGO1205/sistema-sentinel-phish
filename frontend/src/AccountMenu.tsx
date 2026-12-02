@@ -1,11 +1,13 @@
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { ChevronDown, UserRound, Settings2, LogOut, LoaderCircle } from 'lucide-react';
 import { post, type User } from './api';
+import { useT } from './i18n';
 import './account.css';
 
 type Props = { user: User; onProfile: () => void; onLogout: () => void; onSettings: () => void; notify: (message: string) => void };
 
 export function AccountMenu({ user, onProfile, onLogout, onSettings, notify }: Props) {
+  const t = useT();
   const [open, setOpen] = useState(false);
   const [loggingOut, setLoggingOut] = useState(false);
   const root = useRef<HTMLDivElement>(null);
@@ -32,16 +34,16 @@ export function AccountMenu({ user, onProfile, onLogout, onSettings, notify }: P
     }
   }
   return <div className="account-menu" ref={root}>
-    <button ref={trigger} className="account-trigger" type="button" aria-label="Menú de usuario" aria-haspopup="menu" aria-expanded={open} aria-controls={open ? 'account-dropdown' : undefined} onClick={() => setOpen(!open)} onKeyDown={event => { if (event.key === 'ArrowDown' || event.key === 'ArrowUp') { event.preventDefault(); setOpen(true); } }}>
+    <button ref={trigger} className="account-trigger" type="button" aria-label={t('account.menu')} aria-haspopup="menu" aria-expanded={open} aria-controls={open ? 'account-dropdown' : undefined} onClick={() => setOpen(!open)} onKeyDown={event => { if (event.key === 'ArrowDown' || event.key === 'ArrowUp') { event.preventDefault(); setOpen(true); } }}>
       <span className="user-label"><strong>{user.name}</strong><small>{user.role}</small></span>
       <span className="user-avatar" aria-hidden="true">{initials}</span><ChevronDown className="account-chevron" size={14} aria-hidden="true"/>
     </button>
-    {open && <div className="account-dropdown" id="account-dropdown" role="menu" aria-label="Opciones de usuario" ref={menu} onKeyDown={menuKeys}>
+    {open && <div className="account-dropdown" id="account-dropdown" role="menu" aria-label={t('account.options')} ref={menu} onKeyDown={menuKeys}>
       <div className="account-identity" role="none"><strong>{user.name}</strong><span>{user.email}</span><small>{user.role}</small></div>
-      <button type="button" role="menuitem" tabIndex={-1} onClick={() => { close(); onProfile(); }}><UserRound size={17}/>Mi perfil</button>
-      {user.permissions.includes('settings:manage') && <button type="button" role="menuitem" tabIndex={-1} onClick={() => { close(); onSettings(); }}><Settings2 size={17}/>Configuración</button>}
+      <button type="button" role="menuitem" tabIndex={-1} onClick={() => { close(); onProfile(); }}><UserRound size={17}/>{t('app.profile')}</button>
+      {user.permissions.includes('settings:manage') && <button type="button" role="menuitem" tabIndex={-1} onClick={() => { close(); onSettings(); }}><Settings2 size={17}/>{t('nav.settings')}</button>}
       <div className="account-separator" role="separator"/>
-      <button type="button" role="menuitem" tabIndex={-1} className="account-logout" disabled={loggingOut} onClick={async () => { setLoggingOut(true); try { await post('/auth/logout'); onLogout(); } catch (error) { notify((error as Error).message); setLoggingOut(false); } }}>{loggingOut ? <LoaderCircle className="spin" size={17}/> : <LogOut size={17}/>}Cerrar sesión</button>
+      <button type="button" role="menuitem" tabIndex={-1} className="account-logout" disabled={loggingOut} onClick={async () => { setLoggingOut(true); try { await post('/auth/logout'); onLogout(); } catch (error) { notify((error as Error).message); setLoggingOut(false); } }}>{loggingOut ? <LoaderCircle className="spin" size={17}/> : <LogOut size={17}/>}{t('account.logout')}</button>
     </div>}
   </div>;
 }
