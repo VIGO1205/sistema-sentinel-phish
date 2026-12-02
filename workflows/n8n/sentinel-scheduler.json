@@ -1,0 +1,15 @@
+{
+  "id": "sentinel-scheduler",
+  "versionId": "9eec605d-15f8-4daf-b965-4acb4a1339b1",
+  "name": "Sentinel · Campañas programadas",
+  "active": false,
+  "nodes": [
+    {"id":"timer","name":"Cada minuto","type":"n8n-nodes-base.scheduleTrigger","typeVersion":1.2,"position":[250,300],"parameters":{"rule":{"interval":[{"field":"minutes","minutesInterval":1}]}}},
+    {"id":"manual","name":"Ejecutar manualmente","type":"n8n-nodes-base.manualTrigger","typeVersion":1,"position":[250,100],"parameters":{}},
+    {"id":"dispatch","name":"Procesar campañas pendientes","type":"n8n-nodes-base.httpRequest","typeVersion":4.2,"position":[510,200],"parameters":{"method":"POST","url":"http://127.0.0.1:8000/api/automation/tick","authentication":"genericCredentialType","genericAuthType":"httpHeaderAuth","options":{"timeout":120000}},"credentials":{"httpHeaderAuth":{"id":"sentinel-automation","name":"Sentinel Automation"}}}
+  ],
+  "connections": {"Cada minuto":{"main":[[{"node":"Procesar campañas pendientes","type":"main","index":0}]]},"Ejecutar manualmente":{"main":[[{"node":"Procesar campañas pendientes","type":"main","index":0}]]}},
+  "settings":{"executionOrder":"v1","timezone":"America/Lima"},
+  "pinData":{},
+  "tags":[]
+}

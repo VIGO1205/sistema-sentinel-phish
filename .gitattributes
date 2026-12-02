@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+# Preserve the exact bytes of archived scientific evidence and its checksums.
+/articulo/recibe/evidencia/** -text
+/articulo/evidencia_final/** -text
+
+*.docx binary
+*.pdf binary
+*.zip binary
+*.png binary
+*.ico binary

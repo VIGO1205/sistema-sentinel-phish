@@ -1,0 +1,31 @@
+﻿Origen,Comprobación,Estado,Evidencia o acción
+Directriz ReCIBE,Manuscrito de una columna,Verificado,Documento Word
+Directriz ReCIBE,Título en español e inglés,Verificado,Primera página
+Directriz ReCIBE,Resumen en ambos idiomas hasta 250 palabras,Verificado,226 y 203 palabras
+Directriz ReCIBE,Entre 3 y 8 palabras clave en ambos idiomas,Verificado,Seis palabras clave por idioma
+Directriz ReCIBE,Secciones numeradas jerárquicamente,Verificado,Secciones 1 a 9 y subsecciones
+Directriz ReCIBE,Tablas consecutivas con leyenda arriba,Verificado,Seis tablas editables
+Directriz ReCIBE,Figuras consecutivas con leyenda abajo,Verificado,Seis figuras con descripción
+Directriz ReCIBE,Ecuaciones como gráficos de 600 dpi con número a la derecha,Verificado,"Cuatro fórmulas centradas ópticamente; 600 dpi efectivos y números al margen derecho. Páginas 7, 9 y 11."
+Directriz ReCIBE,Referencias en formato APA,Revisado,Dieciséis referencias verificadas
+Directriz ReCIBE,Justificación si excede 30 páginas,No aplica al cierre,28 páginas en el render revisado; comprobar después de editar
+Checklist oficial,Conformidad con directrices de autores,Parcial: formato verificado; declaraciones pendientes,Revisión final del 20/11/2026. Completar los apartados reservados y revisar de nuevo antes de enviar.
+Checklist oficial,Originalidad y ausencia de envío simultáneo,Por confirmar por autores,Declaración al realizar el envío
+Checklist oficial,Anonimato del manuscrito,Verificado en esta versión,Texto y propiedades sin identidad de autores; conservar tras editar
+Checklist oficial,Lectura del protocolo de envío,Pendiente de autores,Enlace en la página de envíos
+Política ReCIBE,Comprobación de similitud,Pendiente de autores,Pendiente de herramienta institucional; la guía establece un máximo de 20 % de similitud con otro documento publicado. No se certifica aquí un porcentaje.
+Política ReCIBE,Declaración de uso de IA antes de referencias,Reservado para autores,Sección 8
+Política ReCIBE,Identificación de herramientas y versiones y fechas de IA,Reservado para autores,Completar conforme al uso real
+Política ReCIBE,Documentación de prompts y revisión humana,Reservado para autores,Completar con evidencias correspondientes
+Política ReCIBE,Notas de asistencia de IA en elementos visuales,Reservado para autores,Revisar cada tabla y figura
+Control científico del estudio,Origen sintético declarado,Verificado,Título y resúmenes y metodología y discusión
+Control científico del estudio,Datos y métricas del experimento final,Verificado,Paquete científico y trazabilidad de tablas
+Control científico del estudio,Selección por validación y prueba separada,Verificado,Metodología y resultados y límites de desarrollo
+Control científico del estudio,Interpretación de incertidumbre y comparaciones múltiples,Verificado,Tablas 4 y 6 y discusión
+Control científico del estudio,Distinción entre cobertura y eficacia educativa,Verificado,Resultados y discusión y conclusiones
+Información de autores,Financiamiento y conflictos y contribuciones,Reservado para autores,Secciones 7.1 a 7.3
+Información de autores,Disponibilidad de código y datos,Reservado para autores,Sección 7.4
+Revisión de presentación,Fórmulas centradas con independencia de la numeración,Verificado,"Centro visible a menos de 0,1 pt del centro del texto; números en margen derecho."
+Revisión de presentación,Resúmenes sin citas bibliográficas,Verificado,Resumen en español y abstract en inglés.
+Revisión de presentación,Comentarios y cambios pendientes en Word,Verificado,No hay comentarios ni marcas de inserción o eliminación.
+Revisión científica,Verificación humana de relevancia y calidad técnica,Pendiente de autores y arbitraje,La revisión técnica no sustituye la revisión científica independiente ni garantiza aceptación editorial.

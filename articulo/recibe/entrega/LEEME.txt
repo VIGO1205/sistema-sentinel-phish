@@ -1,0 +1,43 @@
+VERSIÓN ACTUAL: Articulo_Sentinel_ReCIBE_Revisado.docx
+Revisión final: fórmulas centradas y remisión explícita a Figura 6.
+El archivo sin el sufijo Revisado corresponde a la entrega anterior.
+Checklist actualizado y evaluación detallada en Evaluacion_final_ReCIBE.txt.
+
+MANUSCRITO PARA REVISIÓN DE AUTORES · ReCIBE · 20/11/2026
+
+El Word contiene el cuerpo del artículo con el experimento final del motor.
+Resultados y Discusión reúnen aproximadamente 4770 palabras y explican las
+seis tablas y seis figuras, con distinción entre selección predictiva,
+cobertura, resultados sintéticos e incertidumbre.
+
+Las dieciséis referencias actuales tienen registros bibliográficos o fuentes
+primarias comprobadas. Los resúmenes tienen 226 y 203 palabras.
+Las ecuaciones se insertaron como gráficos de 600 dpi. Las tablas son editables.
+La presentación elegida es Letter, una columna, márgenes de 2,5 cm y cuerpo
+Times New Roman de 12 puntos con interlineado 1,15; estos valores tipográficos
+son elecciones de maquetación, no requisitos específicos atribuidos a la revista.
+
+POR COMPLETAR POR LOS AUTORES
+- Autoría, orden, afiliaciones y correspondencia en un archivo separado.
+- Financiamiento, conflictos de interés y contribuciones.
+- Modalidad de acceso al código y a los datos sintéticos.
+- Declaración de uso de IA, referencias de herramientas y notas en tablas
+  o figuras que correspondan, conforme a su uso real.
+- Revisión científica humana y evaluación de similitud institucional.
+- Comprobaciones finales y lectura del protocolo de envío de ReCIBE.
+
+El documento es una versión anónima para revisión. Evite incorporar nombres,
+instituciones, agradecimientos o enlaces que revelen autoría en esa versión.
+El manuscrito conserva espacios visibles para sus declaraciones pendientes.
+
+Los resultados anteriores de 600 perfiles y 8400 registros no pertenecen a este
+manuscrito. Este estudio emplea tres datasets de 1600 decisiones y un contraste
+de políticas con 300 perfiles sintéticos bajo tres mecanismos.
+No se estableció superioridad concluyente del motor adaptativo.
+
+La lista de comprobación aplicada y los controles automáticos se conservan en
+Verificacion_manuscrito.json y Checklist_ReCIBE.csv. El cumplimiento editorial
+final incluye decisiones y declaraciones que deben confirmar los autores.
+
+Guía: https://recibe.cucei.udg.mx/index.php/ReCIBE/Guia
+Envíos: https://recibe.cucei.udg.mx/index.php/ReCIBE/about/submissions

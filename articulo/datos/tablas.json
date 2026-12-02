@@ -1,0 +1,359 @@
+{
+  "1": {
+    "title": "Síntesis crítica de evidencia primaria relevante",
+    "widths": [
+      1.16,
+      1.52,
+      1.95,
+      1.82
+    ],
+    "headers": [
+      "Fuente",
+      "Diseño o foco",
+      "Hallazgo pertinente",
+      "Implicación y límite"
+    ],
+    "rows": [
+      [
+        "Kumaraguru et al. (2009)",
+        "Formación integrada en el trabajo",
+        "Evidencia temprana favorable en condiciones de intervención delimitadas.",
+        "El contexto y el diseño condicionan la transferencia."
+      ],
+      [
+        "Lain et al. (2022)",
+        "Estudio organizacional longitudinal",
+        "La formación habitual no garantizó menor susceptibilidad; reporte colectivo útil.",
+        "Separar exposición, entrenamiento y detección."
+      ],
+      [
+        "Steves et al. (2020)",
+        "Phish Scale y ejercicios organizacionales",
+        "Pistas y alineación contextual modifican la dificultad humana.",
+        "Comparar campañas con dificultad caracterizada."
+      ],
+      [
+        "Ho et al. (2025)",
+        "Evaluación aleatorizada en salud",
+        "Valor práctico limitado de modalidades habituales de formación.",
+        "Incluir comparador y compromiso efectivo con el material."
+      ],
+      [
+        "Rozema y Davis (2026)",
+        "Reproducción con dificultad estandarizada",
+        "El entrenamiento no produjo efectos principales concluyentes.",
+        "Mantener un escenario nulo y controlar dificultad."
+      ],
+      [
+        "Czybik et al. (2026)",
+        "Personalización con LLM a gran escala",
+        "La personalización incrementó la susceptibilidad al mensaje dirigido.",
+        "Motiva una amenaza; no demuestra eficacia educativa defensiva."
+      ]
+    ],
+    "note": "Fuentes primarias verificadas; se comparan diseños y alcance, no se combinan sus tasas como si pertenecieran a una misma población. LLM: modelo de lenguaje de gran tamaño."
+  },
+  "2": {
+    "title": "Trazabilidad funcional y límites de evidencia del artefacto Sentinel",
+    "widths": [
+      1.05,
+      1.87,
+      1.76,
+      1.77
+    ],
+    "headers": [
+      "Módulo",
+      "Implementación inspeccionada",
+      "Verificación documentada",
+      "Alcance y límite"
+    ],
+    "rows": [
+      [
+        "Acceso y roles",
+        "FastAPI; sesiones opacas; permisos por endpoint.",
+        "Pruebas de login, rol, expiración y recuperación.",
+        "Control de acceso funcional; no auditoría integral de seguridad."
+      ],
+      [
+        "Campañas y outbox",
+        "Unicidad campaña/participante; bloqueo y reintento.",
+        "SMTP local; ausencia de duplicados en reintento normal.",
+        "Sin garantía de entrega exactamente una vez ante cualquier caída."
+      ],
+      [
+        "Consentimiento",
+        "Autorización, actividad y dominio antes de envío y reintento.",
+        "Reintento cancelado tras retirar consentimiento.",
+        "Control técnico; no sustituye autorización ética institucional."
+      ],
+      [
+        "Eventos y datos",
+        "PostgreSQL; fechas SMTP/POST; hash de token.",
+        "Un clic y un reporte confirmados en prueba local.",
+        "POST educativo no equivale al primer clic espontáneo."
+      ],
+      [
+        "Indicadores y reportes",
+        "Tasas por área y mes; exportación PDF, DOCX y XLSX.",
+        "Archivos y estructuras válidos; filtros y bitácora.",
+        "El dashboard inicial contiene tendencias ficticias programadas."
+      ],
+      [
+        "Adaptación e IA",
+        "Regla por área y nivel; conectores LangChain/LangFlow.",
+        "Reglas locales; contrato LangFlow con respuesta simulada.",
+        "Sin LLM externo ejecutado ni adaptación individual aprendida."
+      ],
+      [
+        "Automatización e infraestructura",
+        "n8n 2.46.6; PostgreSQL 18 nativo; Compose alternativo.",
+        "Flujo publicado; ejecución CLI con diez envíos locales.",
+        "Temporizador no ensayado por separado; Docker sin ejecución."
+      ]
+    ],
+    "note": "Fuente: código inspeccionado y registros históricos docs/VALIDACION.md, smoke.json y schedule.json. La suite documenta 16 casos satisfactorios. Las comprobaciones técnicas no constituyen datos de eficacia educativa."
+  },
+  "3": {
+    "title": "Especificación reproducible del escenario sintético principal",
+    "widths": [
+      1.55,
+      2.68,
+      2.22
+    ],
+    "headers": [
+      "Elemento",
+      "Valor o regla",
+      "Naturaleza del dato"
+    ],
+    "rows": [
+      [
+        "Unidades y condiciones",
+        "600 perfiles; 300 por condición.",
+        "Unidades totalmente artificiales."
+      ],
+      [
+        "Estratos",
+        "5 áreas; 60 perfiles por área y condición.",
+        "Intercepción fija por área; sin muestreo de organizaciones."
+      ],
+      [
+        "Exposiciones",
+        "7 momentos; 1 phishing + 1 legítimo por perfil y momento.",
+        "8 400 registros; prevalencia de clase fijada al 50%."
+      ],
+      [
+        "Vulnerabilidad latente",
+        "Normal con media 0 y desviación 0,75.",
+        "Dependencia intraindividual mediante un factor compartido."
+      ],
+      [
+        "Aprendizaje estático",
+        "Pendiente de clic: −0,065/mes; reporte: +0,055/mes.",
+        "Supuestos sobre el predictor logístico."
+      ],
+      [
+        "Ventaja adaptativa",
+        "γ = 0,16 para clic; 1,125γ para reporte.",
+        "Supuesto favorable, no efecto observado de IA."
+      ],
+      [
+        "Desafío compartido",
+        "q = [0; 0,08; −0,05; 0,10; −0,02; 0,06; 0].",
+        "Misma secuencia para ambas condiciones."
+      ],
+      [
+        "Reproducción e incertidumbre",
+        "Semilla 20261105; 2 000 remuestras; 500 réplicas por escenario.",
+        "Bootstrap por perfil y seis escenarios Monte Carlo."
+      ]
+    ],
+    "note": "Los predictores completos se especifican en el método y en analisis.py. No se generaron correos operativos ni se incorporaron estos datos a la base de la aplicación."
+  },
+  "4": {
+    "title": "Desenlaces basales y finales del escenario sintético",
+    "widths": [
+      1.91,
+      1.11,
+      1.11,
+      1.11,
+      1.21
+    ],
+    "headers": [
+      "Métrica",
+      "Basal\nEstática",
+      "Basal\nAdaptativa",
+      "Mes 6\nEstática",
+      "Mes 6\nAdaptativa"
+    ],
+    "rows": [
+      [
+        "Clic ante phishing",
+        "110/300 (36,7%)",
+        "103/300 (34,3%)",
+        "87/300 (29,0%)",
+        "36/300 (12,0%)"
+      ],
+      [
+        "Reporte de phishing",
+        "111/300 (37,0%)",
+        "107/300 (35,7%)",
+        "140/300 (46,7%)",
+        "212/300 (70,7%)"
+      ],
+      [
+        "Reporte sin clic",
+        "79/300 (26,3%)",
+        "71/300 (23,7%)",
+        "110/300 (36,7%)",
+        "186/300 (62,0%)"
+      ],
+      [
+        "Falsa alarma en legítimo",
+        "15/300 (5,0%)",
+        "15/300 (5,0%)",
+        "17/300 (5,7%)",
+        "11/300 (3,7%)"
+      ],
+      [
+        "Exactitud balanceada de reporte",
+        "66,0%",
+        "65,3%",
+        "70,5%",
+        "83,5%"
+      ],
+      [
+        "Discriminabilidad d′",
+        "1,30",
+        "1,26",
+        "1,49",
+        "2,31"
+      ]
+    ],
+    "note": "Cada condición incluye 300 perfiles y, por momento, 300 mensajes de cada clase. Clic y reporte pueden coexistir. Exactitud balanceada = (sensibilidad de reporte + especificidad)/2; d′ usa tasas corregidas. Las tasas no provienen de participantes humanos."
+  },
+  "5": {
+    "title": "Estimandos del contraste sintético adaptativo frente al estático",
+    "widths": [
+      2.48,
+      0.79,
+      1.44,
+      0.62,
+      1.12
+    ],
+    "headers": [
+      "Estimando",
+      "Valor",
+      "IC del 95%",
+      "p",
+      "Método"
+    ],
+    "rows": [
+      [
+        "Diferencia final en reporte sin clic (pp)",
+        "25,3",
+        "[17,7; 32,7]",
+        "< 0,001",
+        "Bootstrap; Fisher"
+      ],
+      [
+        "Razón de riesgos del reporte sin clic",
+        "1,69",
+        "[1,43; 2,03]",
+        "No aplica",
+        "Bootstrap"
+      ],
+      [
+        "Diferencia de cambios basal-final (pp)",
+        "28,0",
+        "[18,7; 37,3]",
+        "No aplica",
+        "Bootstrap pareado por perfil"
+      ],
+      [
+        "Razón de momios de condición × mes",
+        "1,25",
+        "[1,17; 1,33]",
+        "< 0,001",
+        "Logístico; sándwich agrupado"
+      ],
+      [
+        "Diferencia final de falsas alarmas (pp)",
+        "-2,0",
+        "[-5,3; 1,3]",
+        "0,333",
+        "Bootstrap; Fisher"
+      ]
+    ],
+    "note": "Datos sintéticos. pp: puntos porcentuales. Intervalos percentiles de 2 000 remuestras estratificadas por área y condición, excepto la interacción logística, cuyo intervalo es robusto agrupado por perfil. Fisher proporciona los valores p de las dos diferencias finales. No aplica indica que no se añadió otra prueba al estimando. Un valor p pequeño no verifica eficacia humana."
+  },
+  "6": {
+    "title": "Sensibilidad Monte Carlo a aprendizaje supuesto y pérdidas finales",
+    "widths": [
+      1.3,
+      0.47,
+      0.78,
+      1.34,
+      1.6,
+      0.96
+    ],
+    "headers": [
+      "Escenario",
+      "γ",
+      "Retención",
+      "Δ media ± EE_MC (pp)",
+      "Rango central 95% (pp)",
+      "Sesgo medio (pp)"
+    ],
+    "rows": [
+      [
+        "Nulo",
+        "0,00",
+        "100,0%",
+        "0,11 ± 0,18",
+        "[-7,33; 8,33]",
+        "0,00"
+      ],
+      [
+        "Aprendizaje menor",
+        "0,08",
+        "100,0%",
+        "14,09 ± 0,18",
+        "[6,67; 22,84]",
+        "0,00"
+      ],
+      [
+        "Escenario base",
+        "0,16",
+        "100,0%",
+        "27,60 ± 0,18",
+        "[20,00; 35,67]",
+        "0,00"
+      ],
+      [
+        "Aprendizaje mayor",
+        "0,24",
+        "100,0%",
+        "38,81 ± 0,17",
+        "[31,82; 46,51]",
+        "0,00"
+      ],
+      [
+        "Pérdida MCAR",
+        "0,16",
+        "80,0%",
+        "27,28 ± 0,20",
+        "[18,10; 35,45]",
+        "-0,32"
+      ],
+      [
+        "Pérdida MNAR",
+        "0,16",
+        "78,9%",
+        "28,94 ± 0,20",
+        "[19,93; 37,62]",
+        "1,34"
+      ]
+    ],
+    "note": "Cada escenario contiene 500 réplicas. Δ = reporte sin clic adaptativo menos estático en el momento seis. El rango central describe la distribución de realizaciones, no un IC del efecto poblacional. Sesgo: diferencia de casos observados menos diferencia en la cohorte completa de la misma réplica. En el nulo, 5,2% de intervalos excluyeron cero; EE_MC = 0,99 pp. MCAR: pérdida completamente aleatoria; MNAR: pérdida dependiente de vulnerabilidad latente."
+  }
+}

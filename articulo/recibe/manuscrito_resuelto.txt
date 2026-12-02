@@ -1,0 +1,320 @@
+@TITLE Evaluación sintética de un motor de aprendizaje automático para simulaciones adaptativas de phishing
+@ENGLISH Synthetic evaluation of a machine learning engine for adaptive phishing simulations
+
+@ABSTRACT_ES
+Objetivo: desarrollar y evaluar un motor de recomendación de prácticas de phishing integrado en una plataforma de concientización, distinguiendo desempeño predictivo, cobertura de contenidos y ganancia bajo simulación. Metodología: se aplicó CRISP-DM a tres conjuntos sintéticos independientes de 160 perfiles y 1600 decisiones cada uno. Se compararon regresión logística, Random Forest, SVM calibrada, Voting y Stacking mediante particiones por perfil de 70/15/15 %, validación cruzada interna y 180 ensayos Optuna. El ganador se congeló antes de examinar prueba. Su réplica operativa se evaluó frente a cuatro estrategias con 300 perfiles nuevos, tres mecanismos generadores y doce prácticas, mediante postest común y contrastes pareados. Resultados: la regresión logística obtuvo el menor Brier medio de validación, 0,2346; en prueba alcanzó Brier 0,2392, F1 macro 0,5935, AUC ROC 0,6209 y exactitud del 60,00 %. Las comparaciones entre modelos no fueron concluyentes tras ajuste Holm. La estrategia adaptativa cubrió los cinco escenarios en todas las evaluaciones y aumentó sus aciertos del 46,83 % al 49,87 %. Su diferencia frente a cobertura sin aprendizaje automático fue de 0,017 puntos porcentuales, con IC del 95 % de −0,133 a 0,156. Conclusiones: la plataforma permite comparar modelos y auditar recomendaciones, pero la mejor selección predictiva y la cobertura completa no demostraron una ventaja concluyente del componente predictivo sobre reglas equivalentes. Los resultados corresponden a mecanismos sintéticos y no establecen eficacia educativa en personas.
+@KEYWORDS_ES phishing; aprendizaje automático; concientización en ciberseguridad; CRISP-DM; datos sintéticos; simulación adaptativa.
+
+@ABSTRACT_EN
+Objective: To develop and evaluate a phishing-practice recommendation engine within a security-awareness platform while distinguishing predictive performance, content coverage, and simulated learning gains. Methods: CRISP-DM guided three independent synthetic datasets, each comprising 160 profiles and 1,600 decisions. Logistic regression, Random Forest, calibrated SVM, Voting, and Stacking were compared using participant-grouped 70/15/15% partitions, internal cross-validation, and 180 Optuna trials. The winner was frozen before test evaluation. Its operational replica was compared with four policies using 300 new profiles, three data-generating mechanisms, twelve practice rounds, a common post-test, and paired contrasts. Results: Logistic regression achieved the lowest mean validation Brier score, 0.2346; mean test Brier was 0.2392, macro-F1 was 0.5935, ROC AUC was 0.6209, and accuracy was 60.00%. Between-model comparisons were inconclusive after Holm adjustment. The adaptive policy covered all five scenarios in every evaluation and increased correct decisions from 46.83% to 49.87%. Its difference from coverage without machine learning was 0.017 percentage points, with a 95% confidence interval from −0.133 to 0.156. Conclusions: The platform supports model comparison and auditable recommendations, but predictive selection and complete coverage did not establish a conclusive benefit of model-based risk estimates over equivalent rules. Findings are conditional on synthetic mechanisms and do not establish educational effectiveness in humans.
+@KEYWORDS_EN phishing; machine learning; cybersecurity awareness; CRISP-DM; synthetic data; adaptive simulation.
+
+# 1 Introducción
+
+La concientización frente al phishing exige decidir qué mensajes merecen atención, qué señales justifican un reporte y cómo actuar ante solicitudes aparentemente legítimas. Una plataforma de entrenamiento puede presentar ejercicios convincentes y registrar interacciones sin demostrar que sus usuarios distinguen mejor las comunicaciones maliciosas. La evaluación debe relacionar el contenido presentado con la decisión observada y con la dificultad del ejercicio. De lo contrario, una tasa de clic menor puede atribuirse a mensajes más fáciles, a cambios de exposición o a ausencia de respuesta, antes que a una mejora de reconocimiento.
+
+La literatura de campo ofrece motivos para examinar esa relación con cautela. Lain et al. (2022) estudiaron simulaciones durante quince meses en una organización y encontraron resultados que cuestionan beneficios asumidos del entrenamiento integrado; también destacaron el valor del reporte colectivo. Ho et al. (2025), mediante un experimento organizacional aleatorizado, observaron beneficios limitados de modalidades habituales de formación. Estos trabajos no permiten concluir que toda capacitación sea ineficaz. Señalan que el beneficio depende de la intervención y de cómo se mide, y que disponer de campañas automatizadas constituye un resultado tecnológico diferente de demostrar aprendizaje.
+
+La adaptación agrega otra capa de evaluación. Un sistema puede utilizar el historial de un participante para seleccionar el siguiente ejercicio, pero el acierto de esa selección depende de la calidad de las probabilidades estimadas y de la política que las convierte en decisiones. Un modelo puede anticipar parcialmente quién cometerá un error y aun así no elegir una práctica que genere más aprendizaje. A su vez, una regla que garantiza diversidad temática puede mejorar la cobertura sin necesitar un modelo predictivo. Examinar por separado estos componentes permite atribuir con mayor precisión el valor de cada mecanismo.
+
+El presente trabajo desarrolla Sentinel, una plataforma que conecta la gestión de simulaciones con un laboratorio de aprendizaje automático. El laboratorio aplica CRISP-DM, compara cinco candidatos y expone sus predicciones mediante FastAPI a una interfaz de administración. El objetivo predictivo es la probabilidad de una decisión incorrecta del participante antes de presentar una práctica. No se entrena un detector de correos a partir de su contenido ni un modelo de lenguaje para redactar mensajes. La recomendación utiliza metadatos del ejercicio y conductas anteriores, mientras los escenarios educativos se representan mediante un catálogo controlado.
+
+El objetivo general es evaluar computacionalmente la selección de modelos y el valor adicional de sus riesgos estimados dentro de una política adaptativa, manteniendo trazabilidad entre datos, configuración, predicciones y resultados. Se plantean tres preguntas: PI1, ¿qué desempeño predictivo muestran tres modelos clásicos y dos ensambles híbridos bajo separación por participante?; PI2, ¿qué aporta la política adaptativa en cobertura y postest frente a asignación aleatoria, reglas y una referencia de cobertura sin modelo?; y PI3, ¿cómo limitan la interpretación la variabilidad entre réplicas, los mecanismos del generador y la representación del aprendizaje?
+
+La contribución consiste en una integración tecnológica evaluable, un protocolo que congela la selección antes de consultar prueba y una comparación que conserva reglas equivalentes al retirar el componente predictivo. La evaluación utiliza datos sintéticos para permitir inspección y repetición del experimento sin atribuir observaciones a personas inexistentes. Sus resultados establecen el comportamiento del procedimiento bajo supuestos explícitos; la transferencia a una organización requiere evidencia adicional. Esta delimitación permite discutir el resultado no concluyente del motor como un hallazgo sobre el diseño evaluado, en lugar de reemplazarlo por una afirmación de mejora no sustentada.
+
+# 2 Fundamentos y trabajos relacionados
+
+## 2.1 Dificultad del ejercicio y medición del comportamiento
+
+La dificultad de un mensaje depende de sus indicios y de la relación entre su premisa y las actividades del destinatario. Steves et al. (2020) desarrollaron la Phish Scale para interpretar variaciones en las tasas de interacción considerando esos componentes. La guía de Dawkins y Jacobs (2023) proporciona pasos de aplicación y hojas de trabajo. Este enfoque resulta pertinente porque una comparación de campañas puede confundir cambios de capacidad con cambios del material presentado. En Sentinel, los niveles uno a tres son etiquetas de diseño del catálogo; no equivalen a una puntuación validada de la Phish Scale.
+
+Rozema y Davis (2026) aportan una reproducción de campo que considera dificultad mediante la Phish Scale y evalúa resultados organizacionales. Su trabajo refuerza la necesidad de contextualizar las medidas y conservar referencias para atribuir un efecto al entrenamiento. En este estudio se adopta esa preocupación metodológica, aunque el origen sintético impide trasladar sus conclusiones sobre empleados a los perfiles generados.
+
+La inclusión de controles legítimos permite distinguir el reconocimiento de phishing de la tendencia a reportar cualquier mensaje. En el generador del estudio, una respuesta incorrecta ante phishing representa no identificarlo, mientras una respuesta incorrecta ante un control representa una falsa alarma. Ambas se integran en un objetivo binario para estimar riesgo de decisión. Esta simplificación facilita el entrenamiento, pero exige conservar el tipo de mensaje al describir errores y evita interpretar la exactitud agregada como una tasa específica de detección de phishing.
+
+## 2.2 Selección de modelos y calidad probabilística
+
+Los candidatos representan capacidades complementarias. Random Forest combina árboles aleatorizados para capturar relaciones e interacciones (Breiman, 2001); SVM establece fronteras mediante funciones de núcleo (Cortes & Vapnik, 1995); la regresión logística constituye una referencia de menor complejidad. Voting combina probabilidades mediante pesos y Stacking entrena un combinador sobre predicciones fuera de muestra, siguiendo el principio de generalización apilada de Wolpert (1992). Denominamos híbridos a los dos ensambles heterogéneos; no se propone un algoritmo nuevo ni una combinación con un modelo generativo.
+
+La búsqueda de hiperparámetros también puede sobreajustarse. Cawley y Talbot (2010) muestran que optimizar un criterio estimado con variabilidad puede introducir sesgo de selección comparable a las diferencias entre algoritmos. Kapoor y Narayanan (2023) documentan problemas de fuga de información que comprometen conclusiones de estudios basados en aprendizaje automático. Por ello, separar personas entre conjuntos y ajustar el preprocesamiento dentro de cada fold son condiciones centrales del protocolo, aunque no resuelven por sí solas la representatividad del generador.
+
+El motor necesita probabilidades para ordenar candidatos, de modo que la evaluación debe examinar algo más que clasificación con un umbral fijo. Brier cuantifica el error cuadrático probabilístico, AUC describe discriminación y los diagramas de calibración contrastan riesgos con frecuencias observadas. La distinción entre discriminación y calibración está desarrollada por Van Calster et al. (2019). Aquí se utiliza como fundamento de evaluación probabilística, sin trasladar al contexto de ciberseguridad recomendaciones clínicas de esa literatura.
+
+## 2.3 Organización del desarrollo y alcance de la simulación
+
+CRISP-DM organiza el trabajo en comprensión del problema, comprensión de datos, preparación, modelado, evaluación y despliegue, con relaciones iterativas entre fases (IBM, s. f.). En este estudio, cada fase produce una salida verificable, como el objetivo operacional, el diccionario, las particiones, los ensayos o el artefacto de inferencia. El orden de la interfaz refleja ese ciclo, pero la aplicación metodológica se acredita mediante decisiones y evidencias conservadas.
+
+Para la evaluación sintética se adoptó la separación de objetivos, mecanismos generadores, estimandos, métodos y medidas de desempeño propuesta en ADEMP por Morris et al. (2019). La simulación permite comparar procedimientos con perfiles y condiciones controlados. Sus conclusiones permanecen condicionadas al mecanismo utilizado, y su precisión depende de las réplicas y del análisis de incertidumbre. CRISP-DM organiza el desarrollo del motor; ADEMP ayuda a explicitar qué puede concluirse del experimento que lo evalúa.
+
+# 3 Metodología
+
+## 3.1 Diseño y arquitectura del artefacto
+
+Se realizó un estudio de desarrollo tecnológico con dos experimentos conectados: comparación predictiva de cinco candidatos y evaluación de cinco estrategias de asignación de prácticas. El protocolo de cierre se guardó antes de iniciar ambos trabajos. Se mantuvieron las semillas, presupuestos y condiciones establecidos, sin buscar una ejecución favorable después de observar los resultados. La Figura 1 relaciona las responsabilidades del artefacto con las etapas experimentales.
+
+@FIGURE 1
+Arquitectura del artefacto y separación entre entrenamiento y evaluación de políticas. React administra experiencias y campañas; Streamlit organiza el laboratorio; FastAPI comunica ambos entornos y sirve las predicciones. Las flechas representan flujo funcional. Los dos experimentos utilizan cohortes distintas y mantienen congelado el modelo antes del contraste de políticas.
+
+La aplicación se desplegó en Docker con una interfaz React, un servicio FastAPI, almacenamiento PostgreSQL y un laboratorio Streamlit. El entorno de pruebas incorpora Mailpit para inspeccionar comunicaciones locales y un servicio n8n para automatización. Estos servicios permiten operar el laboratorio y comprobar la instrumentación; las métricas científicas de este trabajo se obtuvieron del generador y del motor Python, no de una campaña observada en empleados ni de un ensayo de entrega de correo en organizaciones externas.
+
+La activación del modelo en el dashboard es independiente del entrenamiento. Para la evaluación de políticas se cargó explícitamente la réplica cero del modelo seleccionado, identificada por su checksum. Así se evita que una activación previa cambie qué modelo produjo el resultado experimental. La exportación reúne datos, código archivado, configuraciones, predicciones y salidas, mientras el manuscrito presenta una selección de seis tablas y seis figuras.
+
+## 3.2 Aplicación de las seis fases de CRISP-DM
+
+En comprensión del problema se definió como decisión operacional elegir una próxima práctica y como objetivo predictivo anticipar un error del participante. El criterio primario de selección fue Brier y el criterio de evaluación de políticas fue el contraste de aciertos sobre un test común. Esta separación evita usar como sinónimos riesgo del participante, error del modelo y ganancia de aprendizaje.
+
+En comprensión de datos se examinaron calidad, distribuciones, errores por escenario y nivel, evolución por ronda y asociaciones. En preparación se construyeron variables de historial únicamente con decisiones anteriores, se excluyeron identificadores y etiquetas actuales y se separaron perfiles completos. En modelado se aplicaron pipelines y búsqueda de hiperparámetros con validación interna. En evaluación se congelaron configuraciones y ganador antes de consultar prueba y se compararon estrategias con un modelo fijo. En despliegue se habilitaron inferencia, selección explícita de versión y exportación verificable. Los resultados de cada fase se conservaron para inspección; su existencia no se interpretó como validación educativa.
+
+## 3.3 Generación de datos y representación del historial
+
+Cada réplica predictiva contiene 160 perfiles con diez prácticas, equivalentes a 1600 decisiones. Las semillas son 2026, 3035 y 4044. Los perfiles se generan de nuevo en cada réplica, en lugar de realizar tres particiones del mismo dataset. El conjunto inicial utiliza el mecanismo heterogéneo, una proporción esperada de controles legítimos de 0,30, contaminación de 0,08 y tasa de aprendizaje supuesta de 0,12. La Tabla 1 resume las unidades y condiciones de ambos experimentos.
+
+@TABLE 1
+
+El espacio de candidatos contiene cinco escenarios —documento compartido, aprobación de solicitud, actualización de cuenta, encuesta y notificación—, tres variantes, tres niveles y dos tipos de mensaje, para un total de noventa combinaciones. El generador asigna habilidad general, afinidades por escenario y cautela mediante distribuciones normales centradas en cero, con desviaciones 0,90, 0,55 y 0,55. Estas variables latentes afectan las respuestas, pero no están disponibles para los candidatos predictivos ni para la política de recomendación.
+
+La respuesta de error se obtiene mediante una variable Bernoulli cuya probabilidad incorpora contaminación aleatoria, como se muestra en la ecuación (1). La función σ es logística y η es la contaminación. En el mecanismo heterogéneo, el predictor z combina intercepto −0,80, incremento 0,62 por nivel sobre el inicial, habilidad, afinidad y aprendizaje acumulado. La cautela aporta un término positivo en controles legítimos y uno de −0,35 veces su valor en phishing. También se incorporan efectos fijos de escenario y variante, conservados en el código archivado.
+
+@EQUATION 1
+
+Los mecanismos no lineal y de cambio añaden una interacción sinusoidal de habilidad y escenario, un incremento en determinados ejercicios avanzados y una interacción entre cautela y tipo de mensaje. El mecanismo de cambio agrega, desde la sexta ronda, un desplazamiento de 0,65 en aprobación y notificación, y de −0,20 en los demás escenarios. Estos mecanismos se emplean para sensibilidad predictiva y comparación de políticas; no representan organizaciones observadas ni distribuciones estimadas a partir de ellas.
+
+Después de cada respuesta, el aprendizaje latente del escenario se incrementa según la ecuación (2). L representa el estado acumulado, λ vale 0,12 y el error actual y vale uno cuando la decisión es incorrecta. El denominador produce rendimientos decrecientes y el término del numerador asigna mayor incremento después de un error. Esta ley es una hipótesis computacional; su forma no fue aprendida ni validada con personas. En particular, el nivel del ejercicio no determina directamente el incremento de aprendizaje.
+
+@EQUATION 2
+
+Se utilizaron once predictores: conteo previo de decisiones, tasa previa de error, tasa previa de falsas alarmas, conteo y tasa de error del escenario, error reciente de las últimas tres decisiones, nivel, tipo de mensaje, repeticiones exactas, escenario y variante. Las tasas históricas se suavizan con un prior Beta(1,1); el error reciente vale 0,50 cuando no hay historial. La fila se construye antes de incorporar la respuesta actual. Se excluyen identificador, ronda como predictor directo, decisión actual, error actual y origen de los datos. No se utilizan atributos demográficos ni texto del mensaje.
+
+## 3.4 Separación de datos y búsqueda de hiperparámetros
+
+La partición externa reserva 112 perfiles para entrenamiento, 24 para validación y 24 para prueba en cada réplica: 1120, 240 y 240 filas, respectivamente. Los grupos no se solapan dentro de una réplica. La validación interna utiliza tres folds por participante dentro de entrenamiento. El protocolo responde a generalización a perfiles nuevos con historial disponible; no evalúa exclusivamente la primera interacción de una persona ni una separación temporal externa, aunque el software admite esta última.
+
+Los predictores numéricos se estandarizan y las categorías se codifican mediante one-hot con manejo de categorías desconocidas. El preprocesamiento se ajusta dentro del conjunto de entrenamiento correspondiente a cada fold. SVM utiliza núcleo RBF y calibración sigmoide con un subconjunto interno separado por perfil. Stacking entrena su combinador logístico con predicciones fuera de fold de RF y SVM; Voting valida el promedio ponderado de las tres bases como un procedimiento completo. Los estimadores se implementaron con scikit-learn (Pedregosa et al., 2011).
+
+Se usó Optuna con muestreo TPE, un ensayo inicial de referencia y poda por mediana después de cinco ensayos iniciales, con un paso de calentamiento entre folds (Akiba et al., 2019). Cada candidato dispuso de hasta doce ensayos y 300 segundos por réplica. El límite temporal se comprueba entre ensayos y no garantiza interrumpir un ajuste individual exactamente al cumplirse ese tiempo. La Tabla 2 especifica espacios y ejecución. Las advertencias de no convergencia se consideran ajustes no válidos; los máximos fueron 2000 iteraciones para RL y 50 000 para SVM. La poda reduce evaluaciones de folds y no representa early stopping por épocas.
+
+@TABLE 2
+
+Dentro de cada réplica, la búsqueda maximiza −Brier en los folds de entrenamiento. Después se ajusta cada candidato con la configuración seleccionada y se calcula su desempeño en validación externa. El ganador corresponde al mayor promedio de −Brier de validación entre las tres réplicas; los empates siguen el orden fijo del catálogo. Solo entonces se calculan predicciones de prueba. La referencia constante aprende la prevalencia de error en entrenamiento y no participa como sexto candidato elegible. Esta regla impide sustituir al ganador por otro algoritmo porque obtenga un resultado de prueba ligeramente favorable.
+
+## 3.5 Métricas y diagnósticos predictivos
+
+La métrica primaria es Brier, definida en la ecuación (3), donde y indica el error y la predicción expresa su probabilidad estimada. Un valor menor indica menor error cuadrático probabilístico. Se reportan además exactitud, exactitud balanceada, F1 macro, precisión y sensibilidad para la clase error, AUC ROC y precisión media (AP) de la curva precisión-recall. La clasificación utiliza umbral 0,50 sin optimización posterior en prueba. Las métricas agregadas son promedios entre réplicas; las curvas y la matriz de confusión corresponden a la réplica cero.
+
+@EQUATION 3
+
+Se calcularon curvas de aprendizaje por tamaño, conservando la configuración elegida y una validación compartida. Las fracciones se aplicaron a perfiles completos, con tamaños efectivos determinados por redondeo. La importancia por permutación del ganador se calculó en validación con cinco permutaciones por predictor, informando disminución media de −Brier y desviación. Es una medida descriptiva, susceptible a correlación entre variables, y no identifica efectos causales.
+
+La sensibilidad predictiva empleó perfiles nuevos con semilla 9933, tres mecanismos y contaminaciones 0,08 y 0,18. Se aplicaron los modelos de la réplica cero sin reajustarlos, para seis condiciones relacionadas por candidato. La prueba de sensibilidad no vuelve a elegir un ganador y no constituye validación externa con datos reales. Los segmentos por escenario, nivel y tipo se conservaron para localizar comportamientos, evitando conclusiones firmes en celdas pequeñas.
+
+## 3.6 Políticas de asignación y postest común
+
+La estrategia adaptativa cubre primero los cinco escenarios. Después prioriza escenarios con exposición no mayor que el mínimo observado más uno, y combina 70 % de error histórico suavizado y 30 % de riesgo medio estimado. Cada escenario comienza en nivel uno; dos aciertos consecutivos en el mismo nivel permiten subir y un error reduce un nivel, dentro de los límites uno a tres. Se conserva una cuota acumulada aproximada de 30 % de controles legítimos y se penalizan repeticiones exactas y de variante. La proximidad al riesgo objetivo 0,35 funciona como criterio secundario de ordenación; no es una tasa de error alcanzada por el modelo ni un óptimo educativo demostrado.
+
+Se compararon cuatro referencias: asignación aleatoria uniforme entre candidatos; reglas basadas en el error histórico por escenario; cobertura y refuerzo sin aprendizaje automático; y una estrategia anterior centrada en proximidad al riesgo objetivo, sin la restricción nueva de cobertura. La referencia de reglas prioriza el mayor error suavizado, alterna variantes, asigna nivel uno si esa tasa supera 0,50 y nivel dos en otro caso, y presenta un control cada tres rondas. La referencia de cobertura conserva las mismas reglas, cuotas y progresión del motor adaptativo, pero reemplaza los riesgos por 0,50 sin consultar el modelo. Este control de ablación permite examinar qué añade la información predictiva sobre el diseño observable. Las reglas completas y el desempate se conservan en el código para permitir su reproducción.
+
+La comparación utilizó 100 perfiles nuevos por réplica, tres semillas —19001, 20010 y 21019—, tres mecanismos y doce prácticas por estrategia. Se obtuvieron 300 perfiles y 900 combinaciones de perfil y mecanismo por brazo. Los perfiles latentes y números aleatorios se comparten entre estrategias y mecanismos, mientras cada estrategia conserva su historial y aprendizaje. Este emparejamiento reduce variación ajena a la elección de prácticas, pero también implica dependencia entre condiciones.
+
+El test común contiene veinte ítems: cinco escenarios, niveles uno y tres, dos tipos y variante C. Se evalúa antes y después de las prácticas sin actualizar aprendizaje durante el test. Ambos momentos usan la posición generadora doce, por lo que en el mecanismo de cambio el desplazamiento de distribución está presente también en el pretest. Las realizaciones aleatorias de pretest y postest son distintas, aunque compartidas entre estrategias. La composición excluye el nivel dos y otras variantes; sus resultados no representan transferencia a mensajes inéditos. La dosis es idéntica entre brazos y ninguna política utiliza el postest para seleccionar ejercicios.
+
+## 3.7 Incertidumbre y comprobación de reproducibilidad
+
+Para los modelos se usaron 1000 remuestreos bootstrap pareados de grupos participante-réplica e intercambio aleatorio de predicciones de grupos completos. Validación y prueba contienen 72 grupos cada una. Las diferencias comparan −Brier y se ajustan mediante Holm sobre las diez parejas de candidatos dentro de cada conjunto (Holm, 1979). Los intervalos percentiles del 95 % son individuales; el ajuste de p-valores no los convierte en intervalos simultáneos. Las comparaciones de validación se consideran exploratorias porque ese conjunto también participa en la selección.
+
+En las políticas, el estimando es la diferencia media del postest entre la estrategia adaptativa y cada referencia, promediada primero entre mecanismos dentro del perfil, como indica la ecuación (4). A es la proporción de aciertos, N vale 300 y M vale tres. Se utilizaron 1000 remuestreos pareados por perfil, permutaciones de signos y corrección Holm entre cuatro referencias. Así, las 900 combinaciones no se tratan como 900 sujetos independientes. La ganancia dentro de cada estrategia se describe por separado del contraste entre estrategias.
+
+@EQUATION 4
+
+El protocolo conserva versiones, semillas, particiones, predicciones, ensayos y código original con SHA-256. El entorno de entrenamiento fue Python 3.12.16, NumPy 2.5.4, pandas 2.3.3, SciPy 1.18.1, scikit-learn 1.9.1, joblib 1.6.0 y Optuna 5.1.0, en Linux x86_64 con un hilo nativo. Los tiempos se interpretan como registros de esa ejecución. Una auditoría verificó coherencia de métricas, integridad, dosis y pertenencia de la evaluación al modelo. La repetición numérica utilizó una salida independiente y el código archivado; no se tomaron sus identificadores como perfiles adicionales del estudio.
+
+# 4 Resultados
+
+## 4.1 Calidad y estructura de los datos generados
+
+En el conjunto inicial se observaron 762 decisiones incorrectas y 838 correctas, equivalentes a 47,62 % y 52,38 % de las 1600 filas. Los controles legítimos representaron 482 registros, 30,12 %, próximos a la proporción configurada. No se encontraron valores faltantes ni duplicados de perfil y ronda. Cada persona sintética conservó diez decisiones, lo que permitió mantener iguales tamaños externos en las tres réplicas. Estas comprobaciones establecen consistencia estructural del archivo; no acreditan que sus frecuencias reproduzcan una población laboral.
+
+El error agregado aumentó con el nivel de diseño: 39,14 % en nivel uno, 48,01 % en nivel dos y 55,66 % en nivel tres, con 534, 527 y 539 decisiones, respectivamente. La Figura 2 muestra también diferencias por escenario. El patrón es coherente con el incremento explícito del predictor generador por nivel; por tanto, constituye una comprobación del mecanismo configurado y no una validación humana de la dificultad de las plantillas. Los grupos incorporan tanto phishing como controles, cuyas tasas pueden diferir.
+
+@FIGURE 2
+Exploración descriptiva del conjunto inicial de 1600 decisiones. A presenta errores por escenario y nivel; B agrega ambos tipos de mensaje dentro de cada nivel; C muestra el error por ronda; D representa correlaciones de Spearman de variables seleccionadas. Son asociaciones descriptivas de decisiones longitudinales generadas. No se utilizaron estos gráficos para volver a seleccionar variables en prueba.
+
+La evolución por ronda no fue monótona: el error pasó de 54,4 % al inicio a 38,8 % en la quinta práctica y terminó en 53,1 %. Esta trayectoria evidencia que una ley latente de aprendizaje creciente no obliga a observar una curva decreciente en una muestra finita con ejercicios de distinta dificultad. La exposición aleatoria modifica escenario, variante, nivel y tipo en cada ronda. Interpretar únicamente la primera y última proporción habría ocultado esta variación y habría sido insuficiente para comparar estrategias.
+
+La asociación de mayor magnitud entre las variables numéricas y el error correspondió al nivel, con Spearman de aproximadamente 0,135. El error reciente mostró una relación positiva pequeña, cercana a 0,117. Estas magnitudes indican señal observable limitada bajo el mecanismo, a pesar de que ciertas variables participan en su construcción. La habilidad y afinidad latentes, que explican parte de la heterogeneidad, permanecen fuera del conjunto predictivo. Los p-valores exploratorios no se emplearon para excluir predictores ni para afirmar independencia entre decisiones del mismo perfil.
+
+## 4.2 Búsqueda de configuraciones y selección del ganador
+
+Los cinco candidatos completaron sus tres estudios de doce ensayos. Se registraron 180 propuestas: 142 ensayos completos, 38 podados y ninguno fallido. RL tuvo 25 completos; RF y SVM, 29 cada uno; Voting, 32; y Stacking, 27. Todos alcanzaron el presupuesto de propuestas. La poda evitó completar algunos folds y no significa que esos ensayos carecieran de ajustes parciales. En consecuencia, comparar candidatos por número de ensayos completos no equivale a comparar iguales costos computacionales.
+
+La Tabla 3 muestra que RL obtuvo el menor Brier medio de validación, 0,2346, seguido de Voting, SVM, RF y Stacking. La desviación entre réplicas para RL fue 0,0054; las diferencias entre promedios de candidatos fueron pequeñas respecto a esa variabilidad. El ganador quedó seleccionado antes de calcular prueba. Los valores de C elegidos en las tres réplicas fueron 0,01249; 0,05614; 0,00840, compatibles con regularización fuerte en el espacio explorado, sin demostrar que esos valores constituyan un óptimo fuera del presupuesto utilizado.
+
+@TABLE 3
+
+En prueba, RL alcanzó Brier 0,2392, F1 macro 0,5935, AUC ROC 0,6209 y exactitud media de 60,00 %. El riesgo constante obtuvo Brier 0,2498, de modo que la disminución descriptiva relativa de Brier fue 4,24 %. Esta comparación muestra utilidad predictiva sobre una referencia sin individualización dentro del generador, aunque no incorpora aquí una prueba confirmatoria frente a la constante. La exactitud balanceada de RL fue 59,68 %, próxima a la exactitud, en un objetivo con prevalencias cercanas al equilibrio.
+
+La SVM registró el menor Brier medio de prueba, 0,2385, y Voting el mayor F1 macro, 0,5965, y AUC, 0,6222. Sus ventajas respecto a RL fueron reducidas y no modificaron la selección. Este resultado ilustra que un criterio de elección probabilístico y las métricas de clasificación no producen necesariamente el mismo orden. Elegir de nuevo mediante el mejor indicador de prueba habría transformado el conjunto reservado en otra validación y habría debilitado la interpretación del desempeño.
+
+La Figura 3 distingue el promedio entre réplicas de la réplica utilizada para inferencia experimental. En la réplica cero, RL obtuvo Brier 0,2460 y exactitud 55,83 %, inferiores a su promedio de tres réplicas. La matriz contiene 82 decisiones correctas predichas como correctas, 52 errores anticipados, 67 errores no anticipados y 39 decisiones correctas predichas como error. Por tanto, el 60,00 % agregado no debe atribuirse a la versión concreta utilizada en las políticas. La variación entre estas dos descripciones es relevante para seleccionar y supervisar una versión operativa.
+
+@FIGURE 3
+Evaluación predictiva de los cinco candidatos. A compara Brier medio de validación y prueba con desviación estándar entre tres réplicas y referencia constante de prueba. B muestra ROC de prueba de la réplica cero. C presenta calibración de RL mediante ocho grupos de probabilidad aproximadamente equipoblados. D muestra su matriz de confusión de prueba, con 240 decisiones de 24 perfiles. Las clases indican decisión correcta o incorrecta del participante, no correo legítimo o malicioso.
+
+## 4.3 Incertidumbre y significado de las diferencias predictivas
+
+La Tabla 4 muestra los contrastes de RL frente a cada candidato. En validación, las cuatro diferencias de −Brier favorecieron descriptivamente a RL, entre 0,00152 y 0,00280. La diferencia frente a Stacking tuvo un límite inferior individual apenas positivo, pero su p ajustado fue 0,659. Las otras comparaciones de RL tuvieron p ajustado entre 0,935 y 1,000. No se observó una diferencia concluyente tras corregir la familia de diez comparaciones. Esta evidencia respalda distinguir el ganador de una regla de selección del supuesto mejor algoritmo en términos generales.
+
+@TABLE 4
+
+En prueba, la diferencia de −Brier de RL frente a RF fue 0,00358, con IC individual de 0,00001 a 0,00721. Su p sin ajuste fue 0,042 y el ajustado alcanzó 0,294. Otras parejas que involucraron RF también mostraron intervalos individuales que excluían cero, mientras sus p ajustados superaron 0,05. La ausencia de contradicción se explica porque los intervalos no son simultáneos y el ajuste considera todas las comparaciones. Seleccionar solo el contraste nominalmente significativo habría exagerado el resultado del conjunto.
+
+La precisión media de RL para anticipar la clase error fue 60,37 % y su sensibilidad 49,95 %, con precisión media (AP) de la curva precisión-recall de 0,6109. A umbral 0,50 se identificó aproximadamente la mitad de los errores sintéticos, por lo que persiste una proporción importante de errores no anticipados. Esa sensibilidad no es una tasa de detección de correos de phishing: el objetivo incluye también falsas alarmas ante controles legítimos. El resultado justifica conservar métricas separadas y evita presentar la recomendación como una garantía de conducta segura.
+
+El diagrama de calibración de la réplica cero mostró una diferencia máxima entre riesgo medio predicho y frecuencia observada de 16,62 puntos porcentuales en los grupos mostrados. Este máximo es descriptivo y sensible al tamaño de cada grupo; no representa un error de calibración global. La concentración de predicciones y la oscilación de las frecuencias muestran que ordenar por riesgo y estimar su valor absoluto son tareas distintas. Así, una probabilidad utilizada por la política requiere cautela aun cuando el Brier promedio sea menor que la referencia constante.
+
+## 4.4 Diagnósticos de ajuste y sensibilidad predictiva
+
+La Figura 4 integra búsqueda, tamaño de entrenamiento, importancia y sensibilidad. Para RL, al aumentar de 440 a 1120 filas de entrenamiento, el Brier de validación descendió de 0,2447 a 0,2358. Los tamaños efectivos fueron 440, 780, 1120 filas. En el último punto, validación menos entrenamiento fue -0,0042, una diferencia negativa pequeña. La curva no sustenta atribuir sobreajuste fuerte a RL en esa réplica ni permite estimar cuánto mejoraría con un dataset arbitrariamente mayor, porque conserva una única validación y la configuración seleccionada.
+
+La importancia por permutación identificó el nivel como principal predictor, con disminución de −Brier de 0,01478 y desviación de 0,00153. Le siguieron error reciente, 0,00314, y conteo previo del escenario, 0,00181. Algunos predictores tuvieron valores cercanos a cero o negativos. Estos valores son compatibles con variación finita y redundancia, y no demuestran que una variable cause protección o daño. El predominio del nivel también refleja que el generador incorpora explícitamente su efecto, de modo que la importancia debe interpretarse dentro de esa construcción.
+
+En las seis condiciones de sensibilidad, el Brier de RL varió entre 0,2368 y 0,2401. Voting presentó valores cercanos, mientras SVM y Stacking tendieron a registrar errores probabilísticos algo mayores en esas condiciones. Esta proximidad y los cambios de orden no establecen superioridad general de RL. La sensibilidad utiliza nuevos perfiles de la misma familia de simuladores y una sola semilla adicional; no explora toda la diversidad posible de distribuciones ni estima incertidumbre entre muchas réplicas de desplazamiento.
+
+El tiempo medio de búsqueda y ajuste final fue 3,76 segundos para RL, 11,24 para RF, 5,36 para SVM, 14,40 para Voting y 39,76 para Stacking. En esa ejecución, Stacking requirió aproximadamente 10,6 veces el tiempo de RL. El mayor costo no estuvo acompañado de una ventaja concluyente en prueba. La comparación es operacional y depende del equipo, del número de folds completados y de los espacios explorados; no constituye un benchmark de velocidad universal ni una medición de latencia bajo concurrencia real.
+
+@FIGURE 4
+Diagnósticos del entrenamiento y sensibilidad. A muestra el Brier de validación cruzada de los ensayos completos de RL; los puntos no son épocas de aprendizaje y R0–R2 identifican las réplicas. B conserva configuración y validación al variar el tamaño de entrenamiento de la réplica cero. C presenta las seis mayores importancias por permutación con desviación entre cinco permutaciones. D resume seis condiciones nuevas por modelo: los puntos promedian dos contaminaciones por mecanismo y las barras indican su rango mínimo-máximo, no intervalos de confianza.
+
+## 4.5 Aciertos sintéticos y cobertura de contenidos
+
+La comparación de políticas produjo 54 000 prácticas y 4500 registros agregados de pretest-postest. Cada estrategia recibió 900 evaluaciones relacionadas, correspondientes a 300 perfiles bajo tres mecanismos. La igualdad de dosis se verificó para todas las combinaciones. La Tabla 5 muestra un pretest común de 46,83 % y postests próximos al 50 %. La estrategia adaptativa alcanzó 49,87 %, equivalente a una ganancia de 3,04 puntos porcentuales. Aleatoria obtuvo 50,07 %, reglas 50,02 %, cobertura sin ML 49,86 % y riesgo objetivo 49,84 %.
+
+@TABLE 5
+
+Las ganancias dentro de las cinco estrategias fueron positivas y pequeñas, entre 3,01 y 3,24 puntos porcentuales. Este aumento es compatible con la ley generadora que incrementa aprendizaje después de cada práctica, y también incorpora diferencias aleatorias entre pretest y postest. El contraste de interés es la diferencia entre estrategias sometidas al mismo test, no la sola existencia de una ganancia positiva. Ninguna de esas proporciones procede de una evaluación de personas capacitadas en la interfaz.
+
+La restricción de cobertura produjo un resultado operacional claro. Adaptativa y cobertura sin ML visitaron los cinco escenarios en el 100 % de las evaluaciones. Aleatoria alcanzó una media de 4,69 escenarios y 71,00 % de cobertura completa; reglas, 4,05 y 61,44 %; riesgo objetivo, 2,46 y 0,00 %. La Figura 5 permite observar conjuntamente aciertos y diversidad temática. La referencia centrada en riesgo concentró prácticas en menos escenarios, mientras la nueva regla garantizó variedad desde las primeras cinco rondas.
+
+@FIGURE 5
+Aciertos y cobertura de las cinco estrategias bajo la misma dosis. A compara el pretest común y el postest, expresados como porcentajes de decisiones correctas; B muestra el promedio de escenarios distintos visitados durante doce prácticas. La cobertura total de las dos estrategias con esa restricción es una consecuencia verificable de su regla de selección y no una estimación de eficacia educativa.
+
+La mejora de cobertura no se acompañó de una separación apreciable de los postests medios. Esto muestra que dos criterios de evaluación pueden responder de forma diferente al rediseño: una política puede cumplir diversidad de contenidos y producir un desempeño final similar al de otra. La interpretación exige conservar ambos resultados. Reportar solo cobertura habría omitido el contraste de aprendizaje; reportar solo postest habría ocultado una diferencia relevante de funcionamiento del sistema.
+
+## 4.6 Comparación pareada y condiciones del simulador
+
+La Tabla 6 informa diferencias de postest en puntos porcentuales. Frente a aleatoria, la estrategia adaptativa presentó −0,194, con IC del 95 % de −0,389 a 0,006 y p ajustado 0,288. Frente a reglas, la diferencia fue −0,144, con IC de −0,383 a 0,117 y p ajustado 0,860. Los signos favorecen descriptivamente a esas referencias, pero los intervalos y la corrección no sustentan una diferencia concluyente. Los valores se conservan aunque sean desfavorables al motor propuesto.
+
+@TABLE 6
+
+El contraste más directamente relacionado con el valor adicional del modelo fue adaptativa frente a cobertura sin ML: 0,017 puntos porcentuales, IC de −0,133 a 0,156 y p ajustado 1,000. Ambas estrategias comparten restricciones y utilizan el mismo historial; la diferencia reside en consultar riesgos individuales frente a una constante. El efecto estimado fue cercano a cero bajo este protocolo. Frente a la política anterior de riesgo objetivo, la diferencia fue 0,033, IC de −0,294 a 0,356 y p ajustado 1,000. No se definió un margen de equivalencia, por lo que estos resultados se interpretan como no concluyentes.
+
+@FIGURE 6
+Contrastes del postest de la estrategia adaptativa frente a las referencias. A presenta diferencias e intervalos bootstrap individuales del 95 %, promediando primero los mecanismos dentro de cada perfil. Los p-valores de la Tabla 6 consideran ajuste Holm. B muestra diferencias descriptivas por mecanismo promediadas entre tres semillas; las líneas no incluyen intervalos ni constituyen pruebas adicionales de superioridad. Los valores positivos favorecen a la estrategia adaptativa.
+
+La Figura 6 muestra diferencias por mecanismo. Para la estrategia adaptativa, el postest fue 52,83 % en heterogeneidad, 49,38 % en no linealidad y 47,40 % en cambio de distribución. Su ganancia correspondiente fue 2,63, 3,23 y 3,27 puntos porcentuales. Las diferencias frente a cobertura sin ML variaron de aproximadamente 0,117 puntos en heterogeneidad a −0,167 en cambio. La ausencia de una dirección uniforme debilita la idea de una ventaja estable del componente predictivo y justifica conservar todas las condiciones, sin seleccionar solamente aquella que lo favorece.
+
+El modelo utilizado en estos contrastes permaneció congelado y correspondió a la réplica cero de RL. La comparación no promedia resultados de tres motores entrenados distintos ni cuantifica incertidumbre por reentrenamiento dentro de cada política. Sus intervalos describen variación entre perfiles sintéticos condicionada a ese artefacto. Esta precisión resulta necesaria para separar las tres réplicas del experimento predictivo de las tres semillas de perfiles del experimento de políticas.
+
+## 4.7 Integridad del experimento y funcionamiento del laboratorio
+
+La auditoría del paquete realizó 73 comprobaciones satisfactorias: correspondencia entre entrenamiento y evaluación, checksum del modelo y código, separación externa de grupos, métricas reconstruidas desde predicciones, igualdad de dosis, resultados individuales y cobertura. La repetición del entrenamiento con las propuestas de búsqueda archivadas reprodujo datasets, selección y métricas de los cinco candidatos. La máxima diferencia observada en las métricas revisadas de validación y prueba fue 5,55 × 10⁻¹⁷, inferior a la tolerancia de 10⁻¹⁰. La repetición de políticas reprodujo selecciones, respuestas, probabilidades y resultados agregados.
+
+La versión de software verificada registró 118 pruebas automáticas satisfactorias y comprobaciones específicas de las seis fases de Streamlit. Los servicios Docker utilizados se encontraron saludables al cierre. El paquete incluye 41 tablas CSV y 29 figuras PNG/PDF, con un informe interpretado y manifiesto de integridad. Estas verificaciones aumentan la trazabilidad de los resultados, pero sus cantidades no representan tamaño muestral científico ni garantizan ausencia de defectos. La evidencia funcional y la evidencia sobre la recomendación se mantienen separadas.
+
+# 5 Discusión
+
+## 5.1 Selección predictiva y aporte del desarrollo tecnológico
+
+El estudio responde a PI1 con una selección reproducible de RL bajo Brier de validación, acompañada de discriminación moderada y diferencias pequeñas entre candidatos. El resultado respalda utilizar una referencia regularizada en este contexto antes de atribuir valor a una mayor complejidad. Su interpretación más precisa es que RL fue el candidato elegido por el protocolo y presupuesto examinados. Los contrastes corregidos no permiten afirmar que sea universalmente superior a RF, SVM o los ensambles.
+
+La relación entre resultado y generador merece atención. La respuesta se produce mediante una función logística con efectos aditivos importantes en el mecanismo utilizado para entrenamiento. Esta estructura puede favorecer a un candidato lineal regularizado, aunque el historial no observe habilidad, cautela ni aprendizaje latentes. Los mecanismos no lineales de sensibilidad amplían la evaluación, pero no eliminan la dependencia de esa familia de supuestos. Sería incorrecto presentar la selección de RL como evidencia de que modelos más complejos carecen de utilidad en comportamientos humanos reales.
+
+La ventaja tecnológica se encuentra en hacer explícita y repetible la decisión, conservar el conjunto de prueba y proporcionar diagnósticos para discutirla. La combinación de Streamlit y FastAPI facilita que un experimento produzca un artefacto consultable por la plataforma, mientras la identificación de versión impide confundir resultados de modelos diferentes. CRISP-DM aporta una secuencia de decisiones trazables; no es el mecanismo que mejora automáticamente la predicción. La contribución consiste en operacionalizar ese ciclo y examinar sus salidas con controles que permiten refutar expectativas iniciales.
+
+## 5.2 Qué significa el desempeño obtenido
+
+El Brier de RL mejoró descriptivamente sobre el riesgo constante en 4,24 %, pero el AUC de 0,6209 y la sensibilidad próxima al 50 % muestran que permanece incertidumbre considerable. Parte de esa incertidumbre es deliberada: rasgos latentes no observados y respuestas Bernoulli impiden predecir cada decisión incluso si el generador es conocido parcialmente. El tamaño limitado del historial también restringe la estimación de preferencias por escenario. Por ello, el resultado debe leerse como una capacidad de ordenación imperfecta y no como un sistema que conoce con certeza quién fallará.
+
+La diferencia entre el promedio del ganador y su réplica cero introduce una limitación operativa específica. Una media de 60,00 % de exactitud entre réplicas no describe automáticamente la versión que sirve inferencia, cuya exactitud de prueba fue 55,83 %. Conservar ambas cifras evita que un promedio experimental se convierta en una promesa del servicio. Una evaluación posterior podría estudiar reglas de elección o agregación entre réplicas, pero necesitaría otro conjunto de evaluación para no reutilizar prueba con fines de selección.
+
+Las diferencias entre métricas tampoco justifican modificar retrospectivamente el objetivo. Que SVM tenga Brier de prueba ligeramente menor y Voting mayor F1 no invalida la elección por validación. Muestra variación y objetivos de optimización diferentes. El fenómeno es consistente con la preocupación de Cawley y Talbot (2010) por la incertidumbre de selección. El protocolo conserva una elección clara, mientras las comparaciones y sus intervalos permiten apreciar que su ventaja fue reducida. No se interpreta un p ajustado grande como evidencia positiva de igualdad.
+
+La calibración resulta especialmente relevante porque la política utiliza valores de riesgo, no solo etiquetas. Van Calster et al. (2019) distinguen la capacidad de discriminar de la adecuación de las probabilidades. Aquí el diagrama de la réplica cero muestra diferencias locales que aconsejan prudencia en el objetivo nominal de 0,35. Ese objetivo es una preferencia de diseño aplicada a predicciones inciertas. No significa que la práctica seleccionada tenga exactamente 35 % de probabilidad real de error, ni que mantener esa tasa sea la forma óptima de enseñar.
+
+## 5.3 Cobertura y valor adicional de las probabilidades
+
+PI2 muestra una diferencia funcional sustancial y un contraste de aprendizaje no concluyente. La nueva restricción aseguró los cinco escenarios en todas las evaluaciones, frente a la concentración temática de la estrategia anterior. Esta diversidad puede ser deseable como criterio curricular porque impide omitir temas. Sin embargo, el estudio no midió satisfacción, fatiga, transferencia ni utilidad percibida, por lo que no corresponde convertir esa propiedad operacional en un beneficio pedagógico general.
+
+La referencia de cobertura sin ML fue decisiva para atribuir el resultado. Si el motor se hubiera comparado únicamente con su versión anterior, una mejora de cobertura podría haberse asociado al uso de IA, aunque ambas políticas utilizaran probabilidades del mismo modelo. Al retirar la información predictiva y conservar las reglas, se observó una diferencia de solo 0,017 puntos de postest. Esto indica que, bajo la dosis y mecanismos examinados, no se estableció un beneficio adicional del riesgo estimado sobre la política observable. El hallazgo orienta a justificar el costo del modelo mediante evidencia, en lugar de asumirlo por la etiqueta de adaptación.
+
+La comparación frente a aleatoria también es informativa. Su promedio fue algo mayor que el del motor, aunque el contraste no resultó concluyente. Una estrategia aleatoria puede explorar diferentes niveles y candidatos sin las restricciones propuestas; además, la ley de aprendizaje del simulador recompensa con mayor incremento las respuestas incorrectas. Las estrategias que presentan ejercicios más difíciles podrían acumular aprendizaje latente de otra forma. Esta es una explicación compatible con el mecanismo, no una mediación demostrada por el análisis realizado. Identificarla requeriría experimentos factoriales que modificaran explícitamente esas reglas y evaluaran resultados en condiciones independientes.
+
+Las restricciones de cuota, progresión y cobertura pueden reducir el espacio en que una probabilidad modifica la decisión. Durante las primeras cinco prácticas, la prioridad es visitar temas pendientes; después, la información del historial ya orienta el refuerzo. El peso del riesgo predicho es parcial y su cercanía al objetivo es secundaria. Por tanto, un incremento pequeño en calidad predictiva no se traduce necesariamente en una secuencia muy diferente o en más aciertos finales. La ausencia de ventaja en este estudio se refiere a esa combinación de predictor y política, no a toda estrategia adaptativa imaginable.
+
+## 5.4 Relación con estudios de phishing y alcance del postest
+
+Los resultados guardan una relación conceptual con la cautela de Lain et al. (2022) y Ho et al. (2025): el funcionamiento de una intervención y la exposición repetida no bastan para demostrar mejora. Sin embargo, sus estudios observan empleados en contextos organizacionales, mientras aquí las respuestas proceden de un simulador. Las ganancias de este manuscrito no deben compararse como si fueran tamaños de efecto del mismo fenómeno. La coincidencia se limita a la necesidad de referencias adecuadas, resultados observables y separación entre expectativa y evidencia.
+
+Steves et al. (2020) y Dawkins y Jacobs (2023) muestran la importancia de contextualizar la dificultad de mensajes para interpretar interacciones. En Sentinel, el gradiente de error por nivel se introduce mediante un coeficiente y se observa en el dataset. Esa coherencia interna es útil para comprobar el motor, pero no valida el realismo de cada plantilla ni el significado educativo de los tres niveles. Antes de una evaluación humana, sería necesario valorar los mensajes con un procedimiento explícito de dificultad y comprobar su adecuación al contexto de los participantes.
+
+El postest común evita que cada política sea evaluada únicamente sobre los ejercicios que eligió, una fuente importante de confusión cuando cambian simultáneamente contenidos y dificultad. Aun así, el test utiliza variante C y niveles uno y tres del mismo catálogo, por lo que mide desempeño dentro de una distribución definida. La variante C puede aparecer durante las prácticas y no constituye material nuevo reservado para transferencia. Tampoco se mide retención a largo plazo. Estas condiciones limitan interpretar sus aciertos como capacidad general de reconocer ataques desconocidos.
+
+En el mecanismo de cambio, aplicar la posición generadora doce al pretest y al postest mantiene el mismo estado de distribución del test entre momentos. Eso permite comparar aprendizaje acumulado bajo una condición fija de cambio, pero no simula una transición natural desde un pretest previo al desplazamiento. La lectura de PI3 requiere explicitar esta elección: los mecanismos prueban sensibilidad del procedimiento bajo funciones diferentes, no reconstruyen cronologías reales de capacitación o adaptación organizacional.
+
+## 5.5 Amenazas a la validez y precisión de la inferencia
+
+La principal amenaza externa es la ausencia de observaciones humanas. Las distribuciones de habilidad, cautela y afinidad, así como la contaminación y el aprendizaje, son supuestos. La forma de generación puede privilegiar ciertas representaciones y relaciones, y no incluye carga laboral, conocimiento previo real, confianza institucional, dispositivos, bloqueos técnicos ni interacción social. Aumentar automáticamente el número de perfiles reduciría parte del error Monte Carlo, pero no corregiría esos supuestos ni aportaría validación ecológica.
+
+La evaluación predictiva utiliza tres réplicas, suficientes para observar variación pero limitadas para caracterizar estabilidad de selección a gran escala. El presupuesto de doce ensayos es reducido, especialmente para ensambles con espacios de búsqueda mayores. Dar el mismo número de propuestas no iguala esfuerzo de optimización ni probabilidad de localizar una buena configuración. La conclusión sobre complejidad permanece acotada al presupuesto, al preprocesamiento y a las implementaciones examinadas. No se compararon todos los algoritmos relevantes ni se agotaron sus espacios.
+
+Aunque el cierre contó con parámetros guardados antes de su ejecución, el artefacto y el conjunto base habían sido empleados en verificaciones de desarrollo. El protocolo no constituye un prerregistro externo ni garantiza una prueba mantenida ciega durante toda la construcción del sistema. La separación de prueba descrita corresponde al flujo de ajuste y selección de la ejecución documentada. Una evaluación confirmatoria requeriría datos nuevos reservados frente al conjunto de decisiones de desarrollo, además de preservar las mismas reglas de selección.
+
+La incertidumbre reportada es condicional. El bootstrap de predicciones remuestrea perfiles con modelos ya ajustados y no repite todo el proceso de búsqueda y selección en cada remuestra. Los grupos se separan externamente y se conservan longitudinalmente, pero comparten el entrenamiento de su réplica. En las políticas se promedian mecanismos por perfil para evitar seudorreplicación; aun así, el modelo es único y congelado. Los intervalos no incorporan todas las fuentes de incertidumbre por elección del generador, parámetros de aprendizaje o entrenamiento del motor.
+
+Las comparaciones múltiples también requieren una lectura conjunta. Algunos intervalos individuales entre modelos excluyeron cero, mientras los p-valores ajustados no sustentaron una diferencia. La familia de contrastes y la condición exploratoria se declararon para evitar seleccionar hallazgos favorables. En las políticas, todos los intervalos incluyeron cero y no se fijó un margen de equivalencia. Concluir igualdad, ausencia universal de utilidad o superioridad del motor excedería el diseño. El resultado es una estimación pequeña y no concluyente bajo las condiciones fijadas.
+
+La trazabilidad computacional reduce riesgos de mezclar versiones o transcribir cifras, pero una auditoría satisfactoria no identifica todo sesgo conceptual. Kapoor y Narayanan (2023) destacan que la reproducibilidad puede fallar por decisiones metodológicas además de por código. La inspección del historial previo, las particiones y las predicciones aborda vías concretas de fuga; no reemplaza una revisión independiente de las preguntas, del simulador y de la correspondencia entre el test y la capacidad que se pretende mejorar.
+
+## 5.6 Implicaciones y siguiente etapa de evaluación
+
+El resultado recomienda conservar la referencia sin ML como comparador permanente. Si una política con reglas equivalentes obtiene un desempeño próximo, su menor dependencia de modelos puede facilitar mantenimiento e interpretación. Esto no obliga a descartar el motor: establece una exigencia de evidencia para justificar cuándo sus probabilidades mejoran una decisión. Una próxima comparación debería fijar de antemano criterio principal, diferencia mínima relevante, presupuesto y reglas, y utilizar nuevas semillas o datos para evitar adaptar repetidamente el procedimiento al mismo postest.
+
+En términos predictivos, conviene aumentar y diversificar la información solo cuando esté disponible antes de la decisión y sea pertinente para la práctica. La curva por tamaño sugiere examinar más perfiles y mayor historia, pero su utilidad debe verificarse con conjuntos independientes. La calibración y el costo de errores podrían orientar umbrales o políticas diferentes. Tales cambios constituyen nuevas hipótesis y no mejoras ya demostradas por las cifras actuales. La revisión de mensajes mediante una escala de dificultad sería complementaria, porque el modelo actual no analiza su contenido.
+
+La transición a un estudio con personas requiere una fase propia: definir población y contexto, preparar consentimiento y resguardos aplicables, conservar controles legítimos, distinguir falta de respuesta y medir reporte, acciones y retención. Una evaluación prospectiva debería separar a quienes participan en desarrollo de quienes integran la prueba final, comparar políticas con dosis semejante y emplear material de transferencia. Los parámetros humanos de aprendizaje tendrían que estimarse o revisarse a partir de esa evidencia, en vez de conservar automáticamente la ley sintética.
+
+El estudio ofrece una base para esa transición porque el artefacto conserva decisiones, versiones y resultados de forma auditable. Morris et al. (2019) recomiendan explicitar los mecanismos y límites de las simulaciones; aquí esa transparencia permite identificar por qué una recomendación plausible no produjo una ventaja concluyente. El resultado útil para el desarrollo es una frontera de evidencia: se verificaron el procedimiento y sus comportamientos internos, mientras la mejora educativa continúa siendo una pregunta empírica abierta.
+
+# 6 Conclusiones
+
+Se desarrolló un motor integrado con React, Streamlit y FastAPI cuyo ciclo de datos, entrenamiento, evaluación y despliegue se organiza mediante CRISP-DM. La comparación predictiva utilizó tres réplicas sintéticas, separación por perfil y búsqueda interna de hiperparámetros. La regresión logística fue seleccionada por Brier de validación y obtuvo en prueba Brier 0,2392, F1 macro 0,5935 y AUC ROC 0,6209. Los contrastes corregidos no establecieron superioridad concluyente entre los cinco candidatos. La réplica utilizada para inferencia mostró variación respecto al promedio, lo que refuerza la necesidad de identificar cada versión evaluada.
+
+La política adaptativa garantizó cobertura de los cinco escenarios, pero su incremento de aciertos de 3,04 puntos bajo el simulador no constituyó una ventaja concluyente sobre las referencias. El control de cobertura sin ML permitió aislar el aporte de las probabilidades y mostró una diferencia cercana a cero. La diversidad temática y el desempeño de postest describen propiedades diferentes y deben informarse conjuntamente.
+
+La contribución es un artefacto reproducible y un protocolo que permite comparar modelos, inspeccionar recomendaciones y conservar resultados favorables y desfavorables. La dependencia del generador, el presupuesto limitado y la ausencia de comportamiento humano impiden afirmar eficacia educativa o generalización organizacional. La siguiente validación debe estimar esas capacidades con datos independientes y un diseño prospectivo que conserve los controles desarrollados en este trabajo.
+
+# 7 Declaraciones
+
+## 7.1 Financiamiento
+
+[Por completar por los autores.]
+
+## 7.2 Conflictos de interés
+
+[Por completar por los autores.]
+
+## 7.3 Contribuciones de autoría
+
+[Por completar por los autores en el archivo que corresponda, conservando el anonimato de la versión para revisión.]
+
+## 7.4 Disponibilidad de datos y código
+
+Los datos del experimento son sintéticos y el estudio dispone de un paquete con configuraciones, resultados, código archivado y procedimientos de reproducción. [Los autores completarán la modalidad de acceso y, cuando corresponda, un enlace que preserve el anonimato durante la revisión.]
+
+# 8 Declaración de uso de IA
+
+[Sección reservada para que los autores documenten las herramientas, versiones, fechas, tareas realizadas, prompts pertinentes y revisión humana efectivamente realizada. Completar también las notas de asistencia en tablas y figuras que correspondan.]
+
+# 9 Referencias
+
+@REFERENCES

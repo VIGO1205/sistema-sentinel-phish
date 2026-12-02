@@ -1,0 +1,451 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        15
+      ]
+    ],
+    "date-time": "2026-09-15T02:37:51Z",
+    "timestamp": 1789439871002,
+    "version": "build-2803163510"
+  },
+  "publisher-location": "New York, NY, USA",
+  "reference-count": 21,
+  "publisher": "ACM",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2009,
+            7,
+            15
+          ]
+        ],
+        "date-time": "2009-07-15T00:00:00Z",
+        "timestamp": 1247616000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100000183",
+      "name": "Army Research Office",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "DAAD19-02-1-0389"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "DAAD19-02-1-0389"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000183",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000143",
+      "name": "Division of Computing and Communication Foundations",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "CCF-0524189"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "CCF-0524189"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000143",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2009,
+        7,
+        15
+      ]
+    ]
+  },
+  "DOI": "10.1145/1572532.1572536",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2009,
+        7,
+        28
+      ]
+    ],
+    "date-time": "2009-07-28T08:45:28Z",
+    "timestamp": 1248770728000
+  },
+  "page": "1-12",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 168,
+  "title": [
+    "School of phish"
+  ],
+  "prefix": "10.1145",
+  "author": [
+    {
+      "given": "Ponnurangam",
+      "family": "Kumaraguru",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Carnegie Mellon University"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Justin",
+      "family": "Cranshaw",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Carnegie Mellon University"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Alessandro",
+      "family": "Acquisti",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Carnegie Mellon University"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lorrie",
+      "family": "Cranor",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Carnegie Mellon University"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jason",
+      "family": "Hong",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Carnegie Mellon University"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mary Ann",
+      "family": "Blair",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Carnegie Mellon University"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Theodore",
+      "family": "Pham",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Carnegie Mellon University"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "320",
+  "published-online": {
+    "date-parts": [
+      [
+        2009,
+        7,
+        15
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_3_2_1_1_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.3102/0013189X025004005"
+    },
+    {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/j.1468-2885.1996.tb00127.x"
+    },
+    {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1023/B:GRUP.0000011942.31158.d8"
+    },
+    {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1124772.1124861"
+    },
+    {
+      "key": "e_1_3_2_1_5_1",
+      "volume-title": "National center to improve the tools of educators",
+      "author": "Ellis E.",
+      "year": "1994",
+      "unstructured": "E. Ellis , L. Worthington , and M. Larkin . Research synthesis on effective teaching principles and the design of quality tools for educators. Technical report , National center to improve the tools of educators , 1994 . E. Ellis, L. Worthington, and M. Larkin. Research synthesis on effective teaching principles and the design of quality tools for educators. Technical report, National center to improve the tools of educators, 1994."
+    },
+    {
+      "key": "e_1_3_2_1_6_1",
+      "volume-title": "Fostering E-Mail Security Awareness: The West Point Carronade. EDUCASE Quarterly, (1)",
+      "author": "Ferguson A. J.",
+      "year": "2005",
+      "unstructured": "A. J. Ferguson . Fostering E-Mail Security Awareness: The West Point Carronade. EDUCASE Quarterly, (1) , 2005 . A. J. Ferguson. Fostering E-Mail Security Awareness: The West Point Carronade. EDUCASE Quarterly, (1), 2005."
+    },
+    {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1290958.1290968"
+    },
+    {
+      "key": "e_1_3_2_1_8_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1207/s15516709cog2503_2"
+    },
+    {
+      "key": "e_1_3_2_1_9_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1240624.1240760"
+    },
+    {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1299015.1299022"
+    },
+    {
+      "key": "e_1_3_2_1_11_1",
+      "unstructured": "P. Kumaraguru S. Sheng A. Acquisti L. Cranor and J. Hong. Under review.  P. Kumaraguru S. Sheng A. Acquisti L. Cranor and J. Hong. Under review."
+    },
+    {
+      "key": "e_1_3_2_1_12_1",
+      "volume-title": "Lessons from a real world evaluation of anti-phishing training. e-Crime Researchers Summit",
+      "author": "Kumaraguru P.",
+      "year": "2008",
+      "unstructured": "P. Kumaraguru , S. Sheng , A. Acquisti , L. F. Cranor , and J. Hong . Lessons from a real world evaluation of anti-phishing training. e-Crime Researchers Summit , Anti-Phishing Working Group , October 2008 . P. Kumaraguru, S. Sheng, A. Acquisti, L. F. Cranor, and J. Hong. Lessons from a real world evaluation of anti-phishing training. e-Crime Researchers Summit, Anti-Phishing Working Group, October 2008."
+    },
+    {
+      "key": "e_1_3_2_1_13_1",
+      "volume-title": "Indianapolis",
+      "author": "Lininger R.",
+      "year": "2005",
+      "unstructured": "R. Lininger and R. D. Vines . Phishing: Cutting the Identity Theft Line . Indianapolis , Indiana, USA , 2005 . R. Lininger and R. D. Vines. Phishing: Cutting the Identity Theft Line. Indianapolis, Indiana, USA, 2005."
+    },
+    {
+      "key": "e_1_3_2_1_14_1",
+      "volume-title": "August",
+      "author": "Miller R. C.",
+      "year": "2005",
+      "unstructured": "R. C. Miller and M. Wu . Fighting Phishing at the User Interface. O'Reilly , August 2005 . In Lorrie Cranor and Simson Garfinkel (Eds.) Security and Usability: Designing Secure Systems that People Can Use . R. C. Miller and M. Wu. Fighting Phishing at the User Interface. O'Reilly, August 2005. In Lorrie Cranor and Simson Garfinkel (Eds.) Security and Usability: Designing Secure Systems that People Can Use."
+    },
+    {
+      "key": "e_1_3_2_1_15_1",
+      "volume-title": "July",
+      "author": "Moore T.",
+      "year": "2008",
+      "unstructured": "T. Moore and R. Anderson . How brain type influences online safety. Working paper , July 2008 . T. Moore and R. Anderson. How brain type influences online safety. Working paper, July 2008."
+    },
+    {
+      "key": "e_1_3_2_1_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/j.1540-6261.1983.tb02291.x"
+    },
+    {
+      "key": "e_1_3_2_1_17_1",
+      "volume-title": "Gone phishing.. a briefing on the anti-phishing exercise initiative for new york state government. Aggregate Exercise Results for public release",
+      "author": "New York State Of",
+      "year": "2005",
+      "unstructured": "New York State Of fice of Cyber Security &amp; Critical Infrastructure Coordination . Gone phishing.. a briefing on the anti-phishing exercise initiative for new york state government. Aggregate Exercise Results for public release ., 2005 . New York State Office of Cyber Security&amp;Critical Infrastructure Coordination. Gone phishing.. a briefing on the anti-phishing exercise initiative for new york state government. Aggregate Exercise Results for public release., 2005."
+    },
+    {
+      "key": "e_1_3_2_1_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/j.1467-9280.1992.tb00029.x"
+    },
+    {
+      "key": "e_1_3_2_1_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1280680.1280692"
+    },
+    {
+      "key": "e_1_3_2_1_20_1",
+      "volume-title": "January",
+      "author": "Spagat E.",
+      "year": "2009",
+      "unstructured": "E. Spagat . Justice department hoaxes employees. News article , January 2009 . http://news.yahoo.com/s/ap/20090129/ap_on_go_ca_st_pe/justice_hoax. E. Spagat. Justice department hoaxes employees. News article, January 2009. http://news.yahoo.com/s/ap/20090129/ap_on_go_ca_st_pe/justice_hoax."
+    },
+    {
+      "key": "e_1_3_2_1_21_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1023/B:GRUP.0000021839.04093.5d"
+    }
+  ],
+  "event": {
+    "name": "SOUPS '09: Symposium on Usable Privacy and Security",
+    "location": "Mountain View California USA",
+    "acronym": "SOUPS '09",
+    "sponsor": [
+      "Carnegie Mellon CyLab",
+      "Google Inc.",
+      "SIGCHI ACM Special Interest Group on Computer-Human Interaction"
+    ]
+  },
+  "container-title": [
+    "Proceedings of the 5th Symposium on Usable Privacy and Security"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/10.1145/1572532.1572536",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/1572532.1572536",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        18
+      ]
+    ],
+    "date-time": "2025-06-18T08:23:29Z",
+    "timestamp": 1750235009000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/1572532.1572536"
+    }
+  },
+  "subtitle": [
+    "a real-world evaluation of anti-phishing training"
+  ],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2009,
+        7,
+        15
+      ]
+    ]
+  },
+  "references-count": 21,
+  "alternative-id": [
+    "10.1145/1572532.1572536",
+    "10.1145/1572532"
+  ],
+  "URL": "https://doi.org/10.1145/1572532.1572536",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2009,
+        7,
+        15
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2009-07-15",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

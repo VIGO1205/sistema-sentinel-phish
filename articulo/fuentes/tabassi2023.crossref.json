@@ -1,0 +1,180 @@
+{
+  "institution": [
+    {
+      "id": [
+        {
+          "id": "https://ror.org/05xpvk416",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+        },
+        {
+          "id": "https://www.isni.org/000000012158463X",
+          "id-type": "ISNI",
+          "asserted-by": "publisher"
+        }
+      ],
+      "name": "National Institute of Standards and Technology",
+      "department": [
+        "Information Technology Laboratory"
+      ]
+    }
+  ],
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        5
+      ]
+    ],
+    "date-time": "2026-11-05T11:25:32Z",
+    "timestamp": 1793877932713,
+    "version": "4.7.0"
+  },
+  "publisher-location": "Gaithersburg, MD",
+  "reference-count": 0,
+  "publisher": "National Institute of Standards and Technology (U.S.)",
+  "funder": [
+    {
+      "DOI": "10.13039/100000161",
+      "name": "National Institute of Standards and Technology",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100000161",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100007764",
+      "name": "Information Technology Laboratory",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100007764",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "nvlpubs.nist.gov"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "abstract": "<jats:p>As directed by the National Artificial Intelligence Initiative Act of 2020 (P.L. 116-283), the goal of the AI RMF is to offer a resource to the organizations designing, developing, deploying, or using AI systems to help manage the many risks of AI and promote trustworthy and responsible development and use of AI systems. The Framework is intended to be voluntary, rights-preserving, non-sector specific, and use-case agnostic, providing flexibility to organizations of all sizes and in all sectors and throughout society to implement the approaches in the Framework.   The AI RMF is intended to be practical, to adapt to the AI landscape as AI technologies continue to develop, and to be operationalized by organizations in varying degrees and capacities so society can benefit from AI while also being protected from its potential harms.</jats:p>",
+  "DOI": "10.6028/nist.ai.100-1",
+  "type": "report",
+  "created": {
+    "date-parts": [
+      [
+        2023,
+        1,
+        23
+      ]
+    ],
+    "date-time": "2023-01-23T08:36:35Z",
+    "timestamp": 1674462995000
+  },
+  "update-policy": "https://doi.org/10.6028/nist-techpubs.crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1258,
+  "title": [
+    "Artificial Intelligence Risk Management Framework (AI RMF 1.0)"
+  ],
+  "prefix": "10.6028",
+  "author": [
+    {
+      "given": "Elham",
+      "family": "Tabassi",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "4068",
+  "published-online": {
+    "date-parts": [
+      [
+        2023,
+        1,
+        26
+      ]
+    ]
+  },
+  "container-title": [],
+  "original-title": [],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        10,
+        11
+      ]
+    ],
+    "date-time": "2024-10-11T14:52:32Z",
+    "timestamp": 1728658352000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "http://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2023,
+        1,
+        26
+      ]
+    ]
+  },
+  "references-count": 0,
+  "URL": "https://doi.org/10.6028/nist.ai.100-1",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2023,
+        1,
+        26
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+      "URL": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+      "order": 0,
+      "name": "licensing",
+      "label": "Licensing Information",
+      "group": {
+        "name": "copyright_licensing",
+        "label": "Copyright, Fair Use, and Licensing"
+      }
+    },
+    {
+      "order": 0,
+      "name": "publication_history",
+      "label": "Approved by the NIST Editorial Review Board on 2023-01-20",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

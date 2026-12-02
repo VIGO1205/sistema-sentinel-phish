@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-24",
+  "output": "Informe_metodologico_Sentinel_Revistas_Q3.docx",
+  "quarter_basis": "SJR 2025, no JCR ni CiteScore",
+  "sources": [
+    {
+      "id": "1",
+      "description": "SCImago. Ingénierie des Systèmes d’Information. SJR 2025.",
+      "url": "https://www.scimagojr.com/journalsearch.php?clean=0&q=21100202935&tip=sid"
+    },
+    {
+      "id": "2",
+      "description": "SCImago. Ingeniería e Investigación. SJR 2025.",
+      "url": "https://www.scimagojr.com/journalsearch.php?q=19700173003&tip=sid"
+    },
+    {
+      "id": "3",
+      "description": "SCImago. Journal of Web Engineering. SJR 2025.",
+      "url": "https://www.scimagojr.com/journalsearch.php?clean=0&q=18400156714&tip=sid"
+    },
+    {
+      "id": "4",
+      "description": "SCImago. Journal of Cyber Security and Mobility. SJR 2025.",
+      "url": "https://www.scimagojr.com/journalsearch.php?q=21100781741&tip=sid"
+    },
+    {
+      "id": "5",
+      "description": "IIETA. ISI. Directrices de envío y APC.",
+      "url": "https://www.iieta.org/ojs/index.php/ISI/about/submissions"
+    },
+    {
+      "id": "6",
+      "description": "Universidad Nacional de Colombia. Ingeniería e Investigación. Alcance, indexación y acceso diamante.",
+      "url": "https://revistas.unal.edu.co/index.php/ingeinv/about"
+    },
+    {
+      "id": "7",
+      "description": "Universidad Nacional de Colombia. Ingeniería e Investigación. Directrices para autores.",
+      "url": "https://revistas.unal.edu.co/index.php/ingeinv/about/submissions"
+    },
+    {
+      "id": "8",
+      "description": "River Publishers. Journal of Web Engineering. Tarifas.",
+      "url": "https://journals.riverpublishers.com/index.php/JWE/charges"
+    },
+    {
+      "id": "9",
+      "description": "River Publishers. Journal of Web Engineering. Acceso abierto.",
+      "url": "https://journals.riverpublishers.com/index.php/JWE/openaccess"
+    },
+    {
+      "id": "10",
+      "description": "River Publishers. Journal of Web Engineering. Alcance.",
+      "url": "https://journals.riverpublishers.com/index.php/JWE/about"
+    },
+    {
+      "id": "11",
+      "description": "River Publishers. Journal of Cyber Security and Mobility. Alcance y acceso abierto.",
+      "url": "https://journals.riverpublishers.com/index.php/JCSANDM/about"
+    },
+    {
+      "id": "12",
+      "description": "River Publishers. Journal of Cyber Security and Mobility. Tarifas.",
+      "url": "https://journals.riverpublishers.com/index.php/JCSANDM/charges"
+    },
+    {
+      "id": "13",
+      "description": "River Publishers. Journal of Cyber Security and Mobility. Checklist de envío y política sobre IA.",
+      "url": "https://journals.riverpublishers.com/index.php/JCSANDM/about/submissions"
+    },
+    {
+      "id": "14",
+      "description": "Biblioteca de UNIMAS. Copia del listado Scopus Discontinued Titles, noviembre de 2026.",
+      "url": "https://www.library.unimas.my/images/2026/research/Scopus_Discontinued%20Titles_as%20of%20Nov%202026.pdf"
+    }
+  ],
+  "coverage_limit": "Scopus Sources no accesible directamente; indexación por editorial y perfiles SJR, con comprobación definitiva previa al envío.",
+  "recommended": [
+    "ISI por afinidad, sujeto a política de IA y cobertura",
+    "Ingeniería e Investigación sin APC, requiere inglés y adaptación de extensión"
+  ],
+  "conditional": [
+    "Journal of Web Engineering: enfoque y tarifa",
+    "JCSM: política restrictiva de IA"
+  ],
+  "docx_sha256": "01ea552814fa806d9f7d2f0302bdeba99b56c5ff476fabf587f46a160c316b9a"
+}

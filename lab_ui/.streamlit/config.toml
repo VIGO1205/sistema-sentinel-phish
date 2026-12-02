@@ -1,0 +1,38 @@
+[theme]
+base = "light"
+font = "sans serif"
+
+[theme.light]
+primaryColor = "#24775d"
+backgroundColor = "#f7f9f6"
+secondaryBackgroundColor = "#eef3ec"
+textColor = "#243e32"
+borderColor = "#dce5db"
+
+[theme.dark]
+primaryColor = "#88d0ae"
+backgroundColor = "#111b16"
+secondaryBackgroundColor = "#19261f"
+textColor = "#e2ece4"
+borderColor = "#34483a"
+
+[theme.light.sidebar]
+backgroundColor = "#192e25"
+secondaryBackgroundColor = "#233e30"
+textColor = "#d6e3d8"
+primaryColor = "#88d0ae"
+
+[theme.dark.sidebar]
+backgroundColor = "#192e25"
+secondaryBackgroundColor = "#233e30"
+textColor = "#d6e3d8"
+primaryColor = "#88d0ae"
+
+[server]
+headless = true
+enableXsrfProtection = true
+enableCORS = true
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false

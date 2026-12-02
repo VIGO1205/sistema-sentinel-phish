@@ -1,0 +1,24 @@
+CIERRE CIENTÍFICO DEL MOTOR SENTINEL · 20/11/2026
+
+Evidencia_cientifica_Sentinel.zip es la descarga final obtenida del servicio Docker.
+Extrae el ZIP y abre informe_interpretado.pdf o informe.html.
+Contiene 41 tablas CSV completas y 29 figuras en PNG de 300 ppp y PDF vectorial.
+Cada salida incluye observación, interpretación y límite de la conclusión.
+
+El PDF también está en output/pdf/Informe_interpretado_Sentinel.pdf, desde la raíz del proyecto.
+protocolo_predefinido.json se guardó antes de iniciar ambos trabajos.
+auditoria.json conserva 73 verificaciones del estudio.
+verificacion_despliegue.json comprueba la descarga y preservación de registros.
+reproduccion_verificada.json registra la repetición numérica independiente y la revisión del PDF.
+
+En Streamlit: 06 · Despliegue → selecciona el entrenamiento completado con
+regresión logística, ejecución 18e9e02b → Exportar evidencia → evaluación 551d25ed →
+Preparar todo con interpretaciones → Descargar todo con interpretaciones.
+No es necesario entrenar de nuevo ni activar este modelo para descargarlo.
+
+Se seleccionó regresión logística por validación; los resultados son sintéticos.
+No se demostró superioridad concluyente del motor frente a las referencias.
+La cobertura completa verifica cumplimiento de una regla, no aprendizaje humano.
+
+El artículo anterior aún conserva otro estudio. Debe actualizarse con esta evidencia
+y seleccionar seis tablas y seis figuras de este paquete antes del envío editorial.

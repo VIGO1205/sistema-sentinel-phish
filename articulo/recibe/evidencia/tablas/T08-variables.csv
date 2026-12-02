@@ -1,0 +1,12 @@
+﻿variable,descripcion
+prior_count,Número de decisiones observadas antes del ejercicio.
+prior_error_rate,"Errores previos suavizados con prior Beta(1,1)."
+prior_false_alarm_rate,"Falsas alarmas entre controles previos, suavizadas."
+scenario_count,Decisiones anteriores del mismo escenario.
+scenario_error_rate,"Errores previos del escenario, suavizados."
+recent_error_rate,Errores de las últimas tres decisiones; 0.5 sin historial.
+difficulty,Nivel de diseño del ejercicio (1–3); no dificultad humana validada.
+is_legitimate,1: control legítimo; 0: phishing simulado.
+repeat_count,"Veces que ya se presentó esa combinación de escenario, variante, nivel y tipo."
+scenario,"Documento, aprobación, cuenta, encuesta o notificación."
+variant,"Variante A, B o C."

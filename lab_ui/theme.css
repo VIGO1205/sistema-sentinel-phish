@@ -1,0 +1,220 @@
+<style>
+/* Shared palette covers portalled menus as well as widgets inside the workspace. */
+:root{color-scheme:var(--lab-color-scheme)}
+.stApp,.stMain,[data-testid="stHeader"]{background:var(--lab-bg);color:var(--lab-text)}
+[data-testid="stWidgetLabel"] p,[data-testid="stMarkdownContainer"],.stCaption p{color:var(--lab-text)}
+.stCaption p{color:var(--lab-secondary)!important}
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p{color:#d6e3d8}
+[data-testid="stSidebar"] .stCaption p{color:#a9bcae!important}
+/* Baseweb wraps inputs and buttons separately; tinting only the input field leaves white rails. */
+[data-testid="stTextInput"] [data-baseweb="input"],
+[data-testid="stNumberInput"] [data-baseweb="input"],
+[data-testid="stTextArea"] [data-baseweb="textarea"],
+[data-baseweb="select"]>div{
+  background:var(--lab-surface)!important;color:var(--lab-text)!important;
+  border-color:var(--lab-border)!important;box-shadow:none;
+}
+[data-testid="stTextInput"] [data-baseweb="base-input"],
+[data-testid="stNumberInput"] [data-baseweb="base-input"],
+[data-testid="stTextArea"] textarea,
+[data-baseweb="select"] [data-baseweb="input"]{background:transparent!important;color:var(--lab-text)!important}
+[data-testid="stTextInput"] input,[data-testid="stNumberInput"] input,
+[data-baseweb="select"] input,[data-testid="stTextArea"] textarea{
+  background:transparent!important;color:var(--lab-text)!important;-webkit-text-fill-color:var(--lab-text);
+}
+input::placeholder,textarea::placeholder{color:var(--lab-muted)!important;-webkit-text-fill-color:var(--lab-muted);opacity:1}
+/* Streamlit 1.67 uses React Aria roots instead of the older Baseweb inputs. */
+[data-testid="stTextInputRootElement"],[data-testid="stTextAreaRootElement"],
+[data-testid="stNumberInputContainer"],
+[data-testid="stSelectbox"] div:has(> input[role="combobox"]){
+  background:var(--lab-surface)!important;color:var(--lab-text)!important;border-color:var(--lab-border)!important;
+}
+[data-testid="stTextInputRootElement"]:focus-within,[data-testid="stTextAreaRootElement"]:focus-within,
+[data-testid="stNumberInputContainer"]:focus-within,
+[data-testid="stSelectbox"] div:has(> input[role="combobox"]):focus-within{border-color:var(--lab-accent)!important}
+[data-testid="stSelectbox"] input[role="combobox"]{background:transparent!important;color:var(--lab-text)!important;-webkit-text-fill-color:var(--lab-text)}
+[data-testid="stTextInputRootElement"] button,[data-testid="stNumberInputContainer"] button,
+[data-testid="stSelectbox"] button{background:var(--lab-soft)!important;color:var(--lab-text)!important;border-color:var(--lab-border)!important}
+[data-testid="stTextInputIcon"],[data-testid="stNumberInputIcon"],[data-testid="stSelectboxIcon"]{color:var(--lab-secondary)!important}
+[data-testid="stSelectboxVirtualDropdown"]{background:var(--lab-surface)!important;color:var(--lab-text)!important;border:1px solid var(--lab-border)!important}
+[data-testid="stSelectboxVirtualDropdown"] [role="option"],
+[data-testid="stSelectboxVirtualDropdown"] [role="option"] span{color:var(--lab-text)!important}
+[data-testid="stSelectboxVirtualDropdown"] [role="option"][data-focused],
+[data-testid="stSelectboxVirtualDropdown"] [role="option"][data-selected]{background:var(--lab-hover)!important}
+[data-testid="stNumberInput"] button,[data-testid="stTextInput"] button{
+  background:var(--lab-soft)!important;color:var(--lab-text)!important;border-color:var(--lab-border)!important;
+}
+[data-testid="stNumberInput"] button:hover,[data-testid="stTextInput"] button:hover{background:var(--lab-hover)!important}
+[data-baseweb="select"] span,[data-baseweb="select"] svg,[data-baseweb="select"] div{color:var(--lab-text)!important}
+[data-testid="stSidebar"] [data-baseweb="select"] *{color:var(--lab-text)!important}
+[data-baseweb="select"]>div:focus-within,[data-baseweb="input"]:focus-within{border-color:var(--lab-accent)!important}
+/* Popovers are mounted outside the main container. Never scope them to .stMain. */
+[data-baseweb="popover"]>div,[data-baseweb="popover"] [data-baseweb="menu"],
+[role="listbox"],[data-testid="stPopoverBody"],[data-testid="stTooltipContent"]{
+  background:var(--lab-surface)!important;color:var(--lab-text)!important;border-color:var(--lab-border)!important;
+}
+[data-baseweb="menu"] ul,[data-baseweb="menu"] li,[role="option"]{
+  background:var(--lab-surface)!important;color:var(--lab-text)!important;
+}
+[data-baseweb="menu"] li:hover,[role="option"]:hover,[role="option"][aria-selected="true"]{background:var(--lab-hover)!important}
+[data-testid="stPopoverBody"] p,[data-baseweb="popover"] p{color:var(--lab-text)}
+/* Secondary and disabled actions retain readable contrast in both appearances. */
+.stButton button,.stDownloadButton button,.stLinkButton a,
+[data-testid="stPopover"] button,[data-testid="stFormSubmitButton"] button{
+  background:var(--lab-surface);border-color:var(--lab-border);color:var(--lab-text);
+}
+.stButton button p,.stDownloadButton button p,.stLinkButton a p,
+[data-testid="stPopover"] button p{color:inherit}
+.stButton button:hover,.stDownloadButton button:hover,.stLinkButton a:hover,
+[data-testid="stPopover"] button:hover{background:var(--lab-hover);border-color:var(--lab-accent);color:var(--lab-text)}
+.stButton button[kind="primary"],[data-testid="stFormSubmitButton"] button[kind="primary"],
+[data-testid="stDownloadButton"] button[kind="primary"]{
+  background:var(--lab-accent);border-color:var(--lab-accent);color:var(--lab-on-accent);
+}
+.stButton button[kind="primary"] p,[data-testid="stFormSubmitButton"] button[kind="primary"] p{color:var(--lab-on-accent)}
+button:disabled{opacity:.6;cursor:not-allowed}
+/* Expanders, tabs, alerts and structured output are part of the theme too. */
+[data-testid="stExpander"]{background:var(--lab-surface);border-color:var(--lab-border)!important}
+[data-testid="stExpander"] summary,[data-testid="stExpander"] details{color:var(--lab-text);background:transparent}
+[data-testid="stExpander"] summary:hover{background:var(--lab-hover)}
+[data-testid="stExpander"] summary p{color:var(--lab-text)}
+[role="tablist"]{border-color:var(--lab-border);background:transparent}
+[role="tab"]{color:var(--lab-secondary)!important;background:transparent!important}
+[role="tab"] p{color:inherit!important}
+[role="tab"][aria-selected="true"]{color:var(--lab-accent)!important}
+[data-baseweb="tab-highlight"]{background:var(--lab-accent)!important}
+[data-baseweb="tab-border"]{background:var(--lab-border)!important}
+[data-testid="stAlert"]>div{background:var(--lab-soft)!important;color:var(--lab-text)!important;border:1px solid var(--lab-border)}
+[data-testid="stAlert"] p{color:var(--lab-text)!important}
+[data-testid="stCode"],[data-testid="stCode"] pre,[data-testid="stCode"] code,
+[data-testid="stJson"]{background:var(--lab-surface)!important;color:var(--lab-text)!important;border-color:var(--lab-border)}
+[data-testid="stCode"] pre{border:1px solid var(--lab-border);border-radius:6px}
+[data-testid="stJson"] span{color:var(--lab-secondary)!important}
+[data-testid="stMarkdownContainer"] code{background:var(--lab-soft);color:var(--lab-accent)}
+[data-testid="stSlider"] [data-testid="stTickBarMin"],
+[data-testid="stSlider"] [data-testid="stTickBarMax"],
+[data-testid="stSlider"] [data-testid="stThumbValue"]{color:var(--lab-secondary)!important}
+[data-testid="stSliderThumbValue"],[data-testid="stSliderTickBar"]{color:var(--lab-secondary)!important}
+[data-testid="stSlider"] [role="slider"]{background:var(--lab-accent)!important}
+[data-baseweb="slider"] [role="slider"]{background:var(--lab-accent)!important}
+[data-baseweb="slider"]>div>div>div{background-color:var(--lab-border)}
+[data-testid="stProgress"] [role="progressbar"]{background:var(--lab-border)}
+[data-testid="stCheckbox"] label,[data-testid="stRadio"] label{color:var(--lab-text)}
+[data-testid="stSidebar"] [data-testid="stRadio"] label{color:#d6e3d8}
+[data-testid="stSidebar"] [role="radiogroup"] label{width:100%}
+[data-testid="stSidebar"] [role="radiogroup"] label>div:first-child{display:flex}
+[data-testid="stSidebar"] [data-testid="stLinkButton"] a p,
+[data-testid="stSidebar"] [data-testid="stButton"] button p{color:#d6e3d8!important}
+/* Semantic tables use ordinary HTML: no unthemed canvas or pale header remains. */
+.lab-table-scroll{width:100%;overflow:auto;overscroll-behavior:contain;border:1px solid var(--lab-border);border-radius:7px;background:var(--lab-surface);scrollbar-color:var(--lab-secondary) var(--lab-surface);margin-bottom:12px}
+.lab-table-scroll:focus-visible{outline:2px solid var(--lab-accent);outline-offset:3px}
+.lab-data-table{width:100%;border-collapse:separate;border-spacing:0;background:var(--lab-surface);font-size:12px;color:var(--lab-text);line-height:1.65}
+.lab-data-table th,.lab-data-table td{padding:11px 14px;text-align:left;border-right:1px solid var(--lab-border);border-bottom:1px solid var(--lab-border);vertical-align:top;max-width:460px;overflow-wrap:anywhere;min-width:90px}
+.lab-data-table thead th{position:sticky;top:0;z-index:1;background:var(--lab-soft);color:var(--lab-secondary);font-weight:550;white-space:normal}
+.lab-data-table tbody tr:nth-child(even){background:var(--lab-row-alternate)}
+.lab-data-table tbody tr:hover{background:var(--lab-hover)}
+.lab-data-table td.numeric{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lab-data-table tr:last-child td,.lab-data-table tr:last-child th{border-bottom:0}
+.lab-data-table tr>:last-child{border-right:0}
+/* Table tools stay in the page: no portal or floating surface. */
+[class*="st-key-lab-table-"] [data-testid="stExpander"]{background:var(--lab-surface)!important;border:1px solid var(--lab-border)!important;border-radius:7px;margin-bottom:10px}
+[class*="st-key-lab-table-"] [data-testid="stExpander"] summary{background:var(--lab-hover)!important;color:var(--lab-text)!important;padding:10px 13px;min-height:40px}
+[class*="st-key-lab-table-"] [data-testid="stExpander"] summary:hover{background:var(--lab-hover)!important}
+[class*="st-key-lab-table-"] [data-testid="stExpander"] summary p{font-size:12px;color:var(--lab-text)!important}
+[class*="st-key-lab-table-"][class*="-options"]{background:var(--lab-surface)!important;padding:3px 0 8px}
+[class*="st-key-lab-table-"][class*="-options"] [data-testid="stWidgetLabel"] p{color:var(--lab-text)!important}
+[class*="st-key-lab-table-"][class*="-options"] [data-testid="stTextInputRootElement"],
+[class*="st-key-lab-table-"][class*="-options"] [data-testid="stSelectbox"] div:has(>input){background:var(--lab-soft)!important;border-color:var(--lab-border)!important;color:var(--lab-text)!important}
+[class*="st-key-lab-table-"][class*="-options"] input{background:transparent!important;color:var(--lab-text)!important;-webkit-text-fill-color:var(--lab-text)!important}
+[class*="st-key-lab-table-"][class*="-options"] input::placeholder{color:var(--lab-muted)!important;-webkit-text-fill-color:var(--lab-muted)!important}
+[class*="st-key-lab-table-"][class*="-options"] [data-testid="stCheckbox"] label>div:first-child{background:var(--lab-soft)!important;border-color:var(--lab-border)!important}
+[class*="st-key-lab-table-"][class*="-options"] [data-testid="stCheckbox"]:has(input:checked) label>div:first-child,
+[class*="st-key-lab-table-"][class*="-options"] [data-testid="stCheckbox"][data-selected] label>div:first-child{background:var(--lab-accent)!important;border-color:var(--lab-accent)!important}
+[class*="st-key-lab-table-"][class*="-options"] [data-testid="stCheckbox"] svg{stroke:var(--lab-on-accent)!important}
+[class*="st-key-lab-table-"][class*="-options"] [data-testid="stDownloadButton"] button{background:var(--lab-soft)!important;border-color:var(--lab-border)!important;color:var(--lab-text)!important}
+[class*="st-key-lab-table-"][class*="-options"] [data-testid="stDownloadButton"] button p{color:var(--lab-text)!important}
+/* Match the readable hover appearance in the default state, independently of
+   container keys and of the widget library's generated Emotion classes. */
+.stExpander summary,[data-testid="stExpander"] summary,
+.stExpander summary:hover,[data-testid="stExpander"] summary:hover,
+.stExpander summary:focus,[data-testid="stExpander"] summary:focus{
+  background:var(--lab-hover)!important;color:var(--lab-text)!important;
+}
+.stExpander summary p,.stExpander summary span,.stExpander summary svg,
+[data-testid="stExpander"] summary p,[data-testid="stExpander"] summary span,
+[data-testid="stExpander"] summary svg{color:var(--lab-text)!important;fill:currentColor}
+.stDownloadButton button,[data-testid="stDownloadButton"] button,
+.stDownloadButton button:hover,[data-testid="stDownloadButton"] button:hover,
+button[kind="secondary"],button[kind="secondary"]:hover{
+  background:var(--lab-hover)!important;border-color:var(--lab-border)!important;color:var(--lab-text)!important;
+}
+.stDownloadButton button p,.stDownloadButton button span,.stDownloadButton button svg,
+[data-testid="stDownloadButton"] button p,button[kind="secondary"] p{color:var(--lab-text)!important}
+.stSelectbox>div:not(:first-child),
+.stSelectbox>div:not(:first-child) div,
+[data-testid="stSelectbox"] [data-baseweb="select"],
+[data-testid="stSelectbox"] [data-baseweb="select"]>div,
+[data-testid="stSelectbox"] [role="combobox"]{
+  background:var(--lab-hover)!important;border-color:var(--lab-border)!important;color:var(--lab-text)!important;
+}
+.stSelectbox input,.stSelectbox [role="combobox"],
+.stSelectbox [role="combobox"] span{color:var(--lab-text)!important;-webkit-text-fill-color:var(--lab-text)!important}
+.stTextInput input::placeholder{color:var(--lab-muted)!important;-webkit-text-fill-color:var(--lab-muted)!important}
+/* Sidebar is consistently forest green, independently of the main appearance. */
+[data-testid="stSidebar"] .stSelectbox{
+  --lab-surface:#233e30;--lab-soft:#294737;--lab-hover:#304e3c;
+  --lab-text:#e0ece2;--lab-border:#496752;--lab-muted:#adc1b1;
+}
+[data-testid="stSidebar"] .stSelectbox>div:not(:first-child){background:transparent!important;border-radius:8px!important;overflow:hidden}
+[data-testid="stSidebar"] .stSelectbox [data-baseweb="select"],
+[data-testid="stSidebar"] .stSelectbox [data-baseweb="select"]>div,
+[data-testid="stSidebar"] .stSelectbox div:has(>input[role="combobox"]){
+  background:#233e30!important;border:1px solid #496752!important;border-radius:8px!important;overflow:hidden;
+}
+[data-testid="stSidebar"] .stSelectbox input{
+  color:#e0ece2!important;-webkit-text-fill-color:#e0ece2!important;background:transparent!important;
+}
+[data-testid="stSidebar"] .stSelectbox button{background:#294737!important;color:#e0ece2!important;border-radius:0!important}
+[data-testid="stSidebar"] .stSelectbox svg{color:#c3d8c8!important}
+[data-testid="stSidebar"] .stButton button,
+[data-testid="stSidebar"] .stLinkButton a{
+  background:#233e30!important;border:1px solid #3b5847!important;border-radius:7px!important;
+  color:#e0ece2!important;min-height:42px;justify-content:flex-start;padding:10px 13px;
+}
+[data-testid="stSidebar"] .stButton button:hover,
+[data-testid="stSidebar"] .stLinkButton a:hover{background:#304e3c!important;border-color:#71937a!important}
+[data-testid="stSidebar"] .stButton button p,
+[data-testid="stSidebar"] .stButton button span,
+[data-testid="stSidebar"] .stLinkButton a p,
+[data-testid="stSidebar"] .stLinkButton a span{color:#e0ece2!important}
+[data-testid="stSidebar"] .stButton button svg,
+[data-testid="stSidebar"] .stLinkButton a svg{color:#c3d8c8!important}
+/* Phase 1: one balanced metric strip, isolated from metrics in other phases. */
+.st-key-phase-one-kpis{border-block:1px solid var(--lab-border);padding:20px 0;margin:4px 0 30px}
+.st-key-phase-one-kpis [data-testid="stColumn"]:not(:last-child){border-inline-end:1px solid var(--lab-border)}
+.st-key-phase-one-kpis [data-testid="stMetric"]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:118px;padding:10px 16px;border:0;text-align:center}
+.st-key-phase-one-kpis [data-testid="stMetricLabel"]{display:flex;justify-content:center;align-items:center;width:100%;text-align:center;gap:5px}
+.st-key-phase-one-kpis [data-testid="stMetricLabel"] p{font-size:12px;color:var(--lab-secondary);white-space:normal;line-height:1.6;text-align:center}
+.st-key-phase-one-kpis [data-testid="stMetricValue"]{width:100%;font-size:clamp(36px,3.5vw,48px);font-weight:500;line-height:1.1;letter-spacing:-1.5px;color:var(--lab-accent);text-align:center;font-variant-numeric:tabular-nums}
+.st-key-phase-one-kpis [data-testid="stMetricValue"] div{text-align:center}
+@media(max-width:640px){.st-key-phase-one-kpis{padding:8px 0;margin-bottom:24px}.st-key-phase-one-kpis [data-testid="stColumn"]:not(:last-child){border-inline-end:0;border-bottom:1px solid var(--lab-border)}.st-key-phase-one-kpis [data-testid="stMetric"]{min-height:104px}}
+/* Form submissions use primaryFormSubmit, not the ordinary primary button kind. */
+button[kind="primary"],button[kind="primaryFormSubmit"],
+[data-testid="stFormSubmitButton"] button{
+  background:var(--lab-accent)!important;border-color:var(--lab-accent)!important;color:var(--lab-on-accent)!important;
+}
+button[kind="primary"]:hover:not(:disabled),button[kind="primaryFormSubmit"]:hover:not(:disabled),
+[data-testid="stFormSubmitButton"] button:hover:not(:disabled){
+  background:var(--lab-primary-hover)!important;border-color:var(--lab-primary-hover)!important;color:var(--lab-on-accent)!important;
+}
+button[kind="primary"]:focus-visible,button[kind="primaryFormSubmit"]:focus-visible,
+[data-testid="stFormSubmitButton"] button:focus-visible{outline:2px solid var(--lab-accent);outline-offset:3px}
+button[kind="primary"] :is(p,span,svg),button[kind="primaryFormSubmit"] :is(p,span,svg),
+[data-testid="stFormSubmitButton"] button :is(p,span,svg){color:var(--lab-on-accent)!important;-webkit-text-fill-color:var(--lab-on-accent)!important}
+/* Login intentionally has its own light palette, including after session expiry. */
+.stApp:has(.st-key-lab-login-shell) input{color:#294237!important;-webkit-text-fill-color:#294237}
+.stApp:has(.st-key-lab-login-shell) input::placeholder{-webkit-text-fill-color:#87967c}
+.stApp:has(.st-key-lab-login-shell) [data-testid="stTextInputRootElement"]{background:#ffffff!important;border-color:#dce5d3!important}
+.stApp:has(.st-key-lab-login-shell) [data-testid="stTextInputRootElement"]:focus-within{border-color:#287b61!important}
+.stApp:has(.st-key-lab-login-shell) [data-testid="stTextInputRootElement"] button{background:#edf3e5!important;color:#506c40!important}
+</style>

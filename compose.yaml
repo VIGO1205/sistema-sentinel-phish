@@ -1,0 +1,94 @@
+name: sentinel-lab
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: sentinel
+      POSTGRES_USER: sentinel
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Ejecuta scripts/bootstrap.ps1}
+    ports: ["127.0.0.1:55432:5432"]
+    volumes: ["postgres_data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sentinel -d sentinel"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+  mailpit:
+    image: axllent/mailpit:v1.33.0
+    ports: ["127.0.0.1:1025:1025", "127.0.0.1:8025:8025"]
+    restart: unless-stopped
+  app:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://sentinel:${POSTGRES_PASSWORD}@postgres:5432/sentinel
+      SMTP_HOST: mailpit
+      LANGFLOW_URL: http://langflow:7860
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["lab_data:/app/.local/lab"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      mailpit: {condition: service_started}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+  lab:
+    build:
+      context: .
+      dockerfile: Dockerfile.lab
+    ports: ["127.0.0.1:8501:8501"]
+    environment:
+      SENTINEL_API_URL: http://app:8000
+    depends_on:
+      app: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:2.46.6
+    profiles: ["automation"]
+    ports: ["127.0.0.1:5678:5678"]
+    environment:
+      GENERIC_TIMEZONE: America/Lima
+      TZ: America/Lima
+      N8N_SECURE_COOKIE: "false"
+      N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS: "true"
+      N8N_BLOCK_ENV_ACCESS_IN_NODE: "true"
+      N8N_PYTHON_ENABLED: "false"
+      N8N_ENCRYPTION_KEY: ${AUTOMATION_KEY:?Ejecuta scripts/bootstrap.ps1}
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      N8N_VERSION_NOTIFICATIONS_ENABLED: "false"
+      N8N_PERSONALIZATION_ENABLED: "false"
+    volumes: ["n8n_data:/home/node/.n8n"]
+    depends_on:
+      app: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:5678/healthz').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      start_period: 45s
+      retries: 10
+    restart: unless-stopped
+  langflow:
+    image: langflowai/langflow:1.13.1
+    profiles: ["ai"]
+    ports: ["127.0.0.1:7860:7860"]
+    environment:
+      LANGFLOW_AUTO_LOGIN: "false"
+      LANGFLOW_SUPERUSER: ${ADMIN_EMAIL}
+      LANGFLOW_SUPERUSER_PASSWORD: ${ADMIN_PASSWORD}
+      LANGFLOW_SECRET_KEY: ${AUTOMATION_KEY}
+    volumes: ["langflow_data:/app/langflow"]
+    restart: unless-stopped
+volumes:
+  lab_data:
+  postgres_data:
+  n8n_data:
+  langflow_data:

@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "date": "2026-11-24",
+  "pages": 14,
+  "text_font": "Times New Roman 12 pt, negro",
+  "unchanged_pages_verified_by_image_hash": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "new_pages_visually_reviewed": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "clickable_sources": 14,
+  "journal_candidates": 4,
+  "tables": 5,
+  "equations_preserved": 22,
+  "first_six_sections_preserved": true,
+  "direct_scopus_verification_available": false,
+  "ranking": "SJR 2025; categoría explícita; no JCR",
+  "sha256": "01ea552814fa806d9f7d2f0302bdeba99b56c5ff476fabf587f46a160c316b9a"
+}

@@ -1,0 +1,336 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        3
+      ]
+    ],
+    "date-time": "2026-11-03T03:33:03Z",
+    "timestamp": 1793676783376,
+    "version": "4.5.1"
+  },
+  "reference-count": 17,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            1995,
+            3,
+            1
+          ]
+        ],
+        "date-time": "1995-03-01T00:00:00Z",
+        "timestamp": 794016000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://www.springer.com/tdm"
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Behavior Research Methods, Instruments, &amp; Computers"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        1995,
+        3
+      ]
+    ]
+  },
+  "DOI": "10.3758/bf03203619",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2011,
+        1,
+        23
+      ]
+    ],
+    "date-time": "2011-01-23T14:58:43Z",
+    "timestamp": 1295794723000
+  },
+  "page": "46-51",
+  "source": "Crossref",
+  "is-referenced-by-count": 862,
+  "title": [
+    "Corrections for extreme proportions and their biasing effects on estimated values ofd′"
+  ],
+  "prefix": "10.3758",
+  "volume": "27",
+  "author": [
+    {
+      "given": "Michael J.",
+      "family": "Hautus",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "reference": [
+    {
+      "key": "BF03203619_CR1",
+      "doi-asserted-by": "crossref",
+      "first-page": "331",
+      "DOI": "10.1901/jeab.1978.29-331",
+      "volume": "29",
+      "author": "M. C. Davison",
+      "year": "1978",
+      "unstructured": "Davison, M. C., &Tustin, R. D. (1978). The relation between the generalized matching law and signal-detection theory.Journal of the Experimental Analysis of Behavior,29, 331–336.",
+      "journal-title": "Journal of the Experimental Analysis of Behavior"
+    },
+    {
+      "key": "BF03203619_CR2",
+      "doi-asserted-by": "crossref",
+      "first-page": "487",
+      "DOI": "10.1016/0022-2496(69)90019-4",
+      "volume": "6",
+      "author": "D. D. Dorfman",
+      "year": "1969",
+      "unstructured": "Dorfman, D. D., &Alf, E., Jr. (1969). Maximum likelihood estimation of parameters of signal detection theory and determination of confidence intervals—rating-method data.Journal of Mathematical Psychology,6, 487–496.",
+      "journal-title": "Journal of Mathematical Psychology"
+    },
+    {
+      "key": "BF03203619_CR3",
+      "volume-title": "Signal detection theory and ROC analysis",
+      "author": "J. P. Egan",
+      "year": "1975",
+      "unstructured": "Egan, J. P. (1975).Signal detection theory and ROC analysis. New York: Academic Press."
+    },
+    {
+      "key": "BF03203619_CR4",
+      "volume-title": "The analysis of cross-classified categorical data",
+      "author": "S. E. Fienberg",
+      "year": "1980",
+      "unstructured": "Fienberg, S. E. (1980).The analysis of cross-classified categorical data (2nd ed.). Cambridge, MA: MIT Press.",
+      "edition": "2nd ed."
+    },
+    {
+      "key": "BF03203619_CR5",
+      "doi-asserted-by": "crossref",
+      "first-page": "226",
+      "DOI": "10.2307/2283589",
+      "volume": "65",
+      "author": "L. A. Goodman",
+      "year": "1970",
+      "unstructured": "Goodman, L. A. (1970). The multivariate analysis of qualitative data: Interactions among multiple classifications.Journal of the American Statistical Association,65, 226–256.",
+      "journal-title": "Journal of the American Statistical Association"
+    },
+    {
+      "key": "BF03203619_CR6",
+      "doi-asserted-by": "crossref",
+      "first-page": "25",
+      "DOI": "10.1007/BF02289402",
+      "volume": "32",
+      "author": "V. Gourevitch",
+      "year": "1967",
+      "unstructured": "Gourevitch, V., &Galanter, E. (1967). A significance test for oneparameter isosensitivity functions.Psychometrika,32, 25–33.",
+      "journal-title": "Psychometrika"
+    },
+    {
+      "key": "BF03203619_CR7",
+      "volume-title": "Signal detection theory and psychophysics",
+      "author": "D. M. Green",
+      "year": "1966",
+      "unstructured": "Green, D. M., &Swets, J. A. (1966).Signal detection theory and psychophysics. New York: Wiley."
+    },
+    {
+      "key": "BF03203619_CR8",
+      "series-title": "Sage University Paper Series on Quantitative Application in the Social Sciences",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.4135/9781412984843",
+      "volume-title": "Log-linear models",
+      "author": "D. Knoke",
+      "year": "1980",
+      "unstructured": "Knoke, D., &Burke, P. J. (1980).Log-linear models (Sage University Paper Series on Quantitative Application in the Social Sciences, 07-020). Beverly Hills: Sage Publications."
+    },
+    {
+      "key": "BF03203619_CR9",
+      "volume-title": "Sensory analysis",
+      "author": "D. Laming",
+      "year": "1986",
+      "unstructured": "Laming, D. (1986).Sensory analysis. New York: Academic Press."
+    },
+    {
+      "key": "BF03203619_CR10",
+      "volume-title": "Individual choice behavior",
+      "author": "R. D. Luce",
+      "year": "1959",
+      "unstructured": "Luce, R. D. (1959).Individual choice behavior. New York: Wiley."
+    },
+    {
+      "key": "BF03203619_CR11",
+      "first-page": "103",
+      "volume-title": "Handbook of mathematical psychology",
+      "author": "R. D. Luce",
+      "year": "1963",
+      "unstructured": "Luce, R. D. (1963). Detection and recognitizon. In R. D. Luce, R. R. Bush, & E. Galanter (Eds.),Handbook of mathematical psychology (pp. 103–189). New York: Wiley."
+    },
+    {
+      "key": "BF03203619_CR12",
+      "volume-title": "Detection theory: A user’s guide",
+      "author": "N. A. Macmillan",
+      "year": "1991",
+      "unstructured": "Macmillan, N. A., &Creelman, C. D. (1991).Detection theory: A user’s guide. New York: Cambridge University Press."
+    },
+    {
+      "key": "BF03203619_CR13",
+      "doi-asserted-by": "crossref",
+      "first-page": "185",
+      "DOI": "10.1037/0033-2909.98.1.185",
+      "volume": "98",
+      "author": "N. A. Macmillan",
+      "year": "1985",
+      "unstructured": "Macmillan, N. A., &Kaplan, H. L. (1985). Detection theory analysis of group data: Estimating sensitivity from average hit and falsealarm rates.Psychological Bulletin,98, 185–199.",
+      "journal-title": "Psychological Bulletin"
+    },
+    {
+      "key": "BF03203619_CR14",
+      "volume-title": "A primer of signal detection theory",
+      "author": "D. McNicol",
+      "year": "1972",
+      "unstructured": "McNicol, D. (1972).A primer of signal detection theory. London: Allen & Unwin."
+    },
+    {
+      "key": "BF03203619_CR15",
+      "doi-asserted-by": "crossref",
+      "first-page": "234",
+      "DOI": "10.1097/00004424-198903000-00012",
+      "volume": "24",
+      "author": "C. E. Metz",
+      "year": "1989",
+      "unstructured": "Metz, C. E. (1989). Some practical issues of experimental design and data analysis in radiological ROC studies.Investigative Radiology,24, 234–245.",
+      "journal-title": "Investigative Radiology"
+    },
+    {
+      "key": "BF03203619_CR16",
+      "doi-asserted-by": "crossref",
+      "first-page": "34",
+      "DOI": "10.1037/0096-3445.117.1.34",
+      "volume": "117",
+      "author": "J. G. Snodgrass",
+      "year": "1988",
+      "unstructured": "Snodgrass, J. G., &Corwin, J. (1988). Pragmatics of measuring recognition memory: Applications to dementia and amnesia.Journal of Experimental Psychology: General,117, 34–50.",
+      "journal-title": "Journal of Experimental Psychology: General"
+    },
+    {
+      "key": "BF03203619_CR17",
+      "doi-asserted-by": "crossref",
+      "first-page": "213",
+      "DOI": "10.1016/0022-2496(92)90037-8",
+      "volume": "36",
+      "author": "T. D. Wickens",
+      "year": "1992",
+      "unstructured": "Wickens, T. D. (1992). Maximum-likelihood estimation of a multivariate Gaussian rating model with excluded data.Journal of Mathematical Psychology,36, 213–234.",
+      "journal-title": "Journal of Mathematical Psychology"
+    }
+  ],
+  "container-title": [
+    "Behavior Research Methods, Instruments, &amp; Computers"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://link.springer.com/content/pdf/10.3758/BF03203619.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://link.springer.com/article/10.3758/BF03203619/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://link.springer.com/content/pdf/10.3758/BF03203619",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2019,
+        11,
+        4
+      ]
+    ],
+    "date-time": "2019-11-04T09:08:30Z",
+    "timestamp": 1572858510000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "http://link.springer.com/10.3758/BF03203619"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        1995,
+        3
+      ]
+    ]
+  },
+  "references-count": 17,
+  "journal-issue": {
+    "issue": "1",
+    "published-print": {
+      "date-parts": [
+        [
+          1995,
+          3
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "BF03203619"
+  ],
+  "URL": "https://doi.org/10.3758/bf03203619",
+  "relation": {},
+  "ISSN": [
+    "0743-3808",
+    "1532-5970"
+  ],
+  "issn-type": [
+    {
+      "value": "0743-3808",
+      "type": "print"
+    },
+    {
+      "value": "1532-5970",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        1995,
+        3
+      ]
+    ]
+  }
+}

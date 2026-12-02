@@ -1,0 +1,6 @@
+﻿Modelo,Familia y combinación,Espacio de búsqueda,Completos / podados
+RL,Clásico lineal,"C: 0,001–100 (log)",25 / 11
+RF,Clásico arbóreo,"Árboles: 50–200; profundidad: 3, 6, 10 o libre; hoja: 2–12; fracción: 0,5, 0,8 o 1",29 / 7
+SVM,Clásico; calibración sigmoide,"C: 0,05–30 (log); γ: scale, 0,01, 0,05 o 0,1",29 / 7
+Voting,Híbrido; promedio ponderado,"Configuración de RL, RF y SVM; pesos enteros 1–4",32 / 4
+Stacking,Híbrido; RF + SVM → RL,"Configuración de RF y SVM; C del combinador RL: 0,001–100 (log)",27 / 9

@@ -1,0 +1,6 @@
+﻿model,label,purpose,search,stopping
+logistic,Regresión logística,Referencia lineal interpretable,"C: 0.001–100, escala logarítmica",Convergencia o máximo de iteraciones; se rechazan ajustes sin convergencia.
+forest,Random Forest,Interacciones y relaciones no lineales,"50–200 árboles; profundidad 3, 6, 10 o sin límite; hoja 2–12; variables 0.5, 0.8 o 1.0",Cantidad finita de árboles y profundidad/hojas controladas; sin early stopping por épocas.
+svm,SVM calibrada,Fronteras no lineales con probabilidades calibradas,"C: 0.05–30 log; gamma: scale, 0.01, 0.05 o 0.1",Tolerancia del solver y límite de iteraciones. Calibración sigmoide en grupos o rondas separados.
+voting,Voting heterogéneo,"Promedio ponderado de LR, RF y SVM",Configuraciones de las tres bases y pesos enteros 1–4,Presupuesto Optuna; cada ensayo valida el ensamble completo.
+stacking,Stacking RF + SVM → LR,Combinar riesgos mediante predicciones OOF,Configuraciones de RF y SVM; C del combinador: 0.001–100 log,OOF dentro de cada fold de entrenamiento; límite de iteraciones del combinador.

@@ -1,0 +1,395 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        2
+      ]
+    ],
+    "date-time": "2026-11-02T23:57:26Z",
+    "timestamp": 1793663846765,
+    "version": "4.5.1"
+  },
+  "publisher-location": "New York, NY, USA",
+  "reference-count": 28,
+  "publisher": "ACM",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2006,
+            4,
+            22
+          ]
+        ],
+        "date-time": "2006-04-22T00:00:00Z",
+        "timestamp": 1145664000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2006,
+        4,
+        22
+      ]
+    ]
+  },
+  "DOI": "10.1145/1124772.1124861",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2006,
+        5,
+        8
+      ]
+    ],
+    "date-time": "2006-05-08T21:40:43Z",
+    "timestamp": 1147124443000
+  },
+  "page": "581-590",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 792,
+  "title": [
+    "Why phishing works"
+  ],
+  "prefix": "10.1145",
+  "author": [
+    {
+      "given": "Rachna",
+      "family": "Dhamija",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Harvard University, Cambridge, MA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "J. D.",
+      "family": "Tygar",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of California, Berkeley, Berkeley, CA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Marti",
+      "family": "Hearst",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of California, Berkeley, Berkeley, CA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "320",
+  "published-online": {
+    "date-parts": [
+      [
+        2006,
+        4,
+        22
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_3_2_1_1_1",
+      "volume-title": "Proc. 14th Bled E-Commerce Conf.",
+      "author": "Ang L.",
+      "year": "2001",
+      "unstructured": "Ang , L. , C. Dubelaar , & B. Lee . To Trust or Not to Trust? A Model of Internet Trust From the Customer's Point of View . Proc. 14th Bled E-Commerce Conf. ( 2001 ), 25--26.]] Ang, L., C. Dubelaar, & B. Lee. To Trust or Not to Trust? A Model of Internet Trust From the Customer's Point of View. Proc. 14th Bled E-Commerce Conf. (2001), 25--26.]]"
+    },
+    {
+      "key": "e_1_3_2_1_2_1",
+      "volume-title": "Phishing Activity Trends Report",
+      "author": "Anti-Phishing Working Group",
+      "year": "2005",
+      "unstructured": "Anti-Phishing Working Group . Phishing Activity Trends Report November 2005 (2005).]] Anti-Phishing Working Group. Phishing Activity Trends Report November 2005 (2005).]]"
+    },
+    {
+      "key": "e_1_3_2_1_3_1",
+      "unstructured": "Anti-Phishing Working Group Phishing Archive. http://anti-phishing.org/phishing_archive.htm]]  Anti-Phishing Working Group Phishing Archive. http://anti-phishing.org/phishing_archive.htm]]"
+    },
+    {
+      "key": "e_1_3_2_1_4_1",
+      "first-page": "3",
+      "article-title": "Evidence of the Effect of Trust Building Technology",
+      "volume": "26",
+      "author": "Ba S.",
+      "year": "2002",
+      "unstructured": "Ba , S. & P. Pavlov . Evidence of the Effect of Trust Building Technology in Electronic Markets: Price Premiums and Buyer Behavior. MIS Quarterly , 26 , 3 ( 2002 ), 243--268.]] Ba, S. & P. Pavlov. Evidence of the Effect of Trust Building Technology in Electronic Markets: Price Premiums and Buyer Behavior. MIS Quarterly, 26, 3 (2002), 243--268.]]",
+      "journal-title": "Electronic Markets: Price Premiums and Buyer Behavior. MIS Quarterly"
+    },
+    {
+      "key": "e_1_3_2_1_5_1",
+      "volume-title": "E-commerce Trust Study",
+      "author": "Cheskin Research",
+      "year": "1999",
+      "unstructured": "Cheskin Research . E-commerce Trust Study ( 1999 ).]] Cheskin Research. E-commerce Trust Study (1999).]]"
+    },
+    {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1073001.1073009"
+    },
+    {
+      "key": "e_1_3_2_1_8_1",
+      "volume-title": "Proc. Intl. Conf. Affective Human Factors De-sign",
+      "author": "Egger F.N.",
+      "year": "2001",
+      "unstructured": "Egger , F.N. Affective Design of E-commerce User Interfaces: How to Maximize Perceived Trustworthi-ness . Proc. Intl. Conf. Affective Human Factors De-sign ( 2001 ), 317--324.]] Egger, F.N. Affective Design of E-commerce User Interfaces: How to Maximize Perceived Trustworthi-ness. Proc. Intl. Conf. Affective Human Factors De-sign (2001), 317--324.]]"
+    },
+    {
+      "key": "e_1_3_2_1_9_1",
+      "unstructured": "Fogg B. J. Stanford Guidelines for Web Credibility. Res. Sum. Stanford Persuasive Tech. Lab. (2002).]]  Fogg B. J. Stanford Guidelines for Web Credibility. Res. Sum. Stanford Persuasive Tech. Lab. (2002).]]"
+    },
+    {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/997078.997097"
+    },
+    {
+      "key": "e_1_3_2_1_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/365024.365037"
+    },
+    {
+      "key": "e_1_3_2_1_12_1",
+      "volume-title": "IEBlog",
+      "author": "Franco R.",
+      "year": "2005",
+      "unstructured": "Franco , R. Better Website Identification and Extended Validation Certificates in IE7 and Other Browsers . IEBlog , Nov. 21, 2005 .]] Franco, R. Better Website Identification and Extended Validation Certificates in IE7 and Other Browsers. IEBlog, Nov. 21, 2005.]]"
+    },
+    {
+      "key": "e_1_3_2_1_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/506443.506510"
+    },
+    {
+      "key": "e_1_3_2_1_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/506443.506577"
+    },
+    {
+      "key": "e_1_3_2_1_15_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/569905.569910"
+    },
+    {
+      "key": "e_1_3_2_1_16_1",
+      "first-page": "2",
+      "article-title": "Electronic Commerce and Consumer Privacy",
+      "volume": "107",
+      "author": "Hemphill T",
+      "year": "2002",
+      "unstructured": "Hemphill , T . Electronic Commerce and Consumer Privacy : Establishing Online Trust in the U.S. Digital Economy. Bus. & Soc. Rev. , 107 , 2 ( 2002 ), 331--239.]] Hemphill, T. Electronic Commerce and Consumer Privacy: Establishing Online Trust in the U.S. Digital Economy. Bus. & Soc. Rev., 107, 2 (2002), 331--239.]]",
+      "journal-title": "Establishing Online Trust in the U.S. Digital Economy. Bus. & Soc. Rev."
+    },
+    {
+      "key": "e_1_3_2_1_17_1",
+      "first-page": "05",
+      "article-title": "Phishing Attacks Using Social Networks (Indiana U",
+      "volume": "05",
+      "author": "Jagatic T.",
+      "year": "2005",
+      "unstructured": "Jagatic , T. , N. Johnson , & M. Jakobsson . Phishing Attacks Using Social Networks (Indiana U . Human Subject Study 05-9892 & 05 - 9893 ). ( 2005 ).]] Jagatic, T., N. Johnson, & M. Jakobsson. Phishing Attacks Using Social Networks (Indiana U. Human Subject Study 05-9892 & 05-9893). (2005).]]",
+      "journal-title": "Human Subject Study"
+    },
+    {
+      "key": "e_1_3_2_1_18_1",
+      "volume-title": "Proc. Americas Conf. on Inf. Sys.",
+      "author": "Kim D.",
+      "year": "2001",
+      "unstructured": "Kim , D. , Y. Song , S. Braynov , & H. Rao . A B-to-C Trust Model for Online Exchange . Proc. Americas Conf. on Inf. Sys. ( 2001 ), 784--787.]] Kim, D., Y. Song, S. Braynov, & H. Rao. A B-to-C Trust Model for Online Exchange. Proc. Americas Conf. on Inf. Sys. (2001), 784--787.]]"
+    },
+    {
+      "key": "e_1_3_2_1_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/10864415.2001.11044227"
+    },
+    {
+      "key": "e_1_3_2_1_20_1",
+      "volume-title": "Phishing Attack Victims Likely Targets for Identity Theft. Gartner Research",
+      "author": "Litan A.",
+      "year": "2004",
+      "unstructured": "Litan , A. Phishing Attack Victims Likely Targets for Identity Theft. Gartner Research ( 2004 ).]] Litan, A. Phishing Attack Victims Likely Targets for Identity Theft. Gartner Research (2004).]]"
+    },
+    {
+      "key": "e_1_3_2_1_21_1",
+      "volume-title": "Responding to \"\"Phishing\"\" Attacks. Glenbrook Partners",
+      "author": "Loftesness S.",
+      "year": "2004",
+      "unstructured": "Loftesness , S. Responding to \"\"Phishing\"\" Attacks. Glenbrook Partners ( 2004 ).]] Loftesness, S. Responding to \"\"Phishing\"\" Attacks. Glenbrook Partners (2004).]]"
+    },
+    {
+      "key": "e_1_3_2_1_22_1",
+      "volume-title": "MailFrontier Phishing IQ Test II",
+      "author": "MailFrontier",
+      "year": "2005",
+      "unstructured": "MailFrontier , MailFrontier Phishing IQ Test II ( 2005 ).]] MailFrontier, MailFrontier Phishing IQ Test II (2005).]]"
+    },
+    {
+      "key": "e_1_3_2_1_23_1",
+      "unstructured": "Princeton Survey Research Associates A Matter of Trust. (2002).]]  Princeton Survey Research Associates A Matter of Trust. (2002).]]"
+    },
+    {
+      "key": "e_1_3_2_1_24_1",
+      "unstructured": "Secunia. http://secunia.com/.]]  Secunia. http://secunia.com/.]]"
+    },
+    {
+      "key": "e_1_3_2_1_25_1",
+      "volume-title": "Internet Explorer URL Spoofing Vulnerability",
+      "author": "Secunia",
+      "year": "2004",
+      "unstructured": "Secunia , Internet Explorer URL Spoofing Vulnerability ( 2004 ).]] Secunia, Internet Explorer URL Spoofing Vulnerability (2004).]]"
+    },
+    {
+      "key": "e_1_3_2_1_26_1",
+      "volume-title": "Multiple Browsers Vulnerable to the IDN Spoofing Vulnerability",
+      "author": "Secunia",
+      "year": "2005",
+      "unstructured": "Secunia , Multiple Browsers Vulnerable to the IDN Spoofing Vulnerability ( 2005 ).]] Secunia, Multiple Browsers Vulnerable to the IDN Spoofing Vulnerability (2005).]]"
+    },
+    {
+      "key": "e_1_3_2_1_27_1",
+      "volume-title": "et al. User Interface Design & Evaluation",
+      "author": "Stone D.",
+      "year": "2005",
+      "unstructured": "Stone , D. et al. User Interface Design & Evaluation . Elsevier ( 2005 ).]] Stone, D. et al. User Interface Design & Evaluation. Elsevier (2005).]]"
+    },
+    {
+      "key": "e_1_3_2_1_28_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chb.2003.11.008"
+    },
+    {
+      "key": "e_1_3_2_1_29_1",
+      "volume-title": "Do Security Toolbars Actually Prevent Phishing Attacks? Posters SOUPS",
+      "author": "Wu M.",
+      "year": "2005",
+      "unstructured": "Wu , M. , R. Miller , & S. Garfinkel . Do Security Toolbars Actually Prevent Phishing Attacks? Posters SOUPS ( 2005 ).]] Wu, M., R. Miller, & S. Garfinkel. Do Security Toolbars Actually Prevent Phishing Attacks? Posters SOUPS (2005).]]"
+    }
+  ],
+  "event": {
+    "name": "CHI06: CHI 2006 Conference on Human Factors in Computing Systems",
+    "location": "Montréal Québec Canada",
+    "acronym": "CHI06",
+    "sponsor": [
+      "ACM Association for Computing Machinery",
+      "SIGCHI ACM Special Interest Group on Computer-Human Interaction"
+    ]
+  },
+  "container-title": [
+    "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/10.1145/1124772.1124861",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/1124772.1124861",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        18
+      ]
+    ],
+    "date-time": "2025-06-18T15:14:26Z",
+    "timestamp": 1750259666000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/1124772.1124861"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2006,
+        4,
+        22
+      ]
+    ]
+  },
+  "references-count": 28,
+  "alternative-id": [
+    "10.1145/1124772.1124861",
+    "10.1145/1124772"
+  ],
+  "URL": "https://doi.org/10.1145/1124772.1124861",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2006,
+        4,
+        22
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2006-04-22",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

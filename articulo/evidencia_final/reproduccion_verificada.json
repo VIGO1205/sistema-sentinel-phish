@@ -1,0 +1,22 @@
+{
+  "training_reproduced": true,
+  "policies_reproduced": true,
+  "max_metric_difference": 5.551115123125783e-17,
+  "tolerance": 1e-10,
+  "checks": [
+    "datasets y ganador",
+    "puntuaciones de los cinco modelos",
+    "métricas de validación y prueba",
+    "resultados de las cinco políticas",
+    "selecciones, errores y probabilidades individuales"
+  ],
+  "pdf_qa": {
+    "pages": 68,
+    "empty_pages": [],
+    "out_of_bounds": []
+  },
+  "sha256": {
+    "articulo\\evidencia_final\\Evidencia_cientifica_Sentinel.zip": "475eeefa28b55ed5ab6e95064b4c4cbf6d208844521fea4bb039228f11d20003",
+    "output\\pdf\\Informe_interpretado_Sentinel.pdf": "67708bc4184ae4003190a9f49554a4b961f7c93720897488230027cd413fbea4"
+  }
+}

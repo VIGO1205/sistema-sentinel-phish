@@ -1,0 +1,5 @@
+﻿Referencia,Diferencia (pp),IC del 95 % (pp),p sin ajuste,p Holm
+Aleatoria,"-0,194","[-0,389; 0,006]","0,072","0,288"
+Reglas,"-0,144","[-0,383; 0,117]","0,287","0,860"
+Cobertura sin ML,"0,017","[-0,133; 0,156]","0,893","1,000"
+Riesgo objetivo,"0,033","[-0,294; 0,356]","0,885","1,000"

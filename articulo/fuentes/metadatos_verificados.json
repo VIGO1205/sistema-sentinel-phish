@@ -1,0 +1,1110 @@
+{
+  "dhamija2006": {
+    "doi": "10.1145/1124772.1124861",
+    "title": "Why phishing works",
+    "authors": [
+      {
+        "given": "Rachna",
+        "family": "Dhamija",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Harvard University, Cambridge, MA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "J. D.",
+        "family": "Tygar",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of California, Berkeley, Berkeley, CA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marti",
+        "family": "Hearst",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of California, Berkeley, Berkeley, CA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container": [
+      "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems"
+    ],
+    "volume": null,
+    "issue": null,
+    "pages": "581-590",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2006,
+          4,
+          22
+        ]
+      ]
+    },
+    "published_print": {
+      "date-parts": [
+        [
+          2006,
+          4,
+          22
+        ]
+      ]
+    },
+    "published_online": {
+      "date-parts": [
+        [
+          2006,
+          4,
+          22
+        ]
+      ]
+    },
+    "source": "https://api.crossref.org/works/10.1145%2F1124772.1124861"
+  },
+  "kumaraguru2009": {
+    "doi": "10.1145/1572532.1572536",
+    "title": "School of phish",
+    "authors": [
+      {
+        "given": "Ponnurangam",
+        "family": "Kumaraguru",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Justin",
+        "family": "Cranshaw",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alessandro",
+        "family": "Acquisti",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lorrie",
+        "family": "Cranor",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jason",
+        "family": "Hong",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mary Ann",
+        "family": "Blair",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Theodore",
+        "family": "Pham",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container": [
+      "Proceedings of the 5th Symposium on Usable Privacy and Security"
+    ],
+    "volume": null,
+    "issue": null,
+    "pages": "1-12",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2009,
+          7,
+          15
+        ]
+      ]
+    },
+    "published_print": {
+      "date-parts": [
+        [
+          2009,
+          7,
+          15
+        ]
+      ]
+    },
+    "published_online": {
+      "date-parts": [
+        [
+          2009,
+          7,
+          15
+        ]
+      ]
+    },
+    "source": "https://api.crossref.org/works/10.1145%2F1572532.1572536"
+  },
+  "lain2022": {
+    "doi": "10.1109/SP46214.2022.9833766",
+    "title": "Phishing in Organizations: Findings from a Large-Scale and Long-Term Study",
+    "authors": [
+      {
+        "given": "Daniele",
+        "family": "Lain",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "ETH Zurich,Department of Computer Science,Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kari",
+        "family": "Kostiainen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "ETH Zurich,Department of Computer Science,Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Srdjan",
+        "family": "Čapkun",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "ETH Zurich,Department of Computer Science,Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container": [
+      "2022 IEEE Symposium on Security and Privacy (SP)"
+    ],
+    "volume": null,
+    "issue": null,
+    "pages": "842-859",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          5
+        ]
+      ]
+    },
+    "published_print": {
+      "date-parts": [
+        [
+          2022,
+          5
+        ]
+      ]
+    },
+    "published_online": null,
+    "source": "https://api.crossref.org/works/10.1109%2FSP46214.2022.9833766"
+  },
+  "steves2020": {
+    "doi": "10.1093/cybsec/tyaa009",
+    "title": "Categorizing human phishing difficulty: a Phish Scale",
+    "authors": [
+      {
+        "given": "Michelle",
+        "family": "Steves",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "National Institute of Standards and Technology Gaithersberg, MD 20899, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kristen",
+        "family": "Greene",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "National Institute of Standards and Technology Gaithersberg, MD 20899, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mary",
+        "family": "Theofanos",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "National Institute of Standards and Technology Gaithersberg, MD 20899, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container": [
+      "Journal of Cybersecurity"
+    ],
+    "volume": "6",
+    "issue": "1",
+    "pages": null,
+    "article_number": "tyaa009",
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          1,
+          1
+        ]
+      ]
+    },
+    "published_print": {
+      "date-parts": [
+        [
+          2020,
+          1,
+          1
+        ]
+      ]
+    },
+    "published_online": {
+      "date-parts": [
+        [
+          2020,
+          9,
+          14
+        ]
+      ]
+    },
+    "source": "https://api.crossref.org/works/10.1093%2Fcybsec%2Ftyaa009"
+  },
+  "dawkins2023": {
+    "doi": "10.6028/NIST.TN.2276",
+    "title": "NIST Phish Scale user guide",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-8114-0608",
+        "authenticated-orcid": false,
+        "given": "Shanee",
+        "family": "Dawkins",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6433-884X",
+        "authenticated-orcid": false,
+        "given": "Jody",
+        "family": "Jacobs",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container": [],
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          15
+        ]
+      ]
+    },
+    "published_print": null,
+    "published_online": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          15
+        ]
+      ]
+    },
+    "source": "https://api.crossref.org/works/10.6028%2FNIST.TN.2276"
+  },
+  "ho2025": {
+    "doi": "10.1109/SP61157.2025.00076",
+    "title": "Understanding the Efficacy of Phishing Training in Practice",
+    "authors": [
+      {
+        "given": "Grant",
+        "family": "Ho",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Chicago"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ariana",
+        "family": "Mirian",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "UC San Diego"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Elisa",
+        "family": "Luo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "UC San Diego"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Khang",
+        "family": "Tong",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "UC San Diego Health"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Euyhyun",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "UC San Diego Health"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lin",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "UC San Diego Health"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christopher A.",
+        "family": "Longhurst",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "UC San Diego Health"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christian",
+        "family": "Dameff",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "UC San Diego Health"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stefan",
+        "family": "Savage",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "UC San Diego"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Geoffrey M.",
+        "family": "Voelker",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "UC San Diego"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container": [
+      "2025 IEEE Symposium on Security and Privacy (SP)"
+    ],
+    "volume": null,
+    "issue": null,
+    "pages": "37-54",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          12
+        ]
+      ]
+    },
+    "published_print": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          12
+        ]
+      ]
+    },
+    "published_online": null,
+    "source": "https://api.crossref.org/works/10.1109%2FSP61157.2025.00076"
+  },
+  "rozema2026": {
+    "doi": "10.1145/3774904.3792467",
+    "title": "Anti-Phishing Training (Still) Does Not Work: A Reproduction of Phishing Training Inefficacy Grounded in the NIST Phish Scale",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0009-0006-2336-4941",
+        "authenticated-orcid": false,
+        "given": "Andrew T.",
+        "family": "Rozema",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Purdue University, West Lafayette, MI, USA and Grand Rapids Community College, Grand Rapids, Mi, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2495-686X",
+        "authenticated-orcid": false,
+        "given": "James C.",
+        "family": "Davis",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Electrical &amp; Computer Engineering, Purdue University, West Lafayette, IN, IN, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container": [
+      "Proceedings of the ACM Web Conference 2026"
+    ],
+    "volume": null,
+    "issue": null,
+    "pages": "3147-3158",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          12
+        ]
+      ]
+    },
+    "published_print": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          13
+        ]
+      ]
+    },
+    "published_online": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          12
+        ]
+      ]
+    },
+    "source": "https://api.crossref.org/works/10.1145%2F3774904.3792467"
+  },
+  "peffers2007": {
+    "doi": "10.2753/MIS0742-1222240302",
+    "title": "A Design Science Research Methodology for Information Systems Research",
+    "authors": [
+      {
+        "given": "Ken",
+        "family": "Peffers",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "a  The Management Information Systems Department, The University of Nevada, Las Vegas"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tuure",
+        "family": "Tuunanen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "b  The Department of Information Systems and Operations Management, The University of Auckland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marcus A.",
+        "family": "Rothenberger",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "c  Associate Professor of Management Information Systems, The University of Nevada, Las Vegas"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Samir",
+        "family": "Chatterjee",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "d  The School of Information Systems &amp; Technology and Founding Director of the Network Convergence Laboratory, Claremont Graduate University, California"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container": [
+      "Journal of Management Information Systems"
+    ],
+    "volume": "24",
+    "issue": "3",
+    "pages": "45-77",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2007,
+          12
+        ]
+      ]
+    },
+    "published_print": {
+      "date-parts": [
+        [
+          2007,
+          12
+        ]
+      ]
+    },
+    "published_online": {
+      "date-parts": [
+        [
+          2014,
+          12,
+          8
+        ]
+      ]
+    },
+    "source": "https://api.crossref.org/works/10.2753%2FMIS0742-1222240302"
+  },
+  "morris2019": {
+    "doi": "10.1002/sim.8086",
+    "title": "Using simulation studies to evaluate statistical methods",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-5850-3610",
+        "authenticated-orcid": false,
+        "given": "Tim P.",
+        "family": "Morris",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "London Hub for Trials Methodology Research MRC Clinical Trials Unit at UCL London United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6718-7661",
+        "authenticated-orcid": false,
+        "given": "Ian R.",
+        "family": "White",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "London Hub for Trials Methodology Research MRC Clinical Trials Unit at UCL London United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8378-8259",
+        "authenticated-orcid": false,
+        "given": "Michael J.",
+        "family": "Crowther",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Biostatistics Research Group, Department of Health Sciences University of Leicester Leicester United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container": [
+      "Statistics in Medicine"
+    ],
+    "volume": "38",
+    "issue": "11",
+    "pages": "2074-2102",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          1,
+          16
+        ]
+      ]
+    },
+    "published_print": {
+      "date-parts": [
+        [
+          2019,
+          5,
+          20
+        ]
+      ]
+    },
+    "published_online": {
+      "date-parts": [
+        [
+          2019,
+          1,
+          16
+        ]
+      ]
+    },
+    "source": "https://api.crossref.org/works/10.1002%2Fsim.8086"
+  },
+  "liang1986": {
+    "doi": "10.1093/biomet/73.1.13",
+    "title": "Longitudinal data analysis using generalized linear models",
+    "authors": [
+      {
+        "given": "KUNG-YEE",
+        "family": "LIANG",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "SCOTT L.",
+        "family": "ZEGER",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container": [
+      "Biometrika"
+    ],
+    "volume": "73",
+    "issue": "1",
+    "pages": "13-22",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "published_print": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "published_online": null,
+    "source": "https://api.crossref.org/works/10.1093%2Fbiomet%2F73.1.13"
+  },
+  "hautus1995": {
+    "doi": "10.3758/BF03203619",
+    "title": "Corrections for extreme proportions and their biasing effects on estimated values ofd′",
+    "authors": [
+      {
+        "given": "Michael J.",
+        "family": "Hautus",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container": [
+      "Behavior Research Methods, Instruments, &amp; Computers"
+    ],
+    "volume": "27",
+    "issue": "1",
+    "pages": "46-51",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          1995,
+          3
+        ]
+      ]
+    },
+    "published_print": {
+      "date-parts": [
+        [
+          1995,
+          3
+        ]
+      ]
+    },
+    "published_online": null,
+    "source": "https://api.crossref.org/works/10.3758%2FBF03203619"
+  },
+  "tabassi2023": {
+    "doi": "10.6028/NIST.AI.100-1",
+    "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+    "authors": [
+      {
+        "given": "Elham",
+        "family": "Tabassi",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container": [],
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          26
+        ]
+      ]
+    },
+    "published_print": null,
+    "published_online": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          26
+        ]
+      ]
+    },
+    "source": "https://api.crossref.org/works/10.6028%2FNIST.AI.100-1"
+  },
+  "czybik2026": {
+    "title": "A Large-Scale Study of Personalized Phishing using Large Language Models",
+    "authors": [
+      {
+        "given": "Stefan",
+        "family": "Czybik"
+      },
+      {
+        "given": "Anne Josiane",
+        "family": "Kouam"
+      },
+      {
+        "given": "Peter",
+        "family": "Heubl"
+      },
+      {
+        "given": "Jan Magnus",
+        "family": "Nold"
+      },
+      {
+        "given": "Konrad",
+        "family": "Rieck"
+      }
+    ],
+    "container": [
+      "35th USENIX Security Symposium (USENIX Security 26)"
+    ],
+    "pages": "1687–1706",
+    "year": 2026,
+    "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/czybik",
+    "source": "Official proceedings BibTeX, accessed 2026-11-05"
+  }
+}

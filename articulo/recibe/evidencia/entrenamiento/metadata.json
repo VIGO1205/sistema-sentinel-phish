@@ -1,0 +1,30 @@
+{
+  "id": "18e9e02b-2360-4753-8ea1-052e40b63cb5",
+  "name": "Prueba completa del motor 01",
+  "dataset_id": "8b88b169-67e8-4968-9e2f-8ab0defa34ae",
+  "created_at": "2026-11-20T21:09:29.547330+00:00",
+  "actor": "admin@admin.com",
+  "status": "completed",
+  "progress": 1.0,
+  "message": "Ejecución completada. Los resultados corresponden a datos sintéticos.",
+  "config": {
+    "split": "participants",
+    "repetitions": 3,
+    "search_budget": 12,
+    "primary_metric": "brier",
+    "bootstrap_samples": 1000,
+    "timeout_seconds": 300,
+    "max_iter": 2000,
+    "svm_max_iter": 50000,
+    "learning_curves": true,
+    "robustness": true
+  },
+  "source": "synthetic",
+  "protocol_version": "2.0",
+  "started_at": "2026-11-20T21:09:29.549174+00:00",
+  "updated_at": "2026-11-20T21:14:35.754618+00:00",
+  "champion": "logistic",
+  "champion_label": "Regresión logística",
+  "model_sha256": "98c43c6e25a9656b8f3ee68a2b1432304c923056e71e3a1eeee02c5fc7c93d26",
+  "finished_at": "2026-11-20T21:14:35.754439+00:00"
+}

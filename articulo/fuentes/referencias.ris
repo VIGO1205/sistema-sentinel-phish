@@ -1,0 +1,176 @@
+TY  - CONF
+AU  - Czybik, Stefan
+AU  - Kouam, Anne Josiane
+AU  - Heubl, Peter
+AU  - Nold, Jan Magnus
+AU  - Rieck, Konrad
+PY  - 2026
+TI  - A large-scale study of personalized phishing using large language models
+T2  - 35th USENIX Security Symposium (USENIX Security 26)
+SP  - 1687–1706
+EP  - 1687–1706
+UR  - https://www.usenix.org/conference/usenixsecurity26/presentation/czybik
+ER  - 
+
+TY  - RPRT
+AU  - Dawkins, Shanee
+AU  - Jacobs, Jody
+PY  - 2023
+TI  - NIST Phish Scale user guide
+DO  - 10.6028/NIST.TN.2276
+UR  - https://doi.org/10.6028/NIST.TN.2276
+ER  - 
+
+TY  - CONF
+AU  - Dhamija, Rachna
+AU  - Tygar, J. D.
+AU  - Hearst, Marti
+PY  - 2006
+TI  - Why phishing works
+T2  - Proceedings of the SIGCHI Conference on Human Factors in Computing Systems
+SP  - 581
+EP  - 590
+DO  - 10.1145/1124772.1124861
+UR  - https://doi.org/10.1145/1124772.1124861
+ER  - 
+
+TY  - JOUR
+AU  - Hautus, Michael J.
+PY  - 1995
+TI  - Corrections for extreme proportions and their biasing effects on estimated values of d′
+T2  - Behavior Research Methods, Instruments, & Computers
+VL  - 27
+IS  - 1
+SP  - 46
+EP  - 51
+DO  - 10.3758/BF03203619
+UR  - https://doi.org/10.3758/BF03203619
+ER  - 
+
+TY  - CONF
+AU  - Ho, Grant
+AU  - Mirian, Ariana
+AU  - Luo, Elisa
+AU  - Tong, Khang
+AU  - Lee, Euyhyun
+AU  - Liu, Lin
+AU  - Longhurst, Christopher A.
+AU  - Dameff, Christian
+AU  - Savage, Stefan
+AU  - Voelker, Geoffrey M.
+PY  - 2025
+TI  - Understanding the efficacy of phishing training in practice
+T2  - 2025 IEEE Symposium on Security and Privacy (SP)
+SP  - 37
+EP  - 54
+DO  - 10.1109/SP61157.2025.00076
+UR  - https://doi.org/10.1109/SP61157.2025.00076
+ER  - 
+
+TY  - CONF
+AU  - Kumaraguru, Ponnurangam
+AU  - Cranshaw, Justin
+AU  - Acquisti, Alessandro
+AU  - Cranor, Lorrie
+AU  - Hong, Jason
+AU  - Blair, Mary Ann
+AU  - Pham, Theodore
+PY  - 2009
+TI  - School of phish: A real-world evaluation of anti-phishing training
+T2  - Proceedings of the 5th Symposium on Usable Privacy and Security
+SP  - 1
+EP  - 12
+DO  - 10.1145/1572532.1572536
+UR  - https://doi.org/10.1145/1572532.1572536
+ER  - 
+
+TY  - CONF
+AU  - Lain, Daniele
+AU  - Kostiainen, Kari
+AU  - Čapkun, Srdjan
+PY  - 2022
+TI  - Phishing in organizations: Findings from a large-scale and long-term study
+T2  - 2022 IEEE Symposium on Security and Privacy (SP)
+SP  - 842
+EP  - 859
+DO  - 10.1109/SP46214.2022.9833766
+UR  - https://doi.org/10.1109/SP46214.2022.9833766
+ER  - 
+
+TY  - JOUR
+AU  - LIANG, KUNG-YEE
+AU  - ZEGER, SCOTT L.
+PY  - 1986
+TI  - Longitudinal data analysis using generalized linear models
+T2  - Biometrika
+VL  - 73
+IS  - 1
+SP  - 13
+EP  - 22
+DO  - 10.1093/biomet/73.1.13
+UR  - https://doi.org/10.1093/biomet/73.1.13
+ER  - 
+
+TY  - JOUR
+AU  - Morris, Tim P.
+AU  - White, Ian R.
+AU  - Crowther, Michael J.
+PY  - 2019
+TI  - Using simulation studies to evaluate statistical methods
+T2  - Statistics in Medicine
+VL  - 38
+IS  - 11
+SP  - 2074
+EP  - 2102
+DO  - 10.1002/sim.8086
+UR  - https://doi.org/10.1002/sim.8086
+ER  - 
+
+TY  - JOUR
+AU  - Peffers, Ken
+AU  - Tuunanen, Tuure
+AU  - Rothenberger, Marcus A.
+AU  - Chatterjee, Samir
+PY  - 2007
+TI  - A design science research methodology for information systems research
+T2  - Journal of Management Information Systems
+VL  - 24
+IS  - 3
+SP  - 45
+EP  - 77
+DO  - 10.2753/MIS0742-1222240302
+UR  - https://doi.org/10.2753/MIS0742-1222240302
+ER  - 
+
+TY  - CONF
+AU  - Rozema, Andrew T.
+AU  - Davis, James C.
+PY  - 2026
+TI  - Anti-phishing training (still) does not work: A reproduction of phishing training inefficacy grounded in the NIST Phish Scale
+T2  - Proceedings of the ACM Web Conference 2026
+SP  - 3147
+EP  - 3158
+DO  - 10.1145/3774904.3792467
+UR  - https://doi.org/10.1145/3774904.3792467
+ER  - 
+
+TY  - JOUR
+AU  - Steves, Michelle
+AU  - Greene, Kristen
+AU  - Theofanos, Mary
+PY  - 2020
+TI  - Categorizing human phishing difficulty: A Phish Scale
+T2  - Journal of Cybersecurity
+VL  - 6
+IS  - 1
+DO  - 10.1093/cybsec/tyaa009
+UR  - https://doi.org/10.1093/cybsec/tyaa009
+ER  - 
+
+TY  - RPRT
+AU  - Tabassi, Elham
+PY  - 2023
+TI  - Artificial intelligence risk management framework (AI RMF 1.0)
+DO  - 10.6028/NIST.AI.100-1
+UR  - https://doi.org/10.6028/NIST.AI.100-1
+ER  - 

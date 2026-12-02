@@ -1,0 +1,1075 @@
+{
+  "simulation_version": "2.0",
+  "policy_version": "2.0",
+  "run_id": "18e9e02b-2360-4753-8ea1-052e40b63cb5",
+  "model": "Regresión logística",
+  "model_sha256": "98c43c6e25a9656b8f3ee68a2b1432304c923056e71e3a1eeee02c5fc7c93d26",
+  "generator_version": "1.0.0",
+  "code_manifest": {
+    "__init__.py": "663ced46c31fc5d73bb3b39088e402200b8ca125601a0fef8b52ee79c77d3ba6",
+    "artifacts.py": "a1f44651fbad9634bda0ab82abafd84e5b1bebc70d3b595e3d21bdc76a205a62",
+    "data.py": "f30e918b6cdc5500ac24787f889b13aa4c7777e4a8c3d2cf875ad15b2b396455",
+    "diagnostics.py": "3d2f451ee55e8c88f2f9be137a387c3e55796349cf8e448354b2ab732dd769c9",
+    "engine.py": "c89b1f12c8af0606599ae86b775433273761224b727d45723f97488063895d33",
+    "estimators.py": "53b51eb5520ee293094efff77c85ffd35afd42fda7b30147235f3c9188443012",
+    "jobs.py": "32653c69d0c0ac7cd628c6a85862645bbe2ce3cc1804b02578c2588c16f4ddea",
+    "optimization.py": "d52737782b9e39a7ba3d3e8cf2e023afb7929f7aaec194fdae8daec5ed55e296",
+    "policies.py": "b7d182a5a0d71f20ab9167b80b18bf875afa439c5d252ad7509b56b23fa5781b",
+    "policy_evaluation.py": "184c1f477b4b666c443beb383bd8a52b98858ea7fac8410a9a29175020e9dc62",
+    "router.py": "4cead805c52c5591cb856bd5179542ff31eddbdcf69f3b9c5cf476dfd8636fe8",
+    "schemas.py": "2b06665bc6698d4b3288ce534b66fe2afbc3ce79b4681fe10c5b10e8665c459b",
+    "statistics.py": "201fda612ca05f2388e1546e0aacf437afaa87eff73146ab2db41bd0533afc5c",
+    "store.py": "9ca9d1fbe6945588e3f2e580c8af042fc2f6fac281c9cc25f09758b855427515",
+    "synthetic.py": "e79af9f179c0a7316c5254dc7c9859358c0772933b8a8a2f208c2f2a7dac59fd",
+    "training.py": "9e5453e5a3b73abf1c1e84fd5a7d0c97f30500e8fac6e451c61a878d7981e380"
+  },
+  "source": "synthetic",
+  "config": {
+    "participants": 100,
+    "rounds": 12,
+    "seed": 19001,
+    "mechanism": "heterogeneous",
+    "learning_rate": 0.12,
+    "noise": 0.08,
+    "repetitions": 3,
+    "all_mechanisms": true,
+    "include_legacy": true
+  },
+  "conditions": [
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "heterogeneous",
+      "participants": 100
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "nonlinear",
+      "participants": 100
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "shift",
+      "participants": 100
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "heterogeneous",
+      "participants": 100
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "nonlinear",
+      "participants": 100
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "shift",
+      "participants": 100
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "heterogeneous",
+      "participants": 100
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "nonlinear",
+      "participants": 100
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "shift",
+      "participants": 100
+    }
+  ],
+  "condition_summary": [
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "heterogeneous",
+      "policy": "adaptive",
+      "pre_accuracy": 0.519,
+      "post_accuracy": 0.531,
+      "gain": 0.012000000000000002
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "heterogeneous",
+      "policy": "adaptive_legacy",
+      "pre_accuracy": 0.519,
+      "post_accuracy": 0.53,
+      "gain": 0.010999999999999996
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "heterogeneous",
+      "policy": "coverage",
+      "pre_accuracy": 0.519,
+      "post_accuracy": 0.5265,
+      "gain": 0.0075
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "heterogeneous",
+      "policy": "random",
+      "pre_accuracy": 0.519,
+      "post_accuracy": 0.5335,
+      "gain": 0.014500000000000002
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "heterogeneous",
+      "policy": "rules",
+      "pre_accuracy": 0.519,
+      "post_accuracy": 0.534,
+      "gain": 0.015
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "nonlinear",
+      "policy": "adaptive",
+      "pre_accuracy": 0.4755,
+      "post_accuracy": 0.501,
+      "gain": 0.0255
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "nonlinear",
+      "policy": "adaptive_legacy",
+      "pre_accuracy": 0.4755,
+      "post_accuracy": 0.507,
+      "gain": 0.0315
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "nonlinear",
+      "policy": "coverage",
+      "pre_accuracy": 0.4755,
+      "post_accuracy": 0.5005,
+      "gain": 0.025000000000000005
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "nonlinear",
+      "policy": "random",
+      "pre_accuracy": 0.4755,
+      "post_accuracy": 0.5035000000000001,
+      "gain": 0.027999999999999997
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "nonlinear",
+      "policy": "rules",
+      "pre_accuracy": 0.4755,
+      "post_accuracy": 0.505,
+      "gain": 0.029500000000000002
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "shift",
+      "policy": "adaptive",
+      "pre_accuracy": 0.466,
+      "post_accuracy": 0.47850000000000004,
+      "gain": 0.012500000000000002
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "shift",
+      "policy": "adaptive_legacy",
+      "pre_accuracy": 0.466,
+      "post_accuracy": 0.485,
+      "gain": 0.019000000000000003
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "shift",
+      "policy": "coverage",
+      "pre_accuracy": 0.466,
+      "post_accuracy": 0.48100000000000004,
+      "gain": 0.015000000000000005
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "shift",
+      "policy": "random",
+      "pre_accuracy": 0.466,
+      "post_accuracy": 0.48100000000000004,
+      "gain": 0.015000000000000005
+    },
+    {
+      "repetition": 0,
+      "seed": 19001,
+      "mechanism": "shift",
+      "policy": "rules",
+      "pre_accuracy": 0.466,
+      "post_accuracy": 0.48,
+      "gain": 0.014000000000000004
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "heterogeneous",
+      "policy": "adaptive",
+      "pre_accuracy": 0.48100000000000004,
+      "post_accuracy": 0.517,
+      "gain": 0.036
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "heterogeneous",
+      "policy": "adaptive_legacy",
+      "pre_accuracy": 0.48100000000000004,
+      "post_accuracy": 0.5155,
+      "gain": 0.034499999999999996
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "heterogeneous",
+      "policy": "coverage",
+      "pre_accuracy": 0.48100000000000004,
+      "post_accuracy": 0.5195000000000001,
+      "gain": 0.0385
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "heterogeneous",
+      "policy": "random",
+      "pre_accuracy": 0.48100000000000004,
+      "post_accuracy": 0.519,
+      "gain": 0.038000000000000006
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "heterogeneous",
+      "policy": "rules",
+      "pre_accuracy": 0.48100000000000004,
+      "post_accuracy": 0.521,
+      "gain": 0.04
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "nonlinear",
+      "policy": "adaptive",
+      "pre_accuracy": 0.44299999999999995,
+      "post_accuracy": 0.4815,
+      "gain": 0.0385
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "nonlinear",
+      "policy": "adaptive_legacy",
+      "pre_accuracy": 0.44299999999999995,
+      "post_accuracy": 0.4805,
+      "gain": 0.0375
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "nonlinear",
+      "policy": "coverage",
+      "pre_accuracy": 0.44299999999999995,
+      "post_accuracy": 0.4805,
+      "gain": 0.0375
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "nonlinear",
+      "policy": "random",
+      "pre_accuracy": 0.44299999999999995,
+      "post_accuracy": 0.479,
+      "gain": 0.036000000000000004
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "nonlinear",
+      "policy": "rules",
+      "pre_accuracy": 0.44299999999999995,
+      "post_accuracy": 0.4805,
+      "gain": 0.0375
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "shift",
+      "policy": "adaptive",
+      "pre_accuracy": 0.41450000000000004,
+      "post_accuracy": 0.45899999999999996,
+      "gain": 0.044500000000000005
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "shift",
+      "policy": "adaptive_legacy",
+      "pre_accuracy": 0.41450000000000004,
+      "post_accuracy": 0.46549999999999997,
+      "gain": 0.051
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "shift",
+      "policy": "coverage",
+      "pre_accuracy": 0.41450000000000004,
+      "post_accuracy": 0.46049999999999996,
+      "gain": 0.046
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "shift",
+      "policy": "random",
+      "pre_accuracy": 0.41450000000000004,
+      "post_accuracy": 0.4635,
+      "gain": 0.049
+    },
+    {
+      "repetition": 1,
+      "seed": 20010,
+      "mechanism": "shift",
+      "policy": "rules",
+      "pre_accuracy": 0.41450000000000004,
+      "post_accuracy": 0.4645,
+      "gain": 0.05
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "heterogeneous",
+      "policy": "adaptive",
+      "pre_accuracy": 0.506,
+      "post_accuracy": 0.537,
+      "gain": 0.031000000000000007
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "heterogeneous",
+      "policy": "adaptive_legacy",
+      "pre_accuracy": 0.506,
+      "post_accuracy": 0.5265,
+      "gain": 0.020500000000000004
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "heterogeneous",
+      "policy": "coverage",
+      "pre_accuracy": 0.506,
+      "post_accuracy": 0.5355,
+      "gain": 0.029500000000000002
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "heterogeneous",
+      "policy": "random",
+      "pre_accuracy": 0.506,
+      "post_accuracy": 0.5375,
+      "gain": 0.0315
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "heterogeneous",
+      "policy": "rules",
+      "pre_accuracy": 0.506,
+      "post_accuracy": 0.5325,
+      "gain": 0.026500000000000003
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "nonlinear",
+      "policy": "adaptive",
+      "pre_accuracy": 0.466,
+      "post_accuracy": 0.499,
+      "gain": 0.032999999999999995
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "nonlinear",
+      "policy": "adaptive_legacy",
+      "pre_accuracy": 0.466,
+      "post_accuracy": 0.498,
+      "gain": 0.032
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "nonlinear",
+      "policy": "coverage",
+      "pre_accuracy": 0.466,
+      "post_accuracy": 0.4975,
+      "gain": 0.03149999999999999
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "nonlinear",
+      "policy": "random",
+      "pre_accuracy": 0.466,
+      "post_accuracy": 0.5035000000000001,
+      "gain": 0.0375
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "nonlinear",
+      "policy": "rules",
+      "pre_accuracy": 0.466,
+      "post_accuracy": 0.502,
+      "gain": 0.03599999999999999
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "shift",
+      "policy": "adaptive",
+      "pre_accuracy": 0.4435,
+      "post_accuracy": 0.48450000000000004,
+      "gain": 0.040999999999999995
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "shift",
+      "policy": "adaptive_legacy",
+      "pre_accuracy": 0.4435,
+      "post_accuracy": 0.4775,
+      "gain": 0.034
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "shift",
+      "policy": "coverage",
+      "pre_accuracy": 0.4435,
+      "post_accuracy": 0.4855,
+      "gain": 0.042
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "shift",
+      "policy": "random",
+      "pre_accuracy": 0.4435,
+      "post_accuracy": 0.4855,
+      "gain": 0.042
+    },
+    {
+      "repetition": 2,
+      "seed": 21019,
+      "mechanism": "shift",
+      "policy": "rules",
+      "pre_accuracy": 0.4435,
+      "post_accuracy": 0.48200000000000004,
+      "gain": 0.0385
+    }
+  ],
+  "profiles": 300,
+  "evaluations": 900,
+  "policy_labels": {
+    "random": "Asignación aleatoria",
+    "rules": "Reglas de referencia",
+    "coverage": "Cobertura y refuerzo sin IA",
+    "adaptive": "Motor adaptativo · Cobertura y refuerzo",
+    "adaptive_legacy": "Motor anterior · Objetivo 35%"
+  },
+  "policies": [
+    {
+      "policy": "adaptive",
+      "pre_accuracy": 0.4682777777777778,
+      "post_accuracy": 0.49872222222222223,
+      "gain": 0.030444444444444444
+    },
+    {
+      "policy": "adaptive_legacy",
+      "pre_accuracy": 0.4682777777777778,
+      "post_accuracy": 0.4983888888888889,
+      "gain": 0.03011111111111111
+    },
+    {
+      "policy": "coverage",
+      "pre_accuracy": 0.4682777777777778,
+      "post_accuracy": 0.49855555555555553,
+      "gain": 0.03027777777777778
+    },
+    {
+      "policy": "random",
+      "pre_accuracy": 0.4682777777777778,
+      "post_accuracy": 0.5006666666666667,
+      "gain": 0.03238888888888889
+    },
+    {
+      "policy": "rules",
+      "pre_accuracy": 0.4682777777777778,
+      "post_accuracy": 0.5001666666666666,
+      "gain": 0.03188888888888889
+    }
+  ],
+  "comparisons": [
+    {
+      "baseline": "random",
+      "difference": -0.0019444444444444453,
+      "ci_low": -0.0038888888888888883,
+      "ci_high": 5.555555555555499e-05,
+      "p_value": 0.07192807192807193,
+      "profiles": 300,
+      "p_holm": 0.28771228771228774
+    },
+    {
+      "baseline": "rules",
+      "difference": -0.0014444444444444448,
+      "ci_low": -0.003833333333333333,
+      "ci_high": 0.0011666666666666655,
+      "p_value": 0.2867132867132867,
+      "profiles": 300,
+      "p_holm": 0.8601398601398602
+    },
+    {
+      "baseline": "coverage",
+      "difference": 0.00016666666666666658,
+      "ci_low": -0.0013333333333333335,
+      "ci_high": 0.0015555555555555553,
+      "p_value": 0.8931068931068931,
+      "profiles": 300,
+      "p_holm": 1.0
+    },
+    {
+      "baseline": "adaptive_legacy",
+      "difference": 0.00033333333333333327,
+      "ci_low": -0.0029444444444444427,
+      "ci_high": 0.0035569444444444446,
+      "p_value": 0.8851148851148851,
+      "profiles": 300,
+      "p_holm": 1.0
+    }
+  ],
+  "coverage": [
+    {
+      "policy": "adaptive",
+      "mean_scenarios": 5.0,
+      "full_coverage_rate": 1.0,
+      "evaluations": 900
+    },
+    {
+      "policy": "adaptive_legacy",
+      "mean_scenarios": 2.4555555555555557,
+      "full_coverage_rate": 0.0,
+      "evaluations": 900
+    },
+    {
+      "policy": "coverage",
+      "mean_scenarios": 5.0,
+      "full_coverage_rate": 1.0,
+      "evaluations": 900
+    },
+    {
+      "policy": "random",
+      "mean_scenarios": 4.693333333333333,
+      "full_coverage_rate": 0.71,
+      "evaluations": 900
+    },
+    {
+      "policy": "rules",
+      "mean_scenarios": 4.045555555555556,
+      "full_coverage_rate": 0.6144444444444445,
+      "evaluations": 900
+    }
+  ],
+  "composition": [
+    {
+      "policy": "adaptive",
+      "scenario": "account",
+      "practices": 2311,
+      "share": 0.2139814814814815
+    },
+    {
+      "policy": "adaptive",
+      "scenario": "approval",
+      "practices": 2455,
+      "share": 0.2273148148148148
+    },
+    {
+      "policy": "adaptive",
+      "scenario": "document",
+      "practices": 2086,
+      "share": 0.19314814814814815
+    },
+    {
+      "policy": "adaptive",
+      "scenario": "notice",
+      "practices": 1876,
+      "share": 0.1737037037037037
+    },
+    {
+      "policy": "adaptive",
+      "scenario": "survey",
+      "practices": 2072,
+      "share": 0.19185185185185186
+    },
+    {
+      "policy": "adaptive_legacy",
+      "scenario": "account",
+      "practices": 552,
+      "share": 0.051111111111111114
+    },
+    {
+      "policy": "adaptive_legacy",
+      "scenario": "document",
+      "practices": 7160,
+      "share": 0.662962962962963
+    },
+    {
+      "policy": "adaptive_legacy",
+      "scenario": "notice",
+      "practices": 930,
+      "share": 0.08611111111111111
+    },
+    {
+      "policy": "adaptive_legacy",
+      "scenario": "survey",
+      "practices": 2158,
+      "share": 0.1998148148148148
+    },
+    {
+      "policy": "coverage",
+      "scenario": "account",
+      "practices": 2214,
+      "share": 0.205
+    },
+    {
+      "policy": "coverage",
+      "scenario": "approval",
+      "practices": 2422,
+      "share": 0.22425925925925927
+    },
+    {
+      "policy": "coverage",
+      "scenario": "document",
+      "practices": 2272,
+      "share": 0.21037037037037037
+    },
+    {
+      "policy": "coverage",
+      "scenario": "notice",
+      "practices": 1837,
+      "share": 0.1700925925925926
+    },
+    {
+      "policy": "coverage",
+      "scenario": "survey",
+      "practices": 2055,
+      "share": 0.19027777777777777
+    },
+    {
+      "policy": "random",
+      "scenario": "account",
+      "practices": 2157,
+      "share": 0.19972222222222222
+    },
+    {
+      "policy": "random",
+      "scenario": "approval",
+      "practices": 2097,
+      "share": 0.19416666666666665
+    },
+    {
+      "policy": "random",
+      "scenario": "document",
+      "practices": 2124,
+      "share": 0.19666666666666666
+    },
+    {
+      "policy": "random",
+      "scenario": "notice",
+      "practices": 2169,
+      "share": 0.20083333333333334
+    },
+    {
+      "policy": "random",
+      "scenario": "survey",
+      "practices": 2253,
+      "share": 0.2086111111111111
+    },
+    {
+      "policy": "rules",
+      "scenario": "account",
+      "practices": 2048,
+      "share": 0.18962962962962962
+    },
+    {
+      "policy": "rules",
+      "scenario": "approval",
+      "practices": 3368,
+      "share": 0.3118518518518518
+    },
+    {
+      "policy": "rules",
+      "scenario": "document",
+      "practices": 2776,
+      "share": 0.25703703703703706
+    },
+    {
+      "policy": "rules",
+      "scenario": "notice",
+      "practices": 1269,
+      "share": 0.1175
+    },
+    {
+      "policy": "rules",
+      "scenario": "survey",
+      "practices": 1339,
+      "share": 0.12398148148148148
+    }
+  ],
+  "rounds": [
+    {
+      "policy": "adaptive",
+      "round": 1,
+      "error": 0.43555555555555553
+    },
+    {
+      "policy": "adaptive",
+      "round": 2,
+      "error": 0.42777777777777776
+    },
+    {
+      "policy": "adaptive",
+      "round": 3,
+      "error": 0.33111111111111113
+    },
+    {
+      "policy": "adaptive",
+      "round": 4,
+      "error": 0.30333333333333334
+    },
+    {
+      "policy": "adaptive",
+      "round": 5,
+      "error": 0.37222222222222223
+    },
+    {
+      "policy": "adaptive",
+      "round": 6,
+      "error": 0.3411111111111111
+    },
+    {
+      "policy": "adaptive",
+      "round": 7,
+      "error": 0.42
+    },
+    {
+      "policy": "adaptive",
+      "round": 8,
+      "error": 0.37666666666666665
+    },
+    {
+      "policy": "adaptive",
+      "round": 9,
+      "error": 0.4488888888888889
+    },
+    {
+      "policy": "adaptive",
+      "round": 10,
+      "error": 0.39444444444444443
+    },
+    {
+      "policy": "adaptive",
+      "round": 11,
+      "error": 0.39
+    },
+    {
+      "policy": "adaptive",
+      "round": 12,
+      "error": 0.36777777777777776
+    },
+    {
+      "policy": "adaptive_legacy",
+      "round": 1,
+      "error": 0.3411111111111111
+    },
+    {
+      "policy": "adaptive_legacy",
+      "round": 2,
+      "error": 0.3888888888888889
+    },
+    {
+      "policy": "adaptive_legacy",
+      "round": 3,
+      "error": 0.3322222222222222
+    },
+    {
+      "policy": "adaptive_legacy",
+      "round": 4,
+      "error": 0.32222222222222224
+    },
+    {
+      "policy": "adaptive_legacy",
+      "round": 5,
+      "error": 0.3477777777777778
+    },
+    {
+      "policy": "adaptive_legacy",
+      "round": 6,
+      "error": 0.2822222222222222
+    },
+    {
+      "policy": "adaptive_legacy",
+      "round": 7,
+      "error": 0.36777777777777776
+    },
+    {
+      "policy": "adaptive_legacy",
+      "round": 8,
+      "error": 0.34555555555555556
+    },
+    {
+      "policy": "adaptive_legacy",
+      "round": 9,
+      "error": 0.38555555555555554
+    },
+    {
+      "policy": "adaptive_legacy",
+      "round": 10,
+      "error": 0.3611111111111111
+    },
+    {
+      "policy": "adaptive_legacy",
+      "round": 11,
+      "error": 0.39
+    },
+    {
+      "policy": "adaptive_legacy",
+      "round": 12,
+      "error": 0.38222222222222224
+    },
+    {
+      "policy": "coverage",
+      "round": 1,
+      "error": 0.31333333333333335
+    },
+    {
+      "policy": "coverage",
+      "round": 2,
+      "error": 0.46444444444444444
+    },
+    {
+      "policy": "coverage",
+      "round": 3,
+      "error": 0.3788888888888889
+    },
+    {
+      "policy": "coverage",
+      "round": 4,
+      "error": 0.32666666666666666
+    },
+    {
+      "policy": "coverage",
+      "round": 5,
+      "error": 0.3088888888888889
+    },
+    {
+      "policy": "coverage",
+      "round": 6,
+      "error": 0.36666666666666664
+    },
+    {
+      "policy": "coverage",
+      "round": 7,
+      "error": 0.43555555555555553
+    },
+    {
+      "policy": "coverage",
+      "round": 8,
+      "error": 0.39444444444444443
+    },
+    {
+      "policy": "coverage",
+      "round": 9,
+      "error": 0.4488888888888889
+    },
+    {
+      "policy": "coverage",
+      "round": 10,
+      "error": 0.3977777777777778
+    },
+    {
+      "policy": "coverage",
+      "round": 11,
+      "error": 0.38555555555555554
+    },
+    {
+      "policy": "coverage",
+      "round": 12,
+      "error": 0.3566666666666667
+    },
+    {
+      "policy": "random",
+      "round": 1,
+      "error": 0.47333333333333333
+    },
+    {
+      "policy": "random",
+      "round": 2,
+      "error": 0.5155555555555555
+    },
+    {
+      "policy": "random",
+      "round": 3,
+      "error": 0.4955555555555556
+    },
+    {
+      "policy": "random",
+      "round": 4,
+      "error": 0.5033333333333333
+    },
+    {
+      "policy": "random",
+      "round": 5,
+      "error": 0.4955555555555556
+    },
+    {
+      "policy": "random",
+      "round": 6,
+      "error": 0.4
+    },
+    {
+      "policy": "random",
+      "round": 7,
+      "error": 0.4955555555555556
+    },
+    {
+      "policy": "random",
+      "round": 8,
+      "error": 0.47555555555555556
+    },
+    {
+      "policy": "random",
+      "round": 9,
+      "error": 0.4922222222222222
+    },
+    {
+      "policy": "random",
+      "round": 10,
+      "error": 0.46111111111111114
+    },
+    {
+      "policy": "random",
+      "round": 11,
+      "error": 0.4633333333333333
+    },
+    {
+      "policy": "random",
+      "round": 12,
+      "error": 0.4811111111111111
+    },
+    {
+      "policy": "rules",
+      "round": 1,
+      "error": 0.45
+    },
+    {
+      "policy": "rules",
+      "round": 2,
+      "error": 0.5122222222222222
+    },
+    {
+      "policy": "rules",
+      "round": 3,
+      "error": 0.51
+    },
+    {
+      "policy": "rules",
+      "round": 4,
+      "error": 0.4088888888888889
+    },
+    {
+      "policy": "rules",
+      "round": 5,
+      "error": 0.45222222222222225
+    },
+    {
+      "policy": "rules",
+      "round": 6,
+      "error": 0.39555555555555555
+    },
+    {
+      "policy": "rules",
+      "round": 7,
+      "error": 0.4177777777777778
+    },
+    {
+      "policy": "rules",
+      "round": 8,
+      "error": 0.42444444444444446
+    },
+    {
+      "policy": "rules",
+      "round": 9,
+      "error": 0.4666666666666667
+    },
+    {
+      "policy": "rules",
+      "round": 10,
+      "error": 0.41333333333333333
+    },
+    {
+      "policy": "rules",
+      "round": 11,
+      "error": 0.45222222222222225
+    },
+    {
+      "policy": "rules",
+      "round": 12,
+      "error": 0.4388888888888889
+    }
+  ],
+  "statistics": {
+    "samples": 1000,
+    "method": "Bootstrap percentil del 95% y permutación de signos pareada por perfil; condiciones promediadas dentro de persona; ajuste Holm entre referencias.",
+    "scope": "Evaluación computacional exploratoria. IC del 95% por comparación sin ajuste simultáneo; p_holm corrige las comparaciones. No se utilizan estos resultados para reajustar las estrategias."
+  },
+  "assumptions": [
+    "Simulación contrafactual con los mismos perfiles latentes y números aleatorios comunes entre políticas y mecanismos.",
+    "Postest fijo de 20 ejercicios con la misma composición en todas las estrategias. No se usa para elegir prácticas.",
+    "Motor y referencia sin IA comparten cobertura, refuerzo observado, progresión, cuota de controles y penalización de repetición. La referencia sustituye los riesgos del modelo por una constante de 0.5, sin consultar al modelo.",
+    "Se cubren los cinco escenarios antes de reforzar. Después se limita el desequilibrio de exposición a dos prácticas y se priorizan errores observados y riesgos estimados.",
+    "Dos aciertos consecutivos al nivel actual permiten subir; un error reduce un nivel con mínimo 1. Son reglas propuestas, no una ley educativa validada.",
+    "La ganancia depende de la ley de aprendizaje supuesta, que permanece sin cambios. No estima un efecto educativo en humanos.",
+    "Las semillas y mecanismos se guardan antes de la evaluación; se reportan todas las condiciones. No se fuerza una ventaja de la IA."
+  ],
+  "result_note": "La referencia sin IA permite examinar el valor adicional de las probabilidades del modelo sobre las mismas reglas observables."
+}

@@ -1,0 +1,6 @@
+﻿Estrategia,Pretest (%),Postest (%),Ganancia (pp),Escenarios medios,Cobertura total (%)
+Adaptativa,"46,83","49,87","3,04","5,00","100,0"
+Cobertura sin ML,"46,83","49,86","3,03","5,00","100,0"
+Aleatoria,"46,83","50,07","3,24","4,69","71,0"
+Reglas,"46,83","50,02","3,19","4,05","61,4"
+Riesgo objetivo,"46,83","49,84","3,01","2,46","0,0"

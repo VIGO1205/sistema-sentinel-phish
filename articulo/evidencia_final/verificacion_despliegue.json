@@ -1,0 +1,14 @@
+{
+  "run_id": "18e9e02b-2360-4753-8ea1-052e40b63cb5",
+  "simulation_id": "551d25ed-4596-4cd8-b8c4-e263833ef171",
+  "bytes": 8860056,
+  "tables": 41,
+  "figures": 29,
+  "verified_files": 256,
+  "audit_checks": 73,
+  "preserved": {
+    "campaigns": 21,
+    "participants": 63
+  },
+  "previous_active_preserved": true
+}

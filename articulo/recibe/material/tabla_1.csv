@@ -1,0 +1,10 @@
+﻿Componente,Entrenamiento y predicción,Evaluación de políticas
+Perfiles y réplicas,160 perfiles × 3 réplicas independientes,100 perfiles × 3 réplicas; mismos perfiles en 3 mecanismos
+Registros,1600 decisiones por réplica; 4800 en total,900 evaluaciones por estrategia; 54 000 prácticas en total
+Secuencia,10 prácticas por perfil,12 prácticas; pretest y postest de 20 ítems
+Semillas,"2026, 3035 y 4044","19001, 20010 y 21019"
+Partición externa,112 / 24 / 24 perfiles por réplica,Cohortes independientes del entrenamiento
+Mecanismos,Heterogéneo,"Heterogéneo, no lineal y cambio de distribución"
+Contaminación / aprendizaje,"η = 0,08; λ = 0,12","η = 0,08; λ = 0,12"
+Espacio de ejercicios,5 escenarios × 3 variantes × 3 niveles × 2 tipos,"90 candidatos; postest con variante C, niveles 1 y 3"
+Incertidumbre,Bootstrap e intercambio por 72 grupos de prueba,Bootstrap y signos por 300 perfiles; mecanismos promediados

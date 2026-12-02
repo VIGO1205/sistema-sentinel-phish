@@ -1,0 +1,4 @@
+﻿split,rows,participants,first_round,last_round
+train,1120,112,1,10
+validation,240,24,1,10
+test,240,24,1,10

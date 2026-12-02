@@ -1,0 +1,566 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        19
+      ]
+    ],
+    "date-time": "2026-10-19T22:01:54Z",
+    "timestamp": 1792447314928,
+    "version": "4.5.0"
+  },
+  "reference-count": 61,
+  "publisher": "IEEE",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            5,
+            1
+          ]
+        ],
+        "date-time": "2022-05-01T00:00:00Z",
+        "timestamp": 1651363200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-009"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            5,
+            1
+          ]
+        ],
+        "date-time": "2022-05-01T00:00:00Z",
+        "timestamp": 1651363200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-001"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100019167",
+      "name": "Zurich Information Security and Privacy Center",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100019167",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2022,
+        5
+      ]
+    ]
+  },
+  "DOI": "10.1109/sp46214.2022.9833766",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2022,
+        7,
+        27
+      ]
+    ],
+    "date-time": "2022-07-27T15:28:05Z",
+    "timestamp": 1658935685000
+  },
+  "page": "842-859",
+  "source": "Crossref",
+  "is-referenced-by-count": 98,
+  "title": [
+    "Phishing in Organizations: Findings from a Large-Scale and Long-Term Study"
+  ],
+  "prefix": "10.1109",
+  "author": [
+    {
+      "given": "Daniele",
+      "family": "Lain",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "ETH Zurich,Department of Computer Science,Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kari",
+      "family": "Kostiainen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "ETH Zurich,Department of Computer Science,Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Srdjan",
+      "family": "Čapkun",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "ETH Zurich,Department of Computer Science,Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2019599.2019606"
+    },
+    {
+      "key": "ref57",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1357054.1357219"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1242572.1242660"
+    },
+    {
+      "key": "ref56",
+      "article-title": "Measuring the effectiveness of embedded phishing exercises",
+      "author": "siadati",
+      "year": "2017",
+      "journal-title": "10th USENIX Workshop on Cyber Security Experimentation and Test (CSET 17)"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TPC.2012.2208392"
+    },
+    {
+      "key": "ref59",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3025453.3025896"
+    },
+    {
+      "key": "ref14",
+      "first-page": "361",
+      "article-title": "Sunrise to sunset: Analyzing the end-to-end life cycle and effectiveness of phishing attacks at scale",
+      "author": "oest",
+      "year": "2020",
+      "journal-title": "29th USENIX Security Symposium USENIX Security 20"
+    },
+    {
+      "key": "ref58",
+      "first-page": "257",
+      "article-title": "Alice in warningland: A large-scale field study of browser security warning effectiveness",
+      "author": "akhawe",
+      "year": "2013",
+      "journal-title": "22nd USENIX Security Symposium (USENIX Security'13) USENIX"
+    },
+    {
+      "key": "ref53",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.im.2013.08.006"
+    },
+    {
+      "key": "ref52",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cose.2016.02.009"
+    },
+    {
+      "key": "ref11",
+      "first-page": "1",
+      "article-title": "Don&#x2019;t click: towards an effective anti-phishing training. a comparative literature review",
+      "volume": "10",
+      "author": "jampen",
+      "year": "2020",
+      "journal-title": "Humancentric Computing and Information Sciences"
+    },
+    {
+      "key": "ref55",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSP.2013.106"
+    },
+    {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SURV.2013.030713.00020"
+    },
+    {
+      "key": "ref54",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1280680.1280692"
+    },
+    {
+      "key": "ref17",
+      "year": "2021",
+      "journal-title": "Proofpoint Security Awareness Training"
+    },
+    {
+      "key": "ref16",
+      "first-page": "1",
+      "article-title": "Who provides phishing training? facts, stories, and people like me",
+      "author": "wash",
+      "year": "2018",
+      "journal-title": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems"
+    },
+    {
+      "key": "ref19",
+      "year": "2021",
+      "journal-title": "Phishing Awareness Training"
+    },
+    {
+      "key": "ref18",
+      "year": "2021",
+      "journal-title": "Cofense Phishing Solutions and Products"
+    },
+    {
+      "key": "ref51",
+      "first-page": "115",
+      "article-title": "A qualitative investigation of bank employee experiences of information security and phishing",
+      "author": "conway",
+      "year": "2017",
+      "journal-title": "Thirteenth Symposium on Usable Privacy and Security SOUPS"
+    },
+    {
+      "key": "ref50",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14722/usec.2018.23016"
+    },
+    {
+      "key": "ref46",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S1361-3723(16)30089-6"
+    },
+    {
+      "key": "ref45",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1754393.1754396"
+    },
+    {
+      "key": "ref48",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cose.2006.10.009"
+    },
+    {
+      "key": "ref47",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cose.2015.02.008"
+    },
+    {
+      "key": "ref42",
+      "article-title": "The enduring mystery of the repeat clickers",
+      "author": "canham",
+      "year": "2019",
+      "journal-title": "Fifteenth Symposium on Usable Privacy and Security (SOUPS 2019) USENIX Advanced Computing Systems Association"
+    },
+    {
+      "key": "ref41",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1978942.1979459"
+    },
+    {
+      "key": "ref44",
+      "author": "gmail",
+      "year": "2021",
+      "journal-title": "Avoid and report phishing emails"
+    },
+    {
+      "key": "ref43",
+      "author": "workspace",
+      "year": "2021",
+      "journal-title": "Phishing and Malware Protection"
+    },
+    {
+      "key": "ref49",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MTAS.2007.335565"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SURV.2013.032213.00009"
+    },
+    {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/eCrime51433.2020.9493260"
+    },
+    {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cose.2017.04.006"
+    },
+    {
+      "key": "ref4",
+      "first-page": "1",
+      "article-title": "Inside a phisher&#x2019;s mind: Understanding the anti-phishing ecosystem through phishing kit analysis",
+      "author": "oest",
+      "year": "2018",
+      "journal-title": "2018 APWG Symposium on Electronic Crime Research (eCrime)"
+    },
+    {
+      "key": "ref3",
+      "doi-asserted-by": "crossref",
+      "first-page": "74",
+      "DOI": "10.1145/2063176.2063197",
+      "article-title": "The state of phishing attacks",
+      "volume": "55",
+      "author": "hong",
+      "year": "2012",
+      "journal-title": "Communications of the ACM"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2976749.2978330"
+    },
+    {
+      "key": "ref5",
+      "first-page": "1",
+      "article-title": "There is no free phish: An analysis of\" free\" and live phishing kits",
+      "volume": "8",
+      "author": "cova",
+      "year": "2008",
+      "journal-title": "WOOT"
+    },
+    {
+      "key": "ref40",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1753326.1753383"
+    },
+    {
+      "key": "ref35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3336141"
+    },
+    {
+      "key": "ref34",
+      "first-page": "1",
+      "article-title": "School of phish: a real-world evaluation of antiphishing training",
+      "author": "kumaraguru",
+      "year": "2009",
+      "journal-title": "Proceedings of the 5th Symposium on Usable Privacy and Security"
+    },
+    {
+      "key": "ref37",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3290605.3300748"
+    },
+    {
+      "key": "ref36",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3025453.3025831"
+    },
+    {
+      "key": "ref31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1299015.1299022"
+    },
+    {
+      "key": "ref30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s13673-016-0065-2"
+    },
+    {
+      "key": "ref33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ECRIME.2008.4696970"
+    },
+    {
+      "key": "ref32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1240624.1240760"
+    },
+    {
+      "key": "ref2",
+      "year": "2019",
+      "journal-title": "2019 Data Breach Investigations Report"
+    },
+    {
+      "key": "ref1",
+      "year": "2020",
+      "journal-title": "2012 Data Breach Investigations Report"
+    },
+    {
+      "key": "ref39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ijhcs.2018.06.004"
+    },
+    {
+      "key": "ref38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cose.2017.02.004"
+    },
+    {
+      "key": "ref24",
+      "year": "2015",
+      "journal-title": "Introducing PhishAlarm Wom bat&#x2019;s One-Click Email Reporting Button"
+    },
+    {
+      "key": "ref23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-540-85230-8_2"
+    },
+    {
+      "key": "ref26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3407023.3409178"
+    },
+    {
+      "key": "ref25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/EuroSPW51379.2020.00069"
+    },
+    {
+      "key": "ref20",
+      "year": "2021",
+      "journal-title": "Phishing"
+    },
+    {
+      "key": "ref22",
+      "year": "2021",
+      "journal-title": "Phishing Intelligence"
+    },
+    {
+      "key": "ref21",
+      "year": "2021",
+      "journal-title": "Join the fight against phishing"
+    },
+    {
+      "key": "ref28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/BigData.2017.8258485"
+    },
+    {
+      "key": "ref27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/10919392.2019.1552745"
+    },
+    {
+      "key": "ref29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1371/journal.pone.0171620"
+    },
+    {
+      "key": "ref60",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.tele.2020.101343"
+    },
+    {
+      "key": "ref61",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/isj.12318"
+    }
+  ],
+  "event": {
+    "name": "2022 IEEE Symposium on Security and Privacy (SP)",
+    "location": "San Francisco, CA, USA",
+    "start": {
+      "date-parts": [
+        [
+          2022,
+          5,
+          22
+        ]
+      ]
+    },
+    "end": {
+      "date-parts": [
+        [
+          2022,
+          5,
+          26
+        ]
+      ]
+    }
+  },
+  "container-title": [
+    "2022 IEEE Symposium on Security and Privacy (SP)"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx7/9833550/9833558/09833766.pdf?arnumber=9833766",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2023,
+        11,
+        8
+      ]
+    ],
+    "date-time": "2023-11-08T18:13:15Z",
+    "timestamp": 1699467195000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/9833766/"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2022,
+        5
+      ]
+    ]
+  },
+  "references-count": 61,
+  "URL": "https://doi.org/10.1109/sp46214.2022.9833766",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2022,
+        5
+      ]
+    ]
+  }
+}

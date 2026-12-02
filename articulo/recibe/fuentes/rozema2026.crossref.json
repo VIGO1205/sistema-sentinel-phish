@@ -1,0 +1,587 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        28
+      ]
+    ],
+    "date-time": "2026-10-28T06:55:50Z",
+    "timestamp": 1793170550748,
+    "version": "4.5.0"
+  },
+  "publisher-location": "New York, NY, USA",
+  "reference-count": 69,
+  "publisher": "ACM",
+  "content-domain": {
+    "domain": [
+      "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        4,
+        13
+      ]
+    ]
+  },
+  "DOI": "10.1145/3774904.3792467",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        4,
+        27
+      ]
+    ],
+    "date-time": "2026-04-27T12:38:33Z",
+    "timestamp": 1777293513000
+  },
+  "page": "3147-3158",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 4,
+  "title": [
+    "Anti-Phishing Training (Still) Does Not Work: A Reproduction of Phishing Training Inefficacy Grounded in the NIST Phish Scale"
+  ],
+  "prefix": "10.1145",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0006-2336-4941",
+      "authenticated-orcid": false,
+      "given": "Andrew T.",
+      "family": "Rozema",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Purdue University, West Lafayette, MI, USA and Grand Rapids Community College, Grand Rapids, Mi, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2495-686X",
+      "authenticated-orcid": false,
+      "given": "James C.",
+      "family": "Davis",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Electrical &amp; Computer Engineering, Purdue University, West Lafayette, IN, IN, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "320",
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        4,
+        12
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_3_2_1_1_1",
+      "volume-title": "Phishing Happens Beyond Technology: The Effects of Human Behaviors and Demographics on Each Step of a Phishing Process",
+      "author": "Abroshan Hossein",
+      "year": "2021",
+      "unstructured": "Hossein Abroshan, Jan Devos, Geert Poels, and Eric Laermans. Phishing Happens Beyond Technology: The Effects of Human Behaviors and Demographics on Each Step of a Phishing Process. IEEE access : practical innovations, open solutions, 9:44928-44949, 2021."
+    },
+    {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cose.2017.04.006"
+    },
+    {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.3389/fcomp.2021.563060"
+    },
+    {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "K. Andersen B. Long S. Blank and M. Kucherawy. The authenticated received chain (ARC) protocol. Technical Report RFC 8617 IETF 2019.",
+      "DOI": "10.17487/RFC8617"
+    },
+    {
+      "key": "e_1_3_2_1_5_1",
+      "volume-title": "A systematic method to execute simulated phishing tests. Master's thesis",
+      "author": "Antoniou D.",
+      "year": "2015",
+      "unstructured": "D. Antoniou. A systematic method to execute simulated phishing tests. Master's thesis, Technical University of Delft, Delft, Netherlands, 2015."
+    },
+    {
+      "key": "e_1_3_2_1_6_1",
+      "first-page": "383",
+      "volume-title": "Scaling the Phish: Advancing the NIST Phish Scale",
+      "author": "Barrientos Fern",
+      "year": "2021",
+      "unstructured": "Fern Barrientos, Jody Jacobs, and Shaneé Dawkins. Scaling the Phish: Advancing the NIST Phish Scale. In Constantine Stephanidis, Margherita Antona, and Stavroula Ntoa, editors, HCI International 2021 - Posters, volume 1420, pages 383-390. Springer International Publishing, Cham, 2021. Series Title: Communications in Computer and Information Science."
+    },
+    {
+      "key": "e_1_3_2_1_7_1",
+      "volume-title": "Brand indicators for message identification (BIMI) — overview",
+      "author": "BIMI Group / AuthIndicators.",
+      "year": "2025",
+      "unstructured": "BIMI Group / AuthIndicators. Brand indicators for message identification (BIMI) — overview, 2025."
+    },
+    {
+      "key": "e_1_3_2_1_8_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jbusres.2024.114685"
+    },
+    {
+      "key": "e_1_3_2_1_9_1",
+      "volume-title": "General guidance for implementing branded indicators for message identification (BIMI)",
+      "author": "Brotman A.",
+      "year": "2025",
+      "unstructured": "A. Brotman and others. General guidance for implementing branded indicators for message identification (BIMI), 2025. tex.howpublished: IETF Internet-Draft."
+    },
+    {
+      "key": "e_1_3_2_1_10_1",
+      "volume-title": "USENIX Security Symposium",
+      "author": "Brunken Lina",
+      "year": "2023",
+      "unstructured": "Lina Brunken, Annalina Buckmann, Jonas Hielscher, and M. Angela Sasse. ''To Do This Properly, You Need More Resources, '': The Hidden Costs, of Introducing Simulated Phishing Campaigns. In USENIX Security Symposium, 2023."
+    },
+    {
+      "key": "e_1_3_2_1_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/10919392.2019.1552745"
+    },
+    {
+      "key": "e_1_3_2_1_12_1",
+      "volume-title": "Proceedings of the Australasian Conference on Information Systems (ACIS 2015)",
+      "author": "Butavicius Marcus",
+      "year": "2015",
+      "unstructured": "Marcus Butavicius, Kathryn Parsons, Malcolm Pattinson, and Agata McCormac. Breaching the human firewall: Social engineering in phishing and spear-phishing emails. In Proceedings of the Australasian Conference on Information Systems (ACIS 2015), 2015."
+    },
+    {
+      "key": "e_1_3_2_1_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s11409-019-09197-5"
+    },
+    {
+      "key": "e_1_3_2_1_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-031-61569-6_1"
+    },
+    {
+      "key": "e_1_3_2_1_15_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.3389/feduc.2021.807277"
+    },
+    {
+      "key": "e_1_3_2_1_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSP.2013.106"
+    },
+    {
+      "key": "e_1_3_2_1_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/BigData.2017.8258485"
+    },
+    {
+      "key": "e_1_3_2_1_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3652963.3655042"
+    },
+    {
+      "key": "e_1_3_2_1_19_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "D. Crocker T. Hansen and M. Kucherawy. DomainKeys identified mail (DKIM) signatures. Technical Report RFC 6376 IETF 2011.",
+      "DOI": "10.17487/rfc6376"
+    },
+    {
+      "key": "e_1_3_2_1_20_1",
+      "volume-title": "Scattered spider: Threat group analysis",
+      "author": "Cybersecurity and Infrastructure Security Agency",
+      "year": "2023",
+      "unstructured": "Cybersecurity and Infrastructure Security Agency. Scattered spider: Threat group analysis, 2023."
+    },
+    {
+      "key": "e_1_3_2_1_21_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/COMST.2019.2957750"
+    },
+    {
+      "key": "e_1_3_2_1_22_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Shanee Dawkins and Jody Jacobs. NIST Phish Scale user guide. Technical Report NIST TN 2276 National Institute of Standards and Technology (U.S.) Gaithersburg MD November 2023.",
+      "DOI": "10.6028/NIST.TN.2276"
+    },
+    {
+      "issue": "8",
+      "key": "e_1_3_2_1_23_1",
+      "first-page": "1",
+      "article-title": "Human Factors",
+      "volume": "54",
+      "author": "Desolda Giuseppe",
+      "year": "2022",
+      "unstructured": "Giuseppe Desolda, Lauren S. Ferro, Andrea Marrella, Tiziana Catarci, and Maria Francesca Costabile. Human Factors in Phishing Attacks: A Systematic Literature Review. ACM Computing Surveys, 54(8):1-35, November 2022.",
+      "journal-title": "Phishing Attacks: A Systematic Literature Review. ACM Computing Surveys"
+    },
+    {
+      "key": "e_1_3_2_1_24_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3688459.3688481"
+    },
+    {
+      "key": "e_1_3_2_1_25_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1143120.1143131"
+    },
+    {
+      "key": "e_1_3_2_1_26_1",
+      "volume-title": "GDPR Article 39: Tasks of the data protection officer",
+      "author": "European Parliament and Council",
+      "year": "2016",
+      "unstructured": "European Parliament and Council. GDPR Article 39: Tasks of the data protection officer, 2016."
+    },
+    {
+      "key": "e_1_3_2_1_27_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ijhcs.2018.12.004"
+    },
+    {
+      "key": "e_1_3_2_1_28_1",
+      "volume-title": "cybersecurity and privacy protection",
+      "author": "International Organization for Standardization (ISO). ISO/IEC 27001:2022 - information security",
+      "year": "2022",
+      "unstructured": "International Organization for Standardization (ISO). ISO/IEC 27001:2022 - information security, cybersecurity and privacy protection, 2022."
+    },
+    {
+      "key": "e_1_3_2_1_29_1",
+      "volume-title": "Optimising nudges and boosts for cybersecurity behaviour",
+      "author": "Franklin Matthew",
+      "year": "2019",
+      "unstructured": "Matthew Franklin, Jason R. C. Nurse, and Duncan Hodges. Optimising nudges and boosts for cybersecurity behaviour, 2019."
+    },
+    {
+      "key": "e_1_3_2_1_30_1",
+      "first-page": "339",
+      "volume-title": "Seventeenth Symposium on Usable Privacy and Security (SOUPS 2021",
+      "author": "Franz Anjuli",
+      "year": "2021",
+      "unstructured": "Anjuli Franz, Verena Zimmermann, Gregor Albrecht, Katrin Hartwig, Christian Reuter, Alexander Benlian, and Joachim Vogt. SoK: Still plenty of phish in the sea textemdash a taxonomy of User-Oriented phishing interventions and avenues for future research. In Seventeenth Symposium on Usable Privacy and Security (SOUPS 2021), pages 339-358. USENIX Association, August 2021."
+    },
+    {
+      "key": "e_1_3_2_1_31_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3461672"
+    },
+    {
+      "key": "e_1_3_2_1_32_1",
+      "volume-title": "Oktapus: Multi-phishing Threat Actors Use Phishing-as-a-Service, and Smishing Triad",
+      "author": "Group",
+      "year": "2022",
+      "unstructured": "Group-IB Threat Intelligence. Oktapus: Multi-phishing Threat Actors Use Phishing-as-a-Service, and Smishing Triad, 2022."
+    },
+    {
+      "key": "e_1_3_2_1_33_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.69554/NJYA9034"
+    },
+    {
+      "key": "e_1_3_2_1_34_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cose.2020.101827"
+    },
+    {
+      "key": "e_1_3_2_1_35_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cose.2023.103364"
+    },
+    {
+      "key": "e_1_3_2_1_36_1",
+      "volume-title": "Geoffrey M Voelker. Understanding the Efficacy of Phishing Training in Practice. IEEE Symposium on Security and Privacy",
+      "author": "Ho Grant",
+      "year": "2025",
+      "unstructured": "Grant Ho, Ariana Mirian, Elisa Luo, Khang Tong, Euyhyun Lee, Lin Liu, Christopher A Longhurst, Christian Dameff, Stefan Savage, and Geoffrey M Voelker. Understanding the Efficacy of Phishing Training in Practice. IEEE Symposium on Security and Privacy, 2025."
+    },
+    {
+      "key": "e_1_3_2_1_37_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3433210.3453100"
+    },
+    {
+      "key": "e_1_3_2_1_38_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Iacovos Kirlappos and M. Angela Sasse. Security Education against Phishing: A Modest Proposal for a Major Rethink. 10(2):24-32.",
+      "DOI": "10.1109/MSP.2011.179"
+    },
+    {
+      "key": "e_1_3_2_1_39_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Scott Kitterman. Sender policy framework (SPF) for authorizing use of domains in email version 1. Technical Report RFC 7208 IETF 2014.",
+      "DOI": "10.17487/rfc7208"
+    },
+    {
+      "key": "e_1_3_2_1_40_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "M. Kucherawy and E. Zwicky. Domain-based message authentication reporting and conformance (DMARC). Technical Report RFC 7489 IETF 2015.",
+      "DOI": "10.17487/rfc7489"
+    },
+    {
+      "key": "e_1_3_2_1_41_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3658644.3690348"
+    },
+    {
+      "key": "e_1_3_2_1_42_1",
+      "volume-title": "December",
+      "author": "Lain Daniele",
+      "year": "2021",
+      "unstructured": "Daniele Lain, Kari Kostiainen, and Srdjan Capkun. Phishing in Organizations: Findings from a Large-Scale and Long-Term Study, December 2021. arXiv:2112.07498 [cs]."
+    },
+    {
+      "key": "e_1_3_2_1_43_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3696410.3714678"
+    },
+    {
+      "key": "e_1_3_2_1_44_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3696410.3714710"
+    },
+    {
+      "key": "e_1_3_2_1_45_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3589334.3645535"
+    },
+    {
+      "key": "e_1_3_2_1_46_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chbr.2025.100784"
+    },
+    {
+      "key": "e_1_3_2_1_47_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cose.2023.103695"
+    },
+    {
+      "key": "e_1_3_2_1_48_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/EuroSPW61312.2024.00058"
+    },
+    {
+      "key": "e_1_3_2_1_49_1",
+      "unstructured": "Microsoft. Safe links in microsoft defender for office 365."
+    },
+    {
+      "key": "e_1_3_2_1_50_1",
+      "volume-title": "NIST Cybersecurity Framework 2.0",
+      "author": "National Institute of Standards and Technology.",
+      "year": "2024",
+      "unstructured": "National Institute of Standards and Technology. NIST Cybersecurity Framework 2.0, 2024."
+    },
+    {
+      "key": "e_1_3_2_1_51_1",
+      "volume-title": "Payment Card Industry Data Security Standard (PCI DSS)",
+      "author": "PCI Security Standards Council",
+      "year": "2024",
+      "unstructured": "PCI Security Standards Council. Payment Card Industry Data Security Standard (PCI DSS), 2024."
+    },
+    {
+      "key": "e_1_3_2_1_52_1",
+      "volume-title": "get a red-hot poker and open up my eyes, it's so boring'' 1: Employee perceptions of cybersecurity training. Computers & security, 106:102281",
+      "author": "Reeves Andrew",
+      "year": "2021",
+      "unstructured": "Andrew Reeves, Dragana Calic, and Paul Delfabbro. ''get a red-hot poker and open up my eyes, it's so boring'' 1: Employee perceptions of cybersecurity training. Computers & security, 106:102281, 2021."
+    },
+    {
+      "key": "e_1_3_2_1_53_1",
+      "volume-title": "MGM Resorts Estimates $100 Million Loss from Cyber Attack",
+      "year": "2024",
+      "unstructured": "Reuters. MGM Resorts Estimates $100 Million Loss from Cyber Attack, 2024."
+    },
+    {
+      "key": "e_1_3_2_1_54_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SP54263.2024.00182"
+    },
+    {
+      "key": "e_1_3_2_1_55_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10664-008-9102-8"
+    },
+    {
+      "key": "e_1_3_2_1_56_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1049/PBBT004E_ch15"
+    },
+    {
+      "key": "e_1_3_2_1_57_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3688459.3688460"
+    },
+    {
+      "key": "e_1_3_2_1_58_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.25080/Majora-92bf1922-011"
+    },
+    {
+      "key": "e_1_3_2_1_59_1",
+      "volume-title": "Houghton Mifflin",
+      "author": "Shadish William R.",
+      "year": "2002",
+      "unstructured": "William R. Shadish, Thomas D. Cook, and Donald T. Campbell. Experimental and quasi-experimental designs for generalized causal inference. Houghton Mifflin, Boston, MA, USA, 2002."
+    },
+    {
+      "key": "e_1_3_2_1_60_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSE.2022.3176725"
+    },
+    {
+      "key": "e_1_3_2_1_61_1",
+      "volume-title": "January",
+      "author": "Steves Michelle",
+      "year": "2020",
+      "unstructured": "Michelle Steves, Kristen Greene, and Mary Theofanos. Categorizing human phishing difficulty: a Phish Scale. Journal of Cybersecurity, 6(1):tyaa009, January 2020."
+    },
+    {
+      "key": "e_1_3_2_1_62_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/08874417.2021.1955638"
+    },
+    {
+      "key": "e_1_3_2_1_63_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ACCESS.2022.3207272"
+    },
+    {
+      "key": "e_1_3_2_1_64_1",
+      "volume-title": "HIPAA Security Rule",
+      "author": "U.S. Department of Health and Human Services.",
+      "year": "2003",
+      "unstructured": "U.S. Department of Health and Human Services. HIPAA Security Rule, 2003."
+    },
+    {
+      "key": "e_1_3_2_1_65_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.infsof.2023.107329"
+    },
+    {
+      "key": "e_1_3_2_1_66_1",
+      "first-page": "319",
+      "volume-title": "International conference on human-computer interaction",
+      "author": "Volkamer Melanie",
+      "year": "2020",
+      "unstructured": "Melanie Volkamer, Verena Zimmermann, Benjamin Fabian, Nina Gerber, and Sebastian Feld. Making it (even) harder: On the difficulty of phishing attacks in view of security indicators. In International conference on human-computer interaction, pages 319-338. Springer, 2020."
+    },
+    {
+      "key": "e_1_3_2_1_67_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/2349018"
+    },
+    {
+      "key": "e_1_3_2_1_68_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.25300/MISQ/2022/16625"
+    },
+    {
+      "key": "e_1_3_2_1_69_1",
+      "volume-title": "Case Study Research: Design and Methods",
+      "author": "Yin Robert K.",
+      "year": "2018",
+      "unstructured": "Robert K. Yin. Case Study Research: Design and Methods. SAGE Publications, 6th edition, 2018.",
+      "edition": "6"
+    }
+  ],
+  "event": {
+    "name": "WWW '26: The ACM Web Conference 2026",
+    "location": "Dubai United Arab Emirates",
+    "sponsor": [
+      "SIGWEB ACM Special Interest Group on Hypertext, Hypermedia, and Web"
+    ]
+  },
+  "container-title": [
+    "Proceedings of the ACM Web Conference 2026"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3774904.3792467",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        7,
+        4
+      ]
+    ],
+    "date-time": "2026-07-04T07:48:51Z",
+    "timestamp": 1783151331000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3774904.3792467"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        4,
+        12
+      ]
+    ]
+  },
+  "references-count": 69,
+  "alternative-id": [
+    "10.1145/3774904.3792467",
+    "10.1145/3774904"
+  ],
+  "URL": "https://doi.org/10.1145/3774904.3792467",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        4,
+        12
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2026-04-12",
+      "order": 3,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        4
+      ]
+    ],
+    "date-time": "2026-11-04T19:34:09Z",
+    "timestamp": 1793820849072,
+    "version": "4.6.1"
+  },
+  "reference-count": 46,
+  "publisher": "IEEE",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            12
+          ]
+        ],
+        "date-time": "2025-05-12T00:00:00Z",
+        "timestamp": 1747008000000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            12
+          ]
+        ],
+        "date-time": "2025-05-12T00:00:00Z",
+        "timestamp": 1747008000000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100014576",
+      "name": "University of California Office of the President (UCOP)",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "CNS-2152644"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "CNS-2152644"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100014576",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2025,
+        5,
+        12
+      ]
+    ]
+  },
+  "DOI": "10.1109/sp61157.2025.00076",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        16
+      ]
+    ],
+    "date-time": "2025-06-16T14:46:58Z",
+    "timestamp": 1750085218000
+  },
+  "page": "37-54",
+  "source": "Crossref",
+  "is-referenced-by-count": 29,
+  "title": [
+    "Understanding the Efficacy of Phishing Training in Practice"
+  ],
+  "prefix": "10.1109",
+  "author": [
+    {
+      "given": "Grant",
+      "family": "Ho",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "University of Chicago"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ariana",
+      "family": "Mirian",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "UC San Diego"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Elisa",
+      "family": "Luo",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "UC San Diego"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Khang",
+      "family": "Tong",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "UC San Diego Health"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Euyhyun",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "UC San Diego Health"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lin",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "UC San Diego Health"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christopher A.",
+      "family": "Longhurst",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "UC San Diego Health"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christian",
+      "family": "Dameff",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "UC San Diego Health"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stefan",
+      "family": "Savage",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "UC San Diego"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Geoffrey M.",
+      "family": "Voelker",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "UC San Diego"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3054926"
+    },
+    {
+      "key": "ref2",
+      "article-title": "Security Breaches in Healthcare in 2023",
+      "volume-title": "The HIPAA Journal",
+      "author": "Alder",
+      "year": "2024"
+    },
+    {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/10439862211001628"
+    },
+    {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14722/usec.2022.23075"
+    },
+    {
+      "key": "ref5",
+      "first-page": "4105",
+      "article-title": "“To Do This Properly, You Need More Resources”: The Hidden Costs of Introducing Simulated Phishing Campaigns",
+      "volume-title": "Proceedings of the 32nd USENIX Security Symposium",
+      "author": "Brunken"
+    },
+    {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14722/usec.2015.23009"
+    },
+    {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSP.2013.106"
+    },
+    {
+      "key": "ref8",
+      "first-page": "487",
+      "article-title": "What Motivates and Discourages Employees in Phishing Interventions: An Exploration of Expectancy-Value Theory",
+      "volume-title": "Proceedings of the Twentieth Symposium on Usable Privacy and Security (SOUPS)",
+      "author": "Chen"
+    },
+    {
+      "key": "ref9",
+      "volume-title": "45 CFR § 164.530 - Adminis-trative requirements",
+      "year": "2024"
+    },
+    {
+      "key": "ref10",
+      "volume-title": "Technical Volume 2: Cyber-security Practices for Medium and Large Healthcare Organizations",
+      "year": "2023"
+    },
+    {
+      "key": "ref11",
+      "volume-title": "Ransomware and Healthcare",
+      "year": "2024"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1124772.1124861"
+    },
+    {
+      "key": "ref13",
+      "article-title": "Federal Information Security Modernization Act of 20 14",
+      "volume-title": "Annual Reportto Congress, Fiscal Year 2021",
+      "year": "2022"
+    },
+    {
+      "key": "ref14",
+      "first-page": "339",
+      "article-title": "SoK: Still Plenty of Phish in the Sea-A Taxonomy of User-Oriented Phishing Interventions and Avenues for Future Research",
+      "volume-title": "Proceedings of the Seventeenth Symposium on Usable Privacy and Security (SOUPS)",
+      "author": "Franz"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1017/CBO9780511790942"
+    },
+    {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/jamia/ocz005"
+    },
+    {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1719030.1719050"
+    },
+    {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cose.2023.103364"
+    },
+    {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/SERIES1345"
+    },
+    {
+      "key": "ref20",
+      "volume-title": "Cost of a Data Breach Report 2023",
+      "year": "2023"
+    },
+    {
+      "key": "ref21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s13673-020-00237-7"
+    },
+    {
+      "key": "ref22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1572532.1572536"
+    },
+    {
+      "key": "ref23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1240624.1240760"
+    },
+    {
+      "key": "ref24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ECRIME.2008.4696970"
+    },
+    {
+      "key": "ref25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1754393.1754396"
+    },
+    {
+      "key": "ref26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10796-019-09977-z"
+    },
+    {
+      "key": "ref27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3658644.3690348"
+    },
+    {
+      "key": "ref28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SP46214.2022.9833766"
+    },
+    {
+      "key": "ref29",
+      "volume-title": "Using data to prioritize cybersecurity investments",
+      "author": "McLennan"
+    },
+    {
+      "key": "ref30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cose.2023.103695"
+    },
+    {
+      "key": "ref31",
+      "volume-title": "Security and Privacy Controls for Information Systems and Organizations. NIST 800–53 Rev. 5.1.1",
+      "year": "2023"
+    },
+    {
+      "key": "ref32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14722/usec.2023.233129"
+    },
+    {
+      "key": "ref33",
+      "volume-title": "RStudio: Integrated Development Environment for R. Posit Software, PBC, Boston, MA, USA",
+      "year": "2024"
+    },
+    {
+      "key": "ref34",
+      "first-page": "357",
+      "article-title": "A Usability Study of Five Two-Factor Authentication Methods",
+      "volume-title": "Proceedings of the Fifteenth Symposium on Usable Privacy and Security (SOUPS)",
+      "author": "Reese"
+    },
+    {
+      "key": "ref35",
+      "first-page": "259",
+      "article-title": "An investigation of phishing awareness and education over time: When and how to best remind users",
+      "volume-title": "Proceedings of the Sixteenth Symposium on Usable Privacy and Security (SOUPS)",
+      "author": "Reinheimer"
+    },
+    {
+      "key": "ref36",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ESEM56168.2023.10304861"
+    },
+    {
+      "key": "ref37",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jss.2023.111899"
+    },
+    {
+      "key": "ref38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3658644.3690212"
+    },
+    {
+      "key": "ref39",
+      "first-page": "4589",
+      "article-title": "Simulated Stress: A Case Study of the Effects of a Simulated Phishing Campaign on Employees’ Perception, Stress and Self-Efficacy",
+      "volume-title": "Proceedings of the 33rd USENIX Security Symposium",
+      "author": "Schops"
+    },
+    {
+      "key": "ref40",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1280680.1280692"
+    },
+    {
+      "key": "ref41",
+      "first-page": "1",
+      "article-title": "Measuring the Effectiveness of Embedded Phishing Exercises",
+      "volume-title": "Proceedings of the 10th USENIX Workshop on Cyber Security Experimentation and Test (CSET)",
+      "author": "Siadati"
+    },
+    {
+      "key": "ref42",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.heliyon.2019.e02010"
+    },
+    {
+      "key": "ref43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-319-98385-1_9"
+    },
+    {
+      "key": "ref44",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-030-66504-3_19"
+    },
+    {
+      "key": "ref45",
+      "first-page": "1",
+      "article-title": "What. Hack: Engaging Anti - Phishing Training Through a Role-playing Phishing Simulation Game",
+      "volume-title": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI)",
+      "volume": "108",
+      "author": "Alex Wen"
+    },
+    {
+      "key": "ref46",
+      "first-page": "197",
+      "article-title": "Knowledge Expiration in Security Awareness Training",
+      "volume-title": "Proceedings of the Annual ADFSL Conference on Digital Forensics, Security and Law (CDFSL)",
+      "author": "Zhang"
+    }
+  ],
+  "event": {
+    "name": "2025 IEEE Symposium on Security and Privacy (SP)",
+    "location": "San Francisco, CA, USA",
+    "start": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          12
+        ]
+      ]
+    },
+    "end": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          15
+        ]
+      ]
+    }
+  },
+  "container-title": [
+    "2025 IEEE Symposium on Security and Privacy (SP)"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx8/11023178/11023253/11023357.pdf?arnumber=11023357",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        17
+      ]
+    ],
+    "date-time": "2025-06-17T00:59:10Z",
+    "timestamp": 1750121950000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/11023357/"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2025,
+        5,
+        12
+      ]
+    ]
+  },
+  "references-count": 46,
+  "URL": "https://doi.org/10.1109/sp61157.2025.00076",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        5,
+        12
+      ]
+    ]
+  }
+}

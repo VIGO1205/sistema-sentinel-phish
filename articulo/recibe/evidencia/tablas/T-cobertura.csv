@@ -1,0 +1,6 @@
+﻿policy,mean_scenarios,full_coverage_rate,evaluations
+adaptive,5.0,1.0,900
+adaptive_legacy,2.4555555555555557,0.0,900
+coverage,5.0,1.0,900
+random,4.693333333333333,0.71,900
+rules,4.045555555555556,0.6144444444444445,900

@@ -1,0 +1,196 @@
+{
+  "institution": [
+    {
+      "id": [
+        {
+          "id": "https://ror.org/05xpvk416",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+        },
+        {
+          "id": "https://www.isni.org/000000012158463X",
+          "id-type": "ISNI",
+          "asserted-by": "publisher"
+        }
+      ],
+      "name": "National Institute of Standards and Technology",
+      "department": [
+        "Information Technology Laboratory."
+      ]
+    }
+  ],
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        19
+      ]
+    ],
+    "date-time": "2026-10-19T17:35:44Z",
+    "timestamp": 1792431344257,
+    "version": "4.5.0"
+  },
+  "publisher-location": "Gaithersburg, MD",
+  "reference-count": 0,
+  "publisher": "National Institute of Standards and Technology (U.S.)",
+  "funder": [
+    {
+      "DOI": "10.13039/100000161",
+      "name": "National Institute of Standards and Technology",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100000161",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000161",
+      "name": "Information Technology Laboratory",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100000161",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "nvlpubs.nist.gov"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "abstract": "<jats:p>The phishing cyber threat exploits vulnerabilities in the U.S. and around the world across private and public sectors. Embedded phishing awareness training programs, where simulated phishing emails are sent to employees, are designed to prepare employees in these organizations to combat real-world phishing scenarios. Cybersecurity and phishing awareness training implementers and practitioners use the results of these programs, in part, to assess the security risk of their organization. The NIST Phish Scale is a method created for cybersecurity and phishing awareness training implementers to rate an email’s human phishing detection difficulty as part of their cybersecurity awareness and phishing training programs. This User Guide outlines the Phish Scale in its entirety while providing instructional steps on how to apply it to phishing emails. Further, appendices include 1) worksheets to assist training implementers in applying the Phish Scale and 2) detailed\n\t\t\t\tinformation regarding email properties and associated research in the literature.</jats:p>",
+  "DOI": "10.6028/nist.tn.2276",
+  "type": "report",
+  "created": {
+    "date-parts": [
+      [
+        2023,
+        11,
+        9
+      ]
+    ],
+    "date-time": "2023-11-09T10:58:26Z",
+    "timestamp": 1699527506000
+  },
+  "update-policy": "https://doi.org/10.6028/nist-techpubs.crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 22,
+  "title": [
+    "NIST Phish Scale user guide"
+  ],
+  "prefix": "10.6028",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-8114-0608",
+      "authenticated-orcid": false,
+      "given": "Shanee",
+      "family": "Dawkins",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6433-884X",
+      "authenticated-orcid": false,
+      "given": "Jody",
+      "family": "Jacobs",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "4068",
+  "published-online": {
+    "date-parts": [
+      [
+        2023,
+        11,
+        15
+      ]
+    ]
+  },
+  "container-title": [],
+  "original-title": [],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        10,
+        11
+      ]
+    ],
+    "date-time": "2024-10-11T14:53:56Z",
+    "timestamp": 1728658436000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2276.pdf"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2023,
+        11,
+        15
+      ]
+    ]
+  },
+  "references-count": 0,
+  "URL": "https://doi.org/10.6028/nist.tn.2276",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2023,
+        11,
+        15
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+      "URL": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+      "order": 0,
+      "name": "licensing",
+      "label": "Licensing Information",
+      "group": {
+        "name": "copyright_licensing",
+        "label": "Copyright, Fair Use, and Licensing"
+      }
+    },
+    {
+      "order": 0,
+      "name": "publication_history",
+      "label": "Approved by the NIST Editorial Review Board on 2023-11-08",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

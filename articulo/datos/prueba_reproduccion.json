@@ -1,0 +1,18 @@
+{
+  "fecha": "2026-11-05",
+  "paquete_extraido_independiente": true,
+  "hashes_entrada_verificados": 90,
+  "scripts_ejecutados": [
+    "analisis.py",
+    "generar_figuras.py",
+    "construir_manuscrito.py"
+  ],
+  "igualdad_resultados_json": true,
+  "igualdad_csv_byte_a_byte": true,
+  "igualdad_tablas_json": true,
+  "igualdad_manifiesto_codigo_46_archivos": true,
+  "igualdad_seis_figuras_png_byte_a_byte": true,
+  "igualdad_contenido_docx_xml": true,
+  "contacto_con_aplicacion_o_base_de_datos": false,
+  "solicitudes_a_proveedores_IA": false
+}

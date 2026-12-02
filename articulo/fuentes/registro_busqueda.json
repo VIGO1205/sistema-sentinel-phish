@@ -1,0 +1,37 @@
+{
+  "fecha_consulta": "2026-11-05",
+  "tipo_revision": "Revisión focalizada de fuentes primarias; no sistemática ni exhaustiva",
+  "acceso_scopus_wos": false,
+  "nota_trazabilidad": "Este registro reúne las fuentes consultadas y normaliza retrospectivamente los descriptores temáticos utilizados. No es una exportación literal del historial del buscador ni un registro de consultas autenticadas en Scopus o Web of Science. Las ecuaciones de esas bases que aparecen en el README son propuestas para replicación.",
+  "descriptores_normalizados": [
+    "phishing adaptive personalized artificial intelligence awareness training reporting",
+    "phishing training organizations longitudinal randomized efficacy",
+    "NIST Phish Scale human phishing difficulty",
+    "personalized phishing large language models large scale study",
+    "design science research methodology information systems Peffers",
+    "simulation studies statistical methods ADEMP Monte Carlo error",
+    "longitudinal data generalized linear models cluster robust covariance",
+    "Hautus extreme proportions d prime correction"
+  ],
+  "criterios": {
+    "inclusion": "Investigaciones primarias sobre formación, reporte, dificultad o personalización de phishing; fuentes metodológicas de los procedimientos aplicados; documentos oficiales NIST.",
+    "exclusion": "Noticias, publicidad y afirmaciones comerciales como evidencia de eficacia. No se impuso una restricción cronológica a las fuentes metodológicas seminales.",
+    "seleccion": "Por pertinencia conceptual y metodológica para el artefacto y las preguntas de investigación; no se calcularon recuentos PRISMA ni cobertura de una base bibliográfica."
+  },
+  "fuentes_primarias_consultadas": [
+    {"id": "dhamija2006", "doi": "10.1145/1124772.1124861", "url": "https://people.eecs.berkeley.edu/~tygar/papers/Phishing/why_phishing_works.pdf", "uso": "Problema de detección humana y señales visuales"},
+    {"id": "kumaraguru2009", "doi": "10.1145/1572532.1572536", "url": "https://www.cs.cmu.edu/~jasonh/publications/soups2009-school-of-phish-final.pdf", "uso": "Antecedente de formación integrada"},
+    {"id": "lain2022", "doi": "10.1109/SP46214.2022.9833766", "url": "https://arxiv.org/abs/2112.07498", "uso": "Evidencia organizacional longitudinal; prepublicación de autores contrastada con metadatos finales"},
+    {"id": "steves2020", "doi": "10.1093/cybsec/tyaa009", "url": "https://csrc.nist.gov/csrc/media/projects/Usable-Cybersecurity/images-media/Categorizing%20human%20phishing%20difficulty.pdf", "uso": "Dificultad contextual y Phish Scale"},
+    {"id": "dawkins2023", "doi": "10.6028/NIST.TN.2276", "url": "https://csrc.nist.gov/pubs/tn/2276/final", "uso": "Guía oficial Phish Scale"},
+    {"id": "ho2025", "doi": "10.1109/SP61157.2025.00076", "url": "https://www.sysnet.ucsd.edu/~voelker/pubs/phishtrain-oakland25.pdf", "uso": "Evaluación aleatorizada de formación en salud"},
+    {"id": "rozema2026", "doi": "10.1145/3774904.3792467", "url": "https://arxiv.org/abs/2506.19899", "uso": "Reproducción y dificultad estandarizada; prepublicación de autores contrastada con publicación final de 2026"},
+    {"id": "czybik2026", "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/czybik", "uso": "Personalización ofensiva con LLM; no evidencia de beneficio defensivo"},
+    {"id": "peffers2007", "doi": "10.2753/MIS0742-1222240302", "url": "https://doi.org/10.2753/MIS0742-1222240302", "uso": "Resumen editorial primario para las fases de investigación de diseño"},
+    {"id": "morris2019", "doi": "10.1002/sim.8086", "url": "https://doi.org/10.1002/sim.8086", "uso": "Estructura ADEMP y error Monte Carlo"},
+    {"id": "liang1986", "doi": "10.1093/biomet/73.1.13", "url": "https://doi.org/10.1093/biomet/73.1.13", "uso": "Resumen editorial primario sobre modelos marginales longitudinales"},
+    {"id": "hautus1995", "doi": "10.3758/BF03203619", "url": "https://link.springer.com/article/10.3758/BF03203619", "uso": "Resumen editorial primario de corrección de proporciones extremas"},
+    {"id": "tabassi2023", "doi": "10.6028/NIST.AI.100-1", "url": "https://doi.org/10.6028/NIST.AI.100-1", "uso": "Marco oficial de gestión del riesgo de IA"}
+  ],
+  "verificacion_bibliografica": "Doce DOI resueltos contra api.crossref.org/works; metadatos completos conservados en archivos .crossref.json. La referencia sin DOI se verificó en las actas oficiales USENIX. Las afirmaciones conceptuales se contrastaron con fuentes primarias, no solamente con sus metadatos."
+}

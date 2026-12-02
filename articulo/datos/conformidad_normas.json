@@ -1,0 +1,49 @@
+{
+  "normas_documento": "Normas.docx",
+  "normas_sha256": "c12b520411ab77b67e345db1c27c6c74e47cdb07930ac0c7b7d63ba56f8a0b0b",
+  "fecha": "2026-11-05",
+  "idioma": "Español con resumen en inglés",
+  "paginas": 16,
+  "tablas": 6,
+  "figuras": 6,
+  "referencias": 13,
+  "resultados": "Sintéticos, identificados como tales; sin participantes humanos",
+  "revision_visual": {
+    "paginas_revisadas": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "motor": "LibreOffice 26.2.6 y Poppler",
+    "dpi": 144,
+    "resultado": "Sin recortes, solapamientos ni desbordes observados; tablas y figuras legibles"
+  },
+  "correspondencia": {
+    "1_titulo": "Título y subtítulo: artefacto y alcance sintético",
+    "2_resumen": "Resumen estructurado y abstract, 245 y 226 palabras",
+    "3_palabras_clave": "Seis palabras clave por idioma",
+    "4_introduccion": "Secciones 1 y 2, PI1 a PI3 y Tabla 1; registro de búsqueda focalizada",
+    "5_metodos": "Sección 3, Tablas 2 y 3, Figuras 1 y 2; scripts, parámetros y versiones",
+    "6_resultados": "Sección 4, Tablas 4 a 6 y Figuras 3 a 6; efectos, intervalos y resultado no concluyente",
+    "7_discusion": "Sección 5; evidencia previa, validez, límites y estudio prospectivo",
+    "8_conclusiones": "Sección 6; alcance limitado al diseño y simulación",
+    "9_referencias": "Trece fuentes primarias; doce DOI y actas oficiales USENIX; APA y RIS"
+  },
+  "archivos_finales": {
+    "Articulo_phishing_adaptativo.docx": "3740cba18ab6d2683949cc8f2479107acc1bd5fd96ffcc32706c1707c437b6f7",
+    "Articulo_phishing_adaptativo.pdf": "2cad6d57a44c43d4ce14c5ff888ca08caa4d65281f260b7e9a903d14dc12b14f"
+  }
+}

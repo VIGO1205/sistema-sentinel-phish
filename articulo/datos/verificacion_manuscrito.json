@@ -1,0 +1,198 @@
+{
+  "pages": 16,
+  "tables": 6,
+  "figures": 6,
+  "references": 13,
+  "spanish_abstract_words": 245,
+  "english_abstract_words": 226,
+  "synthetic_messages": 8400,
+  "synthetic_users": 600,
+  "pages_detail": [
+    {
+      "page": 1,
+      "words": 503,
+      "start": "Simulaciones de phishing adaptativas asistidas por\ninteligencia artificial para la concientización o",
+      "end": "reporting; signal discrimination; design science\nresearch; longitudinal evaluation.\n1",
+      "outside_margin": [],
+      "table_captions": [],
+      "figure_captions": []
+    },
+    {
+      "page": 2,
+      "words": 569,
+      "start": "1 Introducción\nEl phishing es un problema sociotécnico: los mecanismos de filtrado y autenticación c",
+      "end": " de aprendizaje ni una comparación ejecutada entre modelos generativos\ncomerciales.\n2",
+      "outside_margin": [],
+      "table_captions": [],
+      "figure_captions": []
+    },
+    {
+      "page": 3,
+      "words": 518,
+      "start": "2 Antecedentes y marco analítico\n2.1 De la exposición al aprendizaje verificable\nLa formación integr",
+      "end": "ión sería una inversión injustificada del sentido de su resultado. Para una defensa\n3",
+      "outside_margin": [],
+      "table_captions": [
+        "Tabla 1",
+        "Tabla 1"
+      ],
+      "figure_captions": []
+    },
+    {
+      "page": 4,
+      "words": 530,
+      "start": "adaptativa, la pregunta relevante es si la intervención aumenta el reporte pertinente sin elevar de ",
+      "end": "ñas, resultados, sesiones, recuperación de acceso, mensajes pendientes, auditoría y\n4",
+      "outside_margin": [],
+      "table_captions": [],
+      "figure_captions": []
+    },
+    {
+      "page": 5,
+      "words": 378,
+      "start": "reportes. La Figura 1 distingue componentes comprobados de la integración generativa pendiente. La\nT",
+      "end": " Por tanto, no se afirma equivalencia operativa comprobada entre ambos despliegues.\n5",
+      "outside_margin": [],
+      "table_captions": [
+        "Tabla 2",
+        "Tabla 2"
+      ],
+      "figure_captions": [
+        "Figura 1."
+      ]
+    },
+    {
+      "page": 6,
+      "words": 668,
+      "start": "La campaña exige autorización explícita y selecciona participantes activos, con consentimiento y\ndom",
+      "end": "ishing. La Figura 2 muestra el flujo y la Tabla 3 reúne sus parámetros principales.\n6",
+      "outside_margin": [],
+      "table_captions": [
+        "Tabla 3"
+      ],
+      "figure_captions": []
+    },
+    {
+      "page": 7,
+      "words": 388,
+      "start": "Figura 2. Diseño del escenario longitudinal sintético. Cada condición incluye 300 perfiles artificia",
+      "end": " idéntica para ambas condiciones. El escenario principal fijó γ = 0,16; esa ventaja\n7",
+      "outside_margin": [],
+      "table_captions": [
+        "Tabla 3"
+      ],
+      "figure_captions": [
+        "Figura 2."
+      ]
+    },
+    {
+      "page": 8,
+      "words": 621,
+      "start": "adicional fue un supuesto, no un valor estimado del software, de la literatura ni de personas. Las\nr",
+      "end": "ido. Un estudio posterior con trabajadores requerirá revisión ética e institucional\n8",
+      "outside_margin": [],
+      "table_captions": [],
+      "figure_captions": []
+    },
+    {
+      "page": 9,
+      "words": 475,
+      "start": "apropiada, autorización organizacional, información y consentimiento aplicables, minimización y\nprot",
+      "end": "ltáneos para toda\nla trayectoria y no describen un calendario real de intervención.\n9",
+      "outside_margin": [],
+      "table_captions": [],
+      "figure_captions": []
+    },
+    {
+      "page": 10,
+      "words": 329,
+      "start": "Figura 3. Trayectorias de clic y reporte protector en el escenario principal. Datos exclusivamente s",
+      "end": "a evitar confundir ventaja absoluta, cociente de riesgos y\npendiente longitudinal.\n10",
+      "outside_margin": [],
+      "table_captions": [
+        "Tabla 4",
+        "Tabla 4",
+        "Tabla 5"
+      ],
+      "figure_captions": [
+        "Figura 3."
+      ]
+    },
+    {
+      "page": 11,
+      "words": 408,
+      "start": "Tabla 5 Estimandos del contraste sintético adaptativo frente al estático\nEstimando Valor IC del 95% ",
+      "end": "por lo que no justifican clasificar departamentos reales como más o\nmenos seguros.\n11",
+      "outside_margin": [],
+      "table_captions": [
+        "Tabla 5"
+      ],
+      "figure_captions": [
+        "Figura 4."
+      ]
+    },
+    {
+      "page": 12,
+      "words": 382,
+      "start": "Figura 5. Diferencias exploratorias de reporte sin clic por área. Datos sintéticos del momento seis.",
+      "end": "r escenario limitan la precisión con que pueden\nestimarse eventos poco frecuentes.\n12",
+      "outside_margin": [],
+      "table_captions": [
+        "Tabla 6",
+        "Tabla 6"
+      ],
+      "figure_captions": [
+        "Figura 5."
+      ]
+    },
+    {
+      "page": 13,
+      "words": 428,
+      "start": "Figura 6. Dependencia de los resultados respecto de aprendizaje y selección. Datos sintéticos. A: di",
+      "end": "d debe medirse, no\ncorregirse mediante una interpretación favorable del dashboard.\n13",
+      "outside_margin": [],
+      "table_captions": [],
+      "figure_captions": [
+        "Figura 6."
+      ]
+    },
+    {
+      "page": 14,
+      "words": 606,
+      "start": "La personalización mediante LLM también requiere una delimitación conceptual. La evidencia de\npersua",
+      "end": "osibilidad\nconcreta, sin identificar el mecanismo de pérdidas de una cohorte real.\n14",
+      "outside_margin": [],
+      "table_captions": [],
+      "figure_captions": []
+    },
+    {
+      "page": 15,
+      "words": 527,
+      "start": "Finalmente, no se evaluaron modelos externos, precisión semántica, costos de generación, latencia,\nd",
+      "end": "ducibilidad. No se afirma depósito público ni se inventa un DOI para el artefacto.\n15",
+      "outside_margin": [],
+      "table_captions": [],
+      "figure_captions": []
+    },
+    {
+      "page": 16,
+      "words": 431,
+      "start": "Asistencia de inteligencia artificial. Se utilizó asistencia de IA generativa para organización\nbibl",
+      "end": "ional\nInstitute of Standards and Technology. https://doi.org/10.6028/NIST.AI.100-1\n16",
+      "outside_margin": [],
+      "table_captions": [],
+      "figure_captions": []
+    }
+  ],
+  "checks": {
+    "six_tables": true,
+    "six_figures": true,
+    "thirteen_verified_references": true,
+    "synthetic_disclosure": true,
+    "no_placeholders": true,
+    "all_captions": true,
+    "no_outside_margin": true,
+    "paragraph_borders_removed": true,
+    "no_secrets_in_main_text": true
+  }
+}

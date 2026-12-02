@@ -1,0 +1,21 @@
+{
+  "brand": "Sentinel",
+  "symbol": "Escudo con S integrada",
+  "palette": {
+    "forest": "#24795F",
+    "light_green": "#C0DA9C",
+    "wordmark": "#1B4B3C"
+  },
+  "generated_with": "Herramienta integrada image_gen",
+  "source": "exec-992bf092-479a-48f0-8b54-7fda60e6f2ef.png",
+  "transparent_master": "sentinel-mark.png",
+  "favicon_sizes": [
+    16,
+    32,
+    48,
+    64,
+    128,
+    256
+  ],
+  "application_asset": "frontend/src/assets/brand/sentinel-mark.png"
+}

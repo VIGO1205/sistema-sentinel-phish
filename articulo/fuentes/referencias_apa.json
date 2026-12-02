@@ -1,0 +1,67 @@
+[
+  {
+    "key": "czybik2026",
+    "text": "Czybik, S., Kouam, A. J., Heubl, P., Nold, J. M., & Rieck, K. (2026). A large-scale study of personalized phishing using large language models. 35th USENIX Security Symposium (USENIX Security 26) (pp. 1687-1706). USENIX Association. https://www.usenix.org/conference/usenixsecurity26/presentation/czybik",
+    "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/czybik"
+  },
+  {
+    "key": "dawkins2023",
+    "text": "Dawkins, S., & Jacobs, J. (2023). NIST Phish Scale user guide. (NIST TN 2276). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.TN.2276",
+    "url": "https://doi.org/10.6028/NIST.TN.2276"
+  },
+  {
+    "key": "dhamija2006",
+    "text": "Dhamija, R., Tygar, J. D., & Hearst, M. (2006). Why phishing works. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (pp. 581-590). https://doi.org/10.1145/1124772.1124861",
+    "url": "https://doi.org/10.1145/1124772.1124861"
+  },
+  {
+    "key": "hautus1995",
+    "text": "Hautus, M. J. (1995). Corrections for extreme proportions and their biasing effects on estimated values of d′. Behavior Research Methods, Instruments, & Computers, 27(1), 46-51. https://doi.org/10.3758/BF03203619",
+    "url": "https://doi.org/10.3758/BF03203619"
+  },
+  {
+    "key": "ho2025",
+    "text": "Ho, G., Mirian, A., Luo, E., Tong, K., Lee, E., Liu, L., Longhurst, C. A., Dameff, C., Savage, S., & Voelker, G. M. (2025). Understanding the efficacy of phishing training in practice. 2025 IEEE Symposium on Security and Privacy (SP) (pp. 37-54). https://doi.org/10.1109/SP61157.2025.00076",
+    "url": "https://doi.org/10.1109/SP61157.2025.00076"
+  },
+  {
+    "key": "kumaraguru2009",
+    "text": "Kumaraguru, P., Cranshaw, J., Acquisti, A., Cranor, L., Hong, J., Blair, M. A., & Pham, T. (2009). School of phish: A real-world evaluation of anti-phishing training. Proceedings of the 5th Symposium on Usable Privacy and Security (pp. 1-12). https://doi.org/10.1145/1572532.1572536",
+    "url": "https://doi.org/10.1145/1572532.1572536"
+  },
+  {
+    "key": "lain2022",
+    "text": "Lain, D., Kostiainen, K., & Čapkun, S. (2022). Phishing in organizations: Findings from a large-scale and long-term study. 2022 IEEE Symposium on Security and Privacy (SP) (pp. 842-859). https://doi.org/10.1109/SP46214.2022.9833766",
+    "url": "https://doi.org/10.1109/SP46214.2022.9833766"
+  },
+  {
+    "key": "liang1986",
+    "text": "Liang, K.-Y., & Zeger, S. L. (1986). Longitudinal data analysis using generalized linear models. Biometrika, 73(1), 13-22. https://doi.org/10.1093/biomet/73.1.13",
+    "url": "https://doi.org/10.1093/biomet/73.1.13"
+  },
+  {
+    "key": "morris2019",
+    "text": "Morris, T. P., White, I. R., & Crowther, M. J. (2019). Using simulation studies to evaluate statistical methods. Statistics in Medicine, 38(11), 2074-2102. https://doi.org/10.1002/sim.8086",
+    "url": "https://doi.org/10.1002/sim.8086"
+  },
+  {
+    "key": "peffers2007",
+    "text": "Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. Journal of Management Information Systems, 24(3), 45-77. https://doi.org/10.2753/MIS0742-1222240302",
+    "url": "https://doi.org/10.2753/MIS0742-1222240302"
+  },
+  {
+    "key": "rozema2026",
+    "text": "Rozema, A. T., & Davis, J. C. (2026). Anti-phishing training (still) does not work: A reproduction of phishing training inefficacy grounded in the NIST Phish Scale. Proceedings of the ACM Web Conference 2026 (pp. 3147-3158). https://doi.org/10.1145/3774904.3792467",
+    "url": "https://doi.org/10.1145/3774904.3792467"
+  },
+  {
+    "key": "steves2020",
+    "text": "Steves, M., Greene, K., & Theofanos, M. (2020). Categorizing human phishing difficulty: A Phish Scale. Journal of Cybersecurity, 6(1), tyaa009. https://doi.org/10.1093/cybsec/tyaa009",
+    "url": "https://doi.org/10.1093/cybsec/tyaa009"
+  },
+  {
+    "key": "tabassi2023",
+    "text": "Tabassi, E. (2023). Artificial intelligence risk management framework (AI RMF 1.0). (NIST AI 100-1). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.AI.100-1",
+    "url": "https://doi.org/10.6028/NIST.AI.100-1"
+  }
+]

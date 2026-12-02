@@ -1,0 +1,425 @@
+{
+  "repetition": 2,
+  "model": "stacking",
+  "trials": [
+    {
+      "trial": 0,
+      "state": "COMPLETE",
+      "parameters": {
+        "base": {
+          "forest": {
+            "n_estimators": 100,
+            "max_depth": 6,
+            "min_samples_leaf": 6,
+            "max_features": 0.8
+          },
+          "svm": {
+            "C": 1.0,
+            "gamma": "scale"
+          }
+        },
+        "C": 1.0
+      },
+      "search_parameters": {
+        "forest.n_estimators": 100,
+        "forest.max_depth": 6,
+        "forest.min_samples_leaf": 6,
+        "forest.max_features": 0.8,
+        "svm.C": 1.0,
+        "svm.gamma": "scale",
+        "meta.C": 1.0
+      },
+      "cv_score": -0.24221886501578183,
+      "fold_scores": [
+        -0.2395215720494461,
+        -0.24604926577654568,
+        -0.24108575722135372
+      ],
+      "seconds": 2.829116
+    },
+    {
+      "trial": 1,
+      "state": "COMPLETE",
+      "parameters": {
+        "base": {
+          "forest": {
+            "n_estimators": 200,
+            "max_depth": 3,
+            "min_samples_leaf": 2,
+            "max_features": 0.5
+          },
+          "svm": {
+            "C": 0.6522625724423141,
+            "gamma": 0.1
+          }
+        },
+        "C": 0.20381907131796773
+      },
+      "search_parameters": {
+        "forest.n_estimators": 200,
+        "forest.max_depth": 3,
+        "forest.min_samples_leaf": 2,
+        "forest.max_features": 0.5,
+        "svm.C": 0.6522625724423141,
+        "svm.gamma": 0.1,
+        "meta.C": 0.20381907131796773
+      },
+      "cv_score": -0.24485995968151353,
+      "fold_scores": [
+        -0.2431732700216948,
+        -0.24836993040789807,
+        -0.24303667861494777
+      ],
+      "seconds": 4.011688
+    },
+    {
+      "trial": 2,
+      "state": "COMPLETE",
+      "parameters": {
+        "base": {
+          "forest": {
+            "n_estimators": 150,
+            "max_depth": 3,
+            "min_samples_leaf": 10,
+            "max_features": 1.0
+          },
+          "svm": {
+            "C": 0.08168728848630595,
+            "gamma": 0.05
+          }
+        },
+        "C": 0.15627274793864163
+      },
+      "search_parameters": {
+        "forest.n_estimators": 150,
+        "forest.max_depth": 3,
+        "forest.min_samples_leaf": 10,
+        "forest.max_features": 1.0,
+        "svm.C": 0.08168728848630595,
+        "svm.gamma": 0.05,
+        "meta.C": 0.15627274793864163
+      },
+      "cv_score": -0.243453776822227,
+      "fold_scores": [
+        -0.24159447061267925,
+        -0.24782213421896038,
+        -0.24094472563504127
+      ],
+      "seconds": 3.874085
+    },
+    {
+      "trial": 3,
+      "state": "COMPLETE",
+      "parameters": {
+        "base": {
+          "forest": {
+            "n_estimators": 100,
+            "max_depth": 10,
+            "min_samples_leaf": 11,
+            "max_features": 0.5
+          },
+          "svm": {
+            "C": 14.622699885973958,
+            "gamma": 0.01
+          }
+        },
+        "C": 4.436295860213464
+      },
+      "search_parameters": {
+        "forest.n_estimators": 100,
+        "forest.max_depth": 10,
+        "forest.min_samples_leaf": 11,
+        "forest.max_features": 0.5,
+        "svm.C": 14.622699885973958,
+        "svm.gamma": 0.01,
+        "meta.C": 4.436295860213464
+      },
+      "cv_score": -0.24124634361930078,
+      "fold_scores": [
+        -0.23831486694111545,
+        -0.24692731150279798,
+        -0.238496852413989
+      ],
+      "seconds": 2.653713
+    },
+    {
+      "trial": 4,
+      "state": "COMPLETE",
+      "parameters": {
+        "base": {
+          "forest": {
+            "n_estimators": 100,
+            "max_depth": null,
+            "min_samples_leaf": 11,
+            "max_features": 0.5
+          },
+          "svm": {
+            "C": 9.98379550481827,
+            "gamma": "scale"
+          }
+        },
+        "C": 55.59074731954877
+      },
+      "search_parameters": {
+        "forest.n_estimators": 100,
+        "forest.max_depth": null,
+        "forest.min_samples_leaf": 11,
+        "forest.max_features": 0.5,
+        "svm.C": 9.98379550481827,
+        "svm.gamma": "scale",
+        "meta.C": 55.59074731954877
+      },
+      "cv_score": -0.24139814963579087,
+      "fold_scores": [
+        -0.23894623683160918,
+        -0.24886137688798307,
+        -0.2363868351877803
+      ],
+      "seconds": 2.752468
+    },
+    {
+      "trial": 5,
+      "state": "PRUNED",
+      "parameters": {
+        "base": {
+          "forest": {
+            "n_estimators": 100,
+            "max_depth": null,
+            "min_samples_leaf": 11,
+            "max_features": 0.8
+          },
+          "svm": {
+            "C": 7.6398704221755676,
+            "gamma": 0.05
+          }
+        },
+        "C": 0.0012168877001818043
+      },
+      "search_parameters": {
+        "forest.n_estimators": 100,
+        "forest.max_depth": null,
+        "forest.min_samples_leaf": 11,
+        "forest.max_features": 0.8,
+        "svm.C": 7.6398704221755676,
+        "svm.gamma": 0.05,
+        "meta.C": 0.0012168877001818043
+      },
+      "cv_score": null,
+      "fold_scores": [
+        -0.24839215663416278,
+        -0.2534660566941554
+      ],
+      "seconds": 2.489112
+    },
+    {
+      "trial": 6,
+      "state": "COMPLETE",
+      "parameters": {
+        "base": {
+          "forest": {
+            "n_estimators": 150,
+            "max_depth": null,
+            "min_samples_leaf": 11,
+            "max_features": 0.5
+          },
+          "svm": {
+            "C": 3.655874793153596,
+            "gamma": "scale"
+          }
+        },
+        "C": 8.87803087510173
+      },
+      "search_parameters": {
+        "forest.n_estimators": 150,
+        "forest.max_depth": null,
+        "forest.min_samples_leaf": 11,
+        "forest.max_features": 0.5,
+        "svm.C": 3.655874793153596,
+        "svm.gamma": "scale",
+        "meta.C": 8.87803087510173
+      },
+      "cv_score": -0.24165027241561834,
+      "fold_scores": [
+        -0.23877169414370095,
+        -0.24870872599443555,
+        -0.23747039710871853
+      ],
+      "seconds": 3.466791
+    },
+    {
+      "trial": 7,
+      "state": "COMPLETE",
+      "parameters": {
+        "base": {
+          "forest": {
+            "n_estimators": 50,
+            "max_depth": 6,
+            "min_samples_leaf": 6,
+            "max_features": 0.8
+          },
+          "svm": {
+            "C": 3.4319159194127096,
+            "gamma": 0.05
+          }
+        },
+        "C": 1.3678396135799995
+      },
+      "search_parameters": {
+        "forest.n_estimators": 50,
+        "forest.max_depth": 6,
+        "forest.min_samples_leaf": 6,
+        "forest.max_features": 0.8,
+        "svm.C": 3.4319159194127096,
+        "svm.gamma": 0.05,
+        "meta.C": 1.3678396135799995
+      },
+      "cv_score": -0.24212261208770267,
+      "fold_scores": [
+        -0.23894570519988256,
+        -0.24630026128405696,
+        -0.24112186977916847
+      ],
+      "seconds": 1.888768
+    },
+    {
+      "trial": 8,
+      "state": "COMPLETE",
+      "parameters": {
+        "base": {
+          "forest": {
+            "n_estimators": 150,
+            "max_depth": 3,
+            "min_samples_leaf": 12,
+            "max_features": 0.5
+          },
+          "svm": {
+            "C": 8.963526970631122,
+            "gamma": 0.01
+          }
+        },
+        "C": 1.445754534987925
+      },
+      "search_parameters": {
+        "forest.n_estimators": 150,
+        "forest.max_depth": 3,
+        "forest.min_samples_leaf": 12,
+        "forest.max_features": 0.5,
+        "svm.C": 8.963526970631122,
+        "svm.gamma": 0.01,
+        "meta.C": 1.445754534987925
+      },
+      "cv_score": -0.24054275263811462,
+      "fold_scores": [
+        -0.23608560672597095,
+        -0.2462521254273373,
+        -0.23929052576103554
+      ],
+      "seconds": 3.530646
+    },
+    {
+      "trial": 9,
+      "state": "COMPLETE",
+      "parameters": {
+        "base": {
+          "forest": {
+            "n_estimators": 50,
+            "max_depth": 3,
+            "min_samples_leaf": 10,
+            "max_features": 0.8
+          },
+          "svm": {
+            "C": 0.12915039492681224,
+            "gamma": 0.1
+          }
+        },
+        "C": 2.368292348807519
+      },
+      "search_parameters": {
+        "forest.n_estimators": 50,
+        "forest.max_depth": 3,
+        "forest.min_samples_leaf": 10,
+        "forest.max_features": 0.8,
+        "svm.C": 0.12915039492681224,
+        "svm.gamma": 0.1,
+        "meta.C": 2.368292348807519
+      },
+      "cv_score": -0.23929492222168255,
+      "fold_scores": [
+        -0.23467294757475005,
+        -0.24637930205424047,
+        -0.23683251703605718
+      ],
+      "seconds": 1.928936
+    },
+    {
+      "trial": 10,
+      "state": "COMPLETE",
+      "parameters": {
+        "base": {
+          "forest": {
+            "n_estimators": 150,
+            "max_depth": 3,
+            "min_samples_leaf": 5,
+            "max_features": 0.8
+          },
+          "svm": {
+            "C": 19.65784722907513,
+            "gamma": 0.01
+          }
+        },
+        "C": 31.888345474033397
+      },
+      "search_parameters": {
+        "forest.n_estimators": 150,
+        "forest.max_depth": 3,
+        "forest.min_samples_leaf": 5,
+        "forest.max_features": 0.8,
+        "svm.C": 19.65784722907513,
+        "svm.gamma": 0.01,
+        "meta.C": 31.888345474033397
+      },
+      "cv_score": -0.23962246748923735,
+      "fold_scores": [
+        -0.23672279991389839,
+        -0.2464932404083121,
+        -0.23565136214550156
+      ],
+      "seconds": 3.391392
+    },
+    {
+      "trial": 11,
+      "state": "COMPLETE",
+      "parameters": {
+        "base": {
+          "forest": {
+            "n_estimators": 200,
+            "max_depth": 3,
+            "min_samples_leaf": 6,
+            "max_features": 0.8
+          },
+          "svm": {
+            "C": 0.23666591748826768,
+            "gamma": 0.01
+          }
+        },
+        "C": 42.00932427888024
+      },
+      "search_parameters": {
+        "forest.n_estimators": 200,
+        "forest.max_depth": 3,
+        "forest.min_samples_leaf": 6,
+        "forest.max_features": 0.8,
+        "svm.C": 0.23666591748826768,
+        "svm.gamma": 0.01,
+        "meta.C": 42.00932427888024
+      },
+      "cv_score": -0.23768424512900058,
+      "fold_scores": [
+        -0.23271755511273218,
+        -0.24515021055943448,
+        -0.2351849697148351
+      ],
+      "seconds": 5.193651
+    }
+  ]
+}

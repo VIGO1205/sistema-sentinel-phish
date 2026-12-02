@@ -1,0 +1,47 @@
+{
+  "frozen_at": "2026-11-20T21:09:29.531195+00:00",
+  "dataset_id": "8b88b169-67e8-4968-9e2f-8ab0defa34ae",
+  "training": {
+    "split": "participants",
+    "repetitions": 3,
+    "search_budget": 12,
+    "primary_metric": "brier",
+    "bootstrap_samples": 1000,
+    "timeout_seconds": 300,
+    "max_iter": 2000,
+    "svm_max_iter": 50000,
+    "learning_curves": true,
+    "robustness": true
+  },
+  "evaluation": {
+    "participants": 100,
+    "rounds": 12,
+    "seed": 19001,
+    "mechanism": "heterogeneous",
+    "learning_rate": 0.12,
+    "noise": 0.08,
+    "repetitions": 3,
+    "all_mechanisms": true,
+    "include_legacy": true
+  },
+  "previous_active": {
+    "run_id": "583f10b8-8bcd-4c9c-a629-0fcf8db15324",
+    "model": "voting",
+    "label": "Voting heterogéneo",
+    "dataset_id": "8b88b169-67e8-4968-9e2f-8ab0defa34ae",
+    "activated_at": "2026-11-20T19:50:47.281202+00:00",
+    "actor": "admin@admin.com",
+    "scope": "synthetic",
+    "model_sha256": "85185fc030827f700fbdc0248e4819a3d009ab4f7ce51b028ccaa4b0d5cbc62f"
+  },
+  "old_simulations": [
+    "8ced2724-5722-43ed-9308-47cfdc661cc7",
+    "35a0bb9c-c1d0-4cfa-ac6c-d82110f15fe3",
+    "e71eb54b-a6be-4e65-a3ab-4cb6e75b89c8",
+    "6cc41dfc-9e4c-4ca5-9843-abeb3af249ce",
+    "e13cdc29-578b-40ae-b403-b474aa766894",
+    "7ac3f10a-e0b3-4786-b355-665edba41f2a"
+  ],
+  "selection": "Mayor media de validación (-Brier); prueba y políticas no seleccionan el ganador",
+  "scope": "Datos sintéticos; no evidencia de eficacia humana"
+}
