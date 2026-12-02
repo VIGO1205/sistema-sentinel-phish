@@ -13,7 +13,7 @@ export function Dashboard({user,departments,onNavigate,onNew,notify}: {user:User
   const {data:campaignOptions}=useLoad<Item[]>('/campaigns');
   const [exporting,setExporting]=useState(false);
   const canWrite=user.permissions.includes('campaigns:write');
-  const trend=data?.trend.map((p:Item)=>({...p,label:new Date(p.month+'-02T12:00:00').toLocaleDateString('es-PE',{month:'short'}).replace('.','')}))||[];
+  const trend=data?.trend.map((p:Item)=>({...p,label:new Date(p.month+'-02T12:00:00').toLocaleDateString(dateLocale(),{month:'short'}).replace('.','')}))||[];
   const exportReport=async()=>{setExporting(true);try{await download('/reports/export/pdf?'+params({department_id:department,start,end,campaign_id:campaign}),'sentinel-gerencial.pdf');notify('Reporte PDF descargado.');}catch(e){notify((e as Error).message);}finally{setExporting(false);}};
   return <>
     <PageTitle eyebrow="ANÁLISIS DE CONCIENTIZACIÓN" title="Resumen de seguridad" description="Comprende cómo responde tu equipo a las simulaciones.">
