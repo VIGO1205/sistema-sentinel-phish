@@ -1,5 +1,4 @@
 import { createContext, useCallback, useContext, useLayoutEffect, useMemo, useState, type ReactNode } from 'react';
-import { Languages } from 'lucide-react';
 import { es } from './locales/es';
 import { en } from './locales/en';
 
@@ -65,8 +64,7 @@ export function LanguageToggle({ className = '' }: { className?: string }) {
   return (
     <button type="button" className={`theme-toggle ${className}`} onClick={() => setLang(next)}
       aria-label={t('lang.toggle')} title={t('lang.toggle')}>
-      <Languages size={17} aria-hidden="true" />
-      <span style={{ marginLeft: 6, fontSize: 12, fontWeight: 600 }}>{lang.toUpperCase()}</span>
+      {lang.toUpperCase()}
     </button>
   );
 }
