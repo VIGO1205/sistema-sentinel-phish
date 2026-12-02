@@ -1,5 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useState, type ReactNode } from 'react';
 import { Moon, Sun } from 'lucide-react';
+import { useT } from './i18n';
 
 type Theme = 'light' | 'dark';
 const STORAGE_KEY = 'sentinel-theme';
@@ -45,9 +46,10 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 
 export function ThemeToggle({ className = '' }: { className?: string }) {
   const context = useContext(ThemeContext);
+  const t = useT();
   if (!context) throw new Error('ThemeToggle requires ThemeProvider');
   const dark = context.theme === 'dark';
-  const label = dark ? 'Activar modo claro' : 'Activar modo oscuro';
+  const label = dark ? t('theme.to_light') : t('theme.to_dark');
   return <button type="button" className={`theme-toggle ${className}`} onClick={context.toggle} aria-label={label} aria-pressed={dark} title={label}>
     {dark ? <Sun size={17} aria-hidden="true" /> : <Moon size={17} aria-hidden="true" />}
   </button>;
