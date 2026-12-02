@@ -4,7 +4,7 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
-from client import Client, ApiError
+from client import Client, ApiError, UI_URL
 from style import apply
 from login import render_login
 from tables import data_table
@@ -444,7 +444,7 @@ def main():
             dataset = None
             st.caption('Sin datasets. Genera el primero en Datos y exploración.')
         st.toggle('Modo oscuro', key='dark', on_change=lambda: None)
-        st.link_button('Volver a Sentinel', 'http://localhost:8000/#lab', icon=':material/arrow_back:', width='stretch')
+        st.link_button('Volver a Sentinel', UI_URL + '/#lab', icon=':material/arrow_back:', width='stretch')
         if st.button('Cerrar sesión', key='logout-lab', icon=':material/logout:', width='stretch'):
             call(api.post, '/auth/logout')
             st.session_state.clear()

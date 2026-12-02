@@ -30,6 +30,9 @@ class Settings(BaseSettings):
     retention_days: int = 180
     lab_storage_dir: str = '.local/lab'
     lab_url: str = 'http://localhost:8501'
+    groq_api_key: str = ''
+    groq_chat_model: str = 'llama-3.3-70b-versatile'
+    groq_transcription_model: str = 'whisper-large-v3-turbo'
 
 
 @lru_cache

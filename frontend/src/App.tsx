@@ -12,6 +12,7 @@ import { LanguageToggle, useT, type TKey } from './i18n';
 import { AccountMenu } from './AccountMenu';
 import { ProfilePage } from './ProfilePage';
 import { LabPage } from './LabPage';
+import { Assistant } from './Assistant';
 
 type NavItem = {id:string;label:TKey;icon:typeof LayoutDashboard;permission:string;group?:TKey};
 const navigation: NavItem[] = [
@@ -66,6 +67,7 @@ function Workspace({user,onUser,onLogout}: {user:User;onUser:(user:User)=>void;o
       {page==='users'&&<UsersAdmin {...common}/>}
       {page==='roles'&&<RolesAdmin notify={notify}/>}
     </main><footer className="app-footer"><span><ShieldCheck size={13}/>{t('app.footer1')}</span><span>{t('app.footer2')}</span></footer></div>
+    <Assistant user={user} page={page} onSettings={()=>navigate('settings')}/>
     {newCampaign&&<CampaignForm departments={departments||[]} onClose={()=>setNewCampaign(false)} onSaved={()=>{setRevision(r=>r+1);setPage('campaigns');notify(t('campaign.created'));}}/>}
     {toast&&<div className="toast" role="status"><CheckCircle2 size={19}/><span>{toast}</span><button aria-label={t('app.toast_close')} onClick={()=>setToast('')}><X size={16}/></button></div>}
   </div>;

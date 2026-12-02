@@ -21,6 +21,12 @@ PostgreSQL y n8n utilizan volúmenes Docker persistentes. La base nativa anterio
 
 Consulta [la guía Docker](docs/DESPLIEGUE_DOCKER.md) para instalación inicial, operación, respaldo y evidencia de validación.
 
+Para una demostración en la nube, consulta [la guía gratuita de Render y Vercel](DESPLIEGUE_RENDER_VERCEL.md), ubicada en la raíz. Incluye configuración y límites de persistencia, entrenamiento, automatización y correo.
+
+## Asistente por texto y voz con Groq
+
+El botón **Asistente Sentinel** abre una conversación de ayuda sobre la plataforma y el laboratorio CRISP-DM. El administrador configura la clave y el modelo desde **Configuración > Asistente con Groq**. Incluye grabación con transcripción revisable mediante Groq Whisper y lectura opcional con la voz del navegador. Consulta [activación, privacidad y pruebas](docs/ASISTENTE_GROQ.md). Requiere una clave Groq válida para conversar o transcribir; no consulta automáticamente datos de participantes ni ejecuta campañas.
+
 ## Despliegue nativo anterior (5 de noviembre de 2026)
 
 | Servicio | Dirección | Estado verificado |

@@ -3,6 +3,7 @@ import re
 import requests
 
 API_URL = os.environ.get('SENTINEL_API_URL', 'http://localhost:8000').rstrip('/')
+UI_URL = os.environ.get('SENTINEL_UI_URL', 'http://localhost:8000').rstrip('/')
 
 
 class ApiError(Exception):

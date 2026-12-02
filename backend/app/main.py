@@ -58,7 +58,8 @@ async def guard(request: Request, call_next):
     # Native same-origin form POSTs need a non-opaque Origin. Never send a
     # participant token as a referrer to another origin.
     response.headers['Referrer-Policy'] = 'same-origin' if request.url.path.startswith('/learn/') else 'no-referrer'
-    response.headers['Permissions-Policy'] = 'camera=(), microphone=(), geolocation=()'
+    microphone = '()' if request.url.path.startswith('/learn/') else '(self)'
+    response.headers['Permissions-Policy'] = f'camera=(), microphone={microphone}, geolocation=()'
     response.headers['Content-Security-Policy'] = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
     if request.url.path in ('/docs', '/redoc'):
         # FastAPI's documentation loads its official UI distribution from this CDN.
@@ -598,6 +599,8 @@ def retention(request: Request, user=Depends(require('settings:manage')), db: DB
 
 from .lab.router import router as lab_router
 app.include_router(lab_router)
+from .assistant import router as assistant_router
+app.include_router(assistant_router)
 
 dist = Path(__file__).resolve().parents[2] / 'frontend' / 'dist'
 if dist.exists():

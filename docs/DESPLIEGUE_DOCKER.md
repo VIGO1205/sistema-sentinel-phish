@@ -40,6 +40,8 @@ docker compose --profile automation stop
 
 La política `restart: unless-stopped` recupera los servicios cuando el motor vuelve a estar disponible, excepto los detenidos expresamente. No se modificó la configuración de inicio de Windows ni de Docker Desktop.
 
+Si Windows reserva el puerto `55432` o este está ocupado, configura `POSTGRES_HOST_PORT=15432` en `.env` y vuelve a arrancar con Docker Compose. Esta opción cambia únicamente el puerto de acceso desde el equipo; la aplicación sigue conectándose a `postgres:5432` y conserva el volumen existente. En la reactivación del 2 de diciembre de 2026 se utilizó `15432` porque Windows tenía reservado el rango `55414–55513` y otro proceso ocupaba `5433`.
+
 ## Primera instalación en otra máquina
 
 Requisitos: Docker Desktop con contenedores Linux, Docker Compose y PowerShell 7 para los scripts.

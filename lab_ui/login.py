@@ -2,6 +2,7 @@
 import base64
 from pathlib import Path
 import streamlit as st
+from client import UI_URL
 
 def render_login(api, status):
     st.html((Path(__file__).parent / 'login.css').read_text(encoding='utf-8'))
@@ -43,5 +44,5 @@ def render_login(api, status):
                     st.warning('El laboratorio requiere una cuenta con permiso de configuración.')
                 st.html(f'<div class="lab-login-help"><img src="{logo}" alt="" width="17" height="19"/><p>Utiliza la misma cuenta con la que accedes a Sentinel. El laboratorio está disponible para usuarios autorizados.</p></div>')
                 with st.container(key='lab-login-back'):
-                    st.link_button('Volver a Sentinel', 'http://localhost:8000', icon=':material/arrow_back:', width='stretch')
+                    st.link_button('Volver a Sentinel', UI_URL, icon=':material/arrow_back:', width='stretch')
                 st.html('<p class="lab-login-footnote">Laboratorio CRISP-DM · Datos sintéticos</p>')
